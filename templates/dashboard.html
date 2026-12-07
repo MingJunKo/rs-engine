@@ -930,6 +930,7 @@ function showChart(){
 function closeChart(){ $("#drawer").classList.remove("open"); $("#drawer").setAttribute("aria-hidden","true");
   document.querySelectorAll("tr.sel").forEach(r=>r.classList.remove("sel")); curIdx = -1; }
 function step(d){ if (curIdx < 0) return; curIdx = Math.max(0, Math.min(curRows.length-1, curIdx + d)); showChart(); }
+$("#d-prev").onclick = () => step(-1); $("#d-next").onclick = () => step(1); $("#d-close").onclick = closeChart;
 document.addEventListener("click", e => { const o = e.target.closest(".open[data-sym]"); if (o) openChart(o.closest("table") || o.closest(".th"), o.dataset.sym); });
 document.addEventListener("keydown", e => {
   if (!$("#drawer").classList.contains("open") || e.target.matches("input,select,textarea")) return;
