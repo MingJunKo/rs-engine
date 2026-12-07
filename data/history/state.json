@@ -1,27 +1,30 @@
 {
- "date": "2026-12-04",
- "regime": "Defensive Rotation",
- "setups": [],
+ "date": "2026-12-07",
+ "regime": "Mixed",
+ "setups": [
+  "ELAN",
+  "LLY",
+  "SONO",
+  "VTRS",
+  "WMG"
+ ],
  "turners": [
   "SHLD",
-  "AMLP",
-  "XLE",
-  "UFO",
-  "GDX"
+  "QTUM",
+  "SKYY",
+  "IDGT",
+  "SCHH"
  ],
  "prev": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "regime": "Defensive Rotation",
-  "setups": [
-   "TBBB",
-   "TSN"
-  ],
+  "setups": [],
   "turners": [
-   "QTUM",
-   "LYTE",
-   "XTN",
-   "IGV",
-   "SHLD"
+   "SHLD",
+   "AMLP",
+   "XLE",
+   "UFO",
+   "GDX"
   ]
  }
 }

@@ -1499,3 +1499,63 @@ CBIO,Biotech,93,45.18,23.88,2026-12-04,4.53,-11.65,5.62,11.3,False,True,False,Fa
 ETON,Pharma,93,27.8,72.16,2026-12-04,3.61,-0.69,2.58,7.25,False,False,False,True,True,Defensive Rotation,219.78
 OKTA,Cybersecurity,93,25.4,228.41,2026-12-04,1.53,-6.77,3.65,7.24,False,False,False,True,True,Defensive Rotation,219.78
 ADPT,Biotech,93,20.7,31.01,2026-12-04,2.0,-3.73,2.78,5.67,False,False,False,True,True,Defensive Rotation,219.78
+SLGL,Biotech,99,188.5,213.56,2026-12-07,5.85,-25.47,8.56,12.79,False,True,False,False,True,Mixed,217.78
+NTSK,Cybersecurity,99,96.0,34.96,2026-12-07,4.8,-7.27,4.53,8.65,False,True,False,True,True,Mixed,217.78
+TLS,Cybersecurity,99,85.79,9.43,2026-12-07,5.66,-8.66,3.61,8.62,False,True,False,True,False,Mixed,217.78
+XERS,Pharma,99,76.65,18.84,2026-12-07,8.25,-1.05,3.27,3.82,False,True,False,True,True,Mixed,217.78
+BRBR,Consumer Staples,99,67.45,17.48,2026-12-07,7.43,-0.74,3.0,6.79,False,True,False,False,False,Mixed,217.78
+S,Cybersecurity,99,53.64,32.22,2026-12-07,4.53,-4.02,5.61,6.12,False,True,False,True,True,Mixed,217.78
+BAH,Cybersecurity,99,33.08,105.71,2026-12-07,6.8,-1.5,7.02,3.59,False,True,False,False,True,Mixed,217.78
+BIIB,Biotech,99,28.11,294.99,2026-12-07,4.3,-5.1,5.62,3.66,False,True,False,True,True,Mixed,217.78
+SMMT,Biotech,98,73.06,28.49,2026-12-07,5.67,-2.26,6.28,10.75,False,True,False,False,True,Mixed,217.78
+REPL,Biotech,98,54.1,26.9,2026-12-07,7.08,-1.21,4.8,5.96,False,True,False,True,True,Mixed,217.78
+ATEN,Cybersecurity,98,47.71,36.66,2026-12-07,4.57,-4.28,4.09,5.83,False,True,False,False,False,Mixed,217.78
+VRDN,Biotech,98,46.94,38.99,2026-12-07,7.12,-2.52,4.53,5.39,False,True,False,True,True,Mixed,217.78
+ZS,Cybersecurity,98,46.75,273.85,2026-12-07,2.76,-11.54,5.2,6.67,False,False,False,True,True,Mixed,217.78
+IRWD,Biotech,98,39.02,5.95,2026-12-07,5.77,-7.61,5.68,5.47,False,True,False,True,True,Mixed,217.78
+RDWR,Cybersecurity,98,37.42,41.29,2026-12-07,4.28,-4.98,4.78,5.11,False,True,False,True,False,Mixed,217.78
+KNSA,Biotech,98,30.45,109.97,2026-12-07,5.04,-1.26,4.05,3.61,False,True,False,True,True,Mixed,217.78
+ACM,Water,98,25.94,86.29,2026-12-07,6.89,-0.59,2.95,3.5,False,True,False,False,False,Mixed,217.78
+CHKP,Cybersecurity,98,24.11,177.84,2026-12-07,4.66,-4.38,4.93,3.65,False,True,False,False,True,Mixed,217.78
+SAIC,Cybersecurity,98,21.88,167.0,2026-12-07,3.65,-5.42,5.44,3.94,False,False,False,True,True,Mixed,217.78
+REGN,Biotech,98,19.55,1035.23,2026-12-07,6.0,-0.26,4.07,2.89,False,True,False,True,True,Mixed,217.78
+STN,Water,98,19.48,90.6,2026-12-07,5.94,-2.44,3.6,2.66,False,True,False,False,False,Mixed,217.78
+TENB,Cybersecurity,97,39.42,54.2,2026-12-07,3.25,-5.66,3.86,6.99,False,False,False,True,True,Mixed,217.78
+VCEL,Biotech,97,36.19,62.14,2026-12-07,6.26,-2.05,2.59,3.36,False,True,False,True,True,Mixed,217.78
+OSPN,Cybersecurity,97,34.65,25.25,2026-12-07,3.84,-2.8,3.4,4.41,False,False,False,True,True,Mixed,217.78
+PANW,Cybersecurity,97,34.47,455.14,2026-12-07,3.24,-4.38,5.36,5.69,False,False,False,True,True,Mixed,217.78
+BHC,Biotech,97,26.0,9.09,2026-12-07,4.3,-4.01,3.47,4.19,False,True,False,True,True,Mixed,217.78
+AMRX,Pharma,97,23.31,22.85,2026-12-07,2.49,-4.31,3.61,3.51,False,False,False,True,True,Mixed,217.78
+TSN,Consumer Staples,97,14.13,64.0,2026-12-07,4.12,-1.85,2.21,2.69,False,True,False,False,True,Mixed,217.78
+CDNA,Biotech,96,39.96,85.56,2026-12-07,2.48,-3.02,3.16,5.75,False,False,False,True,True,Mixed,217.78
+INSM,Biotech,96,37.55,170.51,2026-12-07,10.87,-0.47,4.89,3.43,False,True,False,False,True,Mixed,217.78
+ARGX,Biotech,96,23.45,1194.96,2026-12-07,6.67,-1.67,8.37,2.75,False,True,False,True,True,Mixed,217.78
+CLX,Consumer Staples,96,17.54,113.67,2026-12-07,6.07,-0.84,3.68,3.12,False,True,False,False,False,Mixed,217.78
+FIZZ,Consumer Staples,96,16.2,39.51,2026-12-07,3.78,-2.71,4.0,2.79,False,False,True,True,True,Mixed,217.78
+IBM,Cybersecurity,96,12.2,268.08,2026-12-07,3.23,-4.6,6.54,2.99,False,False,False,False,True,Mixed,217.78
+SLS,Biotech,95,55.77,17.27,2026-12-07,2.81,-30.61,2.86,13.55,False,False,False,True,True,Mixed,217.78
+SONO,Consumer Staples,95,21.73,19.02,2026-12-07,1.81,-2.66,2.49,5.1,True,False,False,True,True,Mixed,217.78
+ELAN,Pharma,95,15.24,28.02,2026-12-07,3.85,-0.32,2.4,3.51,True,False,False,True,True,Mixed,217.78
+KOD,Biotech,94,124.82,116.36,2026-12-07,2.57,-5.4,3.18,6.21,False,False,False,True,True,Mixed,217.78
+RARE,Biotech,94,23.3,19.27,2026-12-07,3.56,-1.13,3.01,4.6,False,False,False,False,True,Mixed,217.78
+IDXX,Water,94,21.14,718.38,2026-12-07,4.86,-2.15,2.94,2.54,False,True,False,False,False,Mixed,217.78
+A,Water,94,15.47,184.95,2026-12-07,1.94,-2.14,3.09,2.51,False,False,False,True,True,Mixed,217.78
+KRSA,Biotech,93,57.33,43.72,2026-12-07,2.61,-9.11,2.77,9.85,False,False,False,True,True,Mixed,217.78
+NET,Cybersecurity,93,31.38,362.3,2026-12-07,1.93,-6.86,5.26,6.47,False,False,False,True,True,Mixed,217.78
+BB,Cybersecurity,93,23.38,10.24,2026-12-07,2.1,-10.72,5.37,6.44,False,False,False,True,False,Mixed,217.78
+CELH,Consumer Staples,93,18.01,35.69,2026-12-07,3.14,-0.21,3.98,5.75,False,False,False,False,True,Mixed,217.78
+BBIO,Biotech,93,16.91,89.8,2026-12-07,4.9,-2.66,4.4,3.77,False,True,False,True,True,Mixed,217.78
+VTRS,Pharma,93,14.75,20.5,2026-12-07,2.75,-2.71,2.33,2.7,True,False,False,True,True,Mixed,217.78
+TAC,Infrastructure,93,13.33,14.5,2026-12-07,2.84,-7.47,7.03,3.4,False,False,False,False,True,Mixed,217.78
+WMG,Leisure & Travel,93,12.98,33.8,2026-12-07,3.24,-0.56,2.26,2.91,True,False,False,True,True,Mixed,217.78
+FRO,Shipping,93,12.26,50.43,2026-12-07,0.08,-0.06,2.63,3.39,False,False,False,True,True,Mixed,217.78
+CBIO,Biotech,92,33.7,22.61,2026-12-07,3.9,-16.35,6.0,11.19,False,False,False,False,True,Mixed,217.78
+SAIL,Cybersecurity,92,25.31,23.57,2026-12-07,1.46,-15.4,4.18,7.1,False,False,True,True,True,Mixed,217.78
+QLYS,Cybersecurity,92,24.87,232.26,2026-12-07,2.16,-6.78,3.67,7.48,False,False,False,True,True,Mixed,217.78
+CYRX,Biotech,92,20.58,19.6,2026-12-07,1.22,-10.01,2.88,4.99,False,False,False,True,True,Mixed,217.78
+CVLT,Cybersecurity,92,19.17,174.05,2026-12-07,1.82,-5.16,3.91,5.19,False,False,False,True,True,Mixed,217.78
+LLY,Biotech,92,15.09,1428.54,2026-12-07,2.79,-3.17,2.44,2.71,True,False,False,True,True,Mixed,217.78
+ROIV,Biotech,92,14.14,45.93,2026-12-07,4.88,-3.59,5.2,3.52,False,True,False,True,True,Mixed,217.78
+DLTR,Consumer Staples,92,13.34,150.17,2026-12-07,3.1,-4.34,3.85,3.67,False,False,False,True,True,Mixed,217.78
+LLYVK,Leisure & Travel,92,10.49,114.29,2026-12-07,3.7,-0.94,3.83,2.71,False,False,False,True,True,Mixed,217.78
+MRNA,Biotech,91,44.83,258.39,2026-12-07,2.05,-7.98,3.14,7.11,False,False,False,True,True,Mixed,217.78
