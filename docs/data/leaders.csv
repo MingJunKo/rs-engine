@@ -1,61 +1,61 @@
 ticker,name,theme,rs_rating,rs_chg_1w,rs_win_1m,rs_score,price,chg_1w,chg_1m,chg_3m,off_high,adr,dollar_vol,rvol,atr_ext,pivot_dist,tightness,vol_dryup,setup,earnings,trend_template,near_high,extended,new,industry
-SLGL,Sol-Gel Technologies Ltd.,Biotech,99,74,50.0,229.43,216.19,294.65,227.56,210.98,-18.42,12.66,41089436.32,1.04,6.13,-24.55,8.59,3.63,False,,False,False,True,True,Biotechnology: Pharmaceutical Preparations
-NTSK,Netskope Inc.,Cybersecurity,99,11,60.0,108.64,36.91,29.51,62.1,164.78,-0.32,8.62,239458195.35,1.83,5.81,-2.1,4.58,1.59,False,,True,True,True,True,Computer Software: Prepackaged Software
-TLS,Telos Corporation,Cybersecurity,99,1,65.0,90.89,10.0,16.41,97.63,108.33,0.0,8.29,11883109.7,1.04,7.17,-1.08,3.68,1.21,False,,True,True,True,True,EDP Services
-XERS,Xeris Biopharma Holdings Inc.,Pharma,99,0,70.0,90.33,18.94,5.63,81.07,122.04,0.0,4.31,54478139.8,0.62,8.53,-0.53,3.08,0.81,False,,True,True,True,False,Biotechnology: Pharmaceutical Preparations
-ZS,Zscaler Inc.,Cybersecurity,99,22,50.0,52.44,296.94,23.99,32.3,74.88,-1.92,6.51,935137895.94,0.79,4.29,-4.08,6.02,1.78,False,,True,True,True,True,EDP Services
-S,SentinelOne Inc.,Cybersecurity,99,32,50.0,46.73,31.89,26.1,35.76,60.41,0.0,6.08,327196906.12,3.76,4.44,-1.27,5.04,1.24,False,,True,True,True,True,Computer Software: Prepackaged Software
-BAH,Booz Allen Hamilton Holding Corporation,Cybersecurity,99,11,55.0,29.17,102.49,15.35,16.86,41.75,0.0,3.62,170715994.73,2.25,6.25,-0.56,6.03,1.02,False,22 Jan,False,True,True,True,Professional Services
-ROIV,Roivant Sciences Ltd. Common Shares,Biotech,99,3,75.0,27.21,47.19,9.11,23.44,35.1,0.0,3.67,333515815.64,0.79,5.97,-0.94,5.3,1.04,False,,True,True,True,True,Biotechnology: Pharmaceutical Preparations
-BIIB,Biogen Inc.,Biotech,99,6,60.0,26.96,301.54,14.13,18.5,36.55,-2.18,3.71,368749495.35,1.51,4.95,-2.99,5.61,1.3,False,,True,True,True,False,Biotechnology: Biological Products (No Diagnostic Substances)
-SMMT,Summit Therapeutics Inc.,Biotech,98,69,55.0,86.47,29.05,173.28,79.65,65.01,0.0,10.9,239013195.08,1.23,6.16,-0.34,6.08,1.89,False,,False,True,True,True,Biotechnology: Pharmaceutical Preparations
-REPL,Replimune Group Inc.,Biotech,98,1,70.0,51.38,26.62,18.36,28.66,76.99,0.0,6.15,57927735.35,0.7,7.05,-1.41,5.08,0.95,False,,True,True,True,True,Biotechnology: Biological Products (No Diagnostic Substances)
-IRWD,Ironwood Pharmaceuticals Inc.,Biotech,98,1,80.0,44.84,6.07,14.31,61.01,42.49,-1.3,5.69,20827058.6,1.27,6.3,-5.75,5.36,1.68,False,,True,True,True,True,Biotechnology: Pharmaceutical Preparations
-VCEL,Vericel Corporation,Biotech,98,0,55.0,42.44,63.04,2.72,38.61,56.85,0.0,3.61,48083912.69,0.7,6.81,-0.63,2.69,0.86,False,,True,True,True,True,Biotechnology: Biological Products (No Diagnostic Substances)
-TENB,Tenable Holdings Inc.,Cybersecurity,98,25,60.0,41.32,56.11,18.85,18.53,63.82,0.0,7.09,143422610.73,0.68,4.0,-2.33,3.92,0.88,False,,True,True,True,True,Computer Software: Prepackaged Software
-ATEN,A10 Networks Inc.,Cybersecurity,98,17,75.0,40.02,35.21,8.74,48.19,43.49,-7.21,5.93,46696536.0,2.9,4.15,-3.53,3.33,1.2,False,,False,True,True,True,Computer Communications Equipment
-RDWR,Radware Ltd.,Cybersecurity,98,15,60.0,37.91,42.65,14.53,29.24,50.81,0.0,5.05,16286942.68,1.64,5.22,-0.21,5.04,1.01,False,,True,True,True,True,Business Services
-PANW,Palo Alto Networks Inc.,Cybersecurity,98,51,60.0,36.11,466.61,27.22,34.07,40.01,0.0,5.66,3293063258.07,1.36,3.81,-1.62,5.19,1.37,False,,True,True,False,True,Computer peripheral equipment
-BOX,Box Inc.,Software & Cloud,98,2,65.0,27.23,50.13,7.16,13.8,42.46,0.0,3.71,130043842.83,1.53,4.81,-1.88,4.35,1.37,False,,True,True,True,True,Computer Software: Prepackaged Software
-CHKP,Check Point Software Technologies Ltd.,Cybersecurity,98,7,70.0,25.73,181.75,7.82,23.3,32.62,-8.43,3.56,214794287.78,1.82,5.55,-0.86,4.6,1.15,False,,False,True,True,True,Computer Software: Prepackaged Software
-SAIC,Science Applications International Corporation,Cybersecurity,98,14,50.0,23.52,169.67,12.2,12.78,34.24,0.0,3.87,80368983.62,3.04,4.3,-3.91,5.45,1.41,False,,True,True,True,True,EDP Services
-STN,Stantec Inc,Water,98,1,55.0,19.71,92.19,5.47,16.98,25.71,-9.47,2.64,37721914.99,0.59,6.76,-0.73,4.15,1.22,False,,False,True,True,False,Military/Government/Technical
-KOD,Kodiak Sciences Inc,Biotech,97,3,70.0,126.71,119.03,6.74,20.83,236.62,-1.72,6.53,84766978.69,0.32,3.16,-3.23,3.41,0.37,False,,True,True,False,True,Biotechnology: Biological Products (No Diagnostic Substances)
-SLS,SELLAS Life Sciences Group Inc.,Biotech,97,16,35.0,54.4,18.08,32.36,97.81,30.45,-5.59,14.05,271226695.25,0.8,3.22,-27.36,2.64,0.98,False,,True,True,False,True,Biotechnology: Pharmaceutical Preparations
-SAIL,SailPoint Inc.,Cybersecurity,97,23,60.0,33.27,26.27,11.69,33.22,39.59,-4.33,6.54,122654386.18,1.65,3.41,-5.71,4.09,1.26,False,08 Dec,True,True,False,True,Computer Software: Prepackaged Software
-AMPL,Amplitude Inc.,Software & Cloud,97,21,50.0,31.47,19.53,10.71,13.61,50.0,-0.31,5.27,34207269.36,0.49,3.34,-2.2,3.79,0.94,False,,True,True,False,True,Computer Software: Prepackaged Software
-OSPN,OneSpan Inc.,Cybersecurity,97,0,60.0,31.06,25.58,5.83,8.75,54.07,0.0,4.38,13241669.97,0.67,4.29,-0.27,3.41,0.71,False,,True,True,True,True,EDP Services
-BHC,Bausch Health Companies Inc.,Biotech,97,5,55.0,25.55,9.26,6.81,11.03,41.16,0.0,4.09,29406180.35,1.31,5.07,-2.17,3.55,1.0,False,,True,True,True,False,Biotechnology: Pharmaceutical Preparations
-KNSA,Kiniksa Pharmaceuticals International plc Class A,Biotech,97,6,65.0,25.47,108.9,5.5,13.3,39.78,0.0,3.82,55476876.17,1.43,4.83,-2.22,4.49,0.84,False,,True,True,True,False,Biotechnology: Pharmaceutical Preparations
-ACM,AECOM,Water,97,0,60.0,24.68,86.14,2.32,26.3,30.06,-16.73,3.58,138955292.9,0.89,6.82,-0.1,2.71,0.97,False,,False,False,True,False,Military/Government/Technical
-AVPT,AvePoint Inc.,Software & Cloud,97,14,60.0,24.46,18.73,5.64,10.83,39.46,0.0,3.76,40546847.59,0.59,4.31,-2.9,4.12,0.76,False,,True,True,True,True,Computer Software: Prepackaged Software
-AMRX,Amneal Pharmaceuticals Inc.,Pharma,97,20,70.0,22.16,22.99,5.46,15.24,31.82,-2.0,3.6,48222306.48,0.71,2.77,-3.73,3.5,0.63,False,,True,True,False,True,Biotechnology: Pharmaceutical Preparations
-RPD,Rapid7 Inc.,Cybersecurity,96,22,60.0,44.35,18.61,9.02,23.74,69.18,0.0,7.55,23705471.59,0.58,3.31,-2.62,3.51,0.81,False,,True,True,False,True,Computer Software: Prepackaged Software
-KRSA,Korsana Biosciences Inc.,Biotech,96,3,65.0,44.27,45.09,11.69,47.55,51.56,0.0,9.45,11351422.39,1.68,3.16,-6.26,3.29,1.84,False,,True,True,False,True,Biotechnology: Pharmaceutical Preparations
-NET,Cloudflare Inc.,Cybersecurity,96,53,60.0,38.76,384.01,29.39,44.05,37.68,0.0,6.63,1426532780.81,1.67,2.86,-1.28,4.84,1.14,False,,True,True,False,True,Computer Software: Prepackaged Software
-BB,BlackBerry Limited,Cybersecurity,96,30,55.0,30.3,10.72,18.45,22.37,39.22,-16.32,6.25,114949215.28,0.78,2.99,-6.54,5.61,0.9,False,17 Dec,True,False,False,True,Computer Software: Prepackaged Software
-PCOR,Procore Technologies Inc.,Software & Cloud,96,6,60.0,23.43,80.95,7.25,7.08,39.54,-0.44,3.73,190870349.72,0.78,5.12,-2.41,3.79,0.75,False,,False,True,True,True,Computer Software: Prepackaged Software
-DOCU,DocuSign Inc.,Software & Cloud,96,18,55.0,19.41,88.28,9.38,9.66,29.05,0.0,4.17,229822254.99,3.97,2.66,-5.42,5.21,1.31,False,,True,True,False,True,Computer Software: Prepackaged Software
-PSN,Parsons Corporation,Software & Cloud,96,18,65.0,17.11,58.59,8.78,11.79,23.14,-30.63,3.81,50633487.87,0.95,4.96,-2.97,4.67,0.85,False,,False,False,True,True,EDP Services
-TAC,TransAlta Corporation,Utilities,96,33,45.0,16.74,14.61,12.46,9.93,22.61,-1.88,3.49,19108581.02,0.59,3.04,-6.76,6.93,1.16,False,,False,True,False,True,Electric Utilities: Central
-REGN,Regeneron Pharmaceuticals Inc.,Biotech,96,-2,60.0,15.46,1018.84,2.69,9.59,23.22,0.0,2.92,860240281.28,1.11,5.49,-0.38,3.57,1.01,False,,True,True,True,False,Biotechnology: Pharmaceutical Preparations
-VRDN,Viridian Therapeutics Inc.,Biotech,95,-4,70.0,45.52,38.55,-0.7,32.68,68.19,-0.7,5.51,87613589.73,0.61,6.93,-3.63,4.77,1.02,False,,False,True,True,True,Biotechnology: Pharmaceutical Preparations
-INSM,Insmed Incorporated,Biotech,95,-4,55.0,36.85,170.5,0.04,55.0,35.01,-16.85,3.76,1686806803.64,1.22,10.35,-0.47,4.73,2.72,False,,False,False,True,True,Biotechnology: Pharmaceutical Preparations
-XNCR,Xencor Inc.,Biotech,95,-2,50.0,32.53,40.56,4.67,15.79,52.42,-5.41,5.54,51945535.6,0.73,4.65,-6.31,4.53,0.97,False,,True,True,True,True,Biotechnology: Pharmaceutical Preparations
-EPAM,EPAM Systems Inc.,Software & Cloud,95,-2,55.0,28.13,165.52,1.03,20.5,41.42,-25.24,3.74,187908297.11,0.99,4.08,-4.14,3.41,0.86,False,,False,False,True,True,EDP Services
-CYRX,CryoPort Inc.,Biotech,95,29,45.0,21.94,20.15,5.94,20.66,27.45,-2.84,5.4,19745265.48,0.33,1.89,-7.48,2.59,0.77,False,,True,True,False,True,Biotechnology: Pharmaceutical Preparations
-CVLT,Commvault Systems Inc.,Cybersecurity,95,19,65.0,21.41,180.26,9.39,10.97,32.15,0.0,5.07,103479650.16,1.19,2.67,-0.27,3.92,0.95,False,26 Jan,True,True,False,True,Computer Software: Prepackaged Software
-ARGX,argenx SE,Biotech,95,28,65.0,20.12,1187.72,19.42,27.52,14.96,-0.63,2.88,411246312.11,1.19,6.35,-2.27,8.48,1.05,False,,True,True,True,True,Biotechnology: Biological Products (No Diagnostic Substances)
-CRL,Charles River Laboratories International Inc.,Biotech,95,34,60.0,18.24,363.49,7.74,11.4,25.99,-3.35,4.19,268512231.64,0.54,2.29,-1.45,3.83,0.78,False,,True,True,False,True,Biotechnology: Commercial Physical & Biological Resarch
-PCTY,Paylocity Holding Corporation,Software & Cloud,95,8,55.0,15.04,186.6,3.08,9.15,22.56,0.0,3.63,122112891.12,0.64,3.17,-1.42,2.6,0.77,False,,True,True,False,True,Computer Software: Prepackaged Software
-IBM,International Business Machines Corporation,Cybersecurity,95,23,55.0,11.96,270.61,9.08,7.14,16.0,-16.64,2.86,1237972454.45,1.51,3.78,-3.45,7.36,1.18,False,27 Jan,False,False,False,True,Computer Manufacturing
-GDYN,Grid Dynamics Holdings Inc.,Software & Cloud,94,-5,60.0,44.97,14.8,2.64,7.64,83.62,0.0,4.85,23493804.88,0.83,6.0,-3.01,3.83,1.07,False,,True,True,True,True,Computer Software: Prepackaged Software
-QLYS,Qualys Inc.,Cybersecurity,94,38,55.0,29.3,243.81,18.17,15.61,42.04,0.0,7.48,178626165.38,1.09,3.08,-1.58,3.5,0.88,False,,True,True,False,True,Computer Software: Prepackaged Software
-FTNT,Fortinet Inc.,Cybersecurity,94,68,80.0,24.5,178.25,27.8,37.76,14.05,-8.47,4.94,763568177.96,1.88,2.49,-0.58,6.29,1.14,False,,True,True,False,True,Computer peripheral equipment
-BILL,BILL Holdings Inc.,Software & Cloud,94,8,50.0,20.03,61.99,0.42,19.51,26.1,-6.09,3.06,325466942.91,0.79,6.72,-6.89,0.49,2.59,False,,True,True,True,True,Computer Software: Prepackaged Software
-LLYVA,Liberty Live Holdings Inc. Series A Liberty Live Group,Leisure & Travel,94,8,55.0,11.22,111.93,5.17,5.23,17.05,0.0,2.58,15366826.7,0.4,4.31,-0.29,4.48,0.94,False,,True,True,True,True,Services-Misc. Amusement & Recreation
-LNG,Cheniere Energy Inc.,Utilities,94,15,60.0,10.76,324.61,6.42,11.41,11.42,-1.51,2.67,565878732.34,1.07,3.64,-1.62,4.49,1.01,False,,True,True,False,True,Oil/Gas Transmission
-BNAI,Brand Engagement Network Inc.,Software & Cloud,93,18,50.0,76.74,12.46,32.84,179.37,17.88,-80.22,32.5,46966626.63,1.14,2.95,-29.84,3.74,4.72,False,,False,False,False,True,EDP Services
-CBIO,Crescent Biopharma Inc.,Biotech,93,55,55.0,45.18,23.88,82.85,72.79,14.37,-11.49,11.3,13447318.34,3.23,4.53,-11.65,5.62,2.51,False,,False,True,True,True,Biotechnology: Pharmaceutical Preparations
-ETON,Eton Pharmaceuticals Inc.,Pharma,93,9,75.0,27.8,72.16,7.89,42.27,23.46,0.0,7.25,50248844.04,2.38,3.61,-0.69,2.58,1.12,False,,True,True,False,True,Biotechnology: Pharmaceutical Preparations
-OKTA,Okta Inc.,Cybersecurity,93,32,60.0,25.4,228.41,10.1,19.56,33.89,-1.62,7.24,779574989.1,0.77,1.53,-6.77,3.65,1.04,False,,True,True,False,True,Computer Software: Prepackaged Software
+SLGL,Sol-Gel Technologies Ltd.,Biotech,99,74,50.0,229.43,216.19,294.65,227.56,210.98,-18.42,12.74,41090236.23,1.04,6.07,-24.55,8.54,3.63,False,,False,False,True,True,Biotechnology: Pharmaceutical Preparations
+NTSK,Netskope Inc.,Cybersecurity,99,11,60.0,108.64,36.91,29.51,62.1,164.78,-0.32,8.62,239504975.08,1.84,5.81,-2.1,4.58,1.59,False,,True,True,True,True,Computer Software: Prepackaged Software
+TLS,Telos Corporation,Cybersecurity,99,1,65.0,90.89,10.0,16.41,97.63,108.33,0.0,8.29,11883572.7,1.04,7.17,-1.08,3.68,1.21,False,,True,True,True,True,EDP Services
+XERS,Xeris Biopharma Holdings Inc.,Pharma,99,0,70.0,90.33,18.94,5.63,81.07,122.04,0.0,4.31,54478409.7,0.62,8.53,-0.53,3.08,0.81,False,,True,True,True,False,Biotechnology: Pharmaceutical Preparations
+ZS,Zscaler Inc.,Cybersecurity,99,22,50.0,52.44,296.94,23.99,32.3,74.88,-1.92,6.51,935568607.42,0.8,4.29,-4.08,6.02,1.78,False,,True,True,True,True,EDP Services
+BAH,Booz Allen Hamilton Holding Corporation,Cybersecurity,99,11,55.0,29.17,102.49,15.35,16.86,41.75,0.0,3.62,170798898.89,2.26,6.25,-0.56,6.03,1.02,False,22 Jan,False,True,True,True,Professional Services
+BIIB,Biogen Inc.,Biotech,99,6,60.0,26.96,301.54,14.13,18.5,36.55,-2.18,3.71,368750686.43,1.51,4.95,-2.99,5.61,1.3,False,,True,True,True,False,Biotechnology: Biological Products (No Diagnostic Substances)
+SMMT,Summit Therapeutics Inc.,Biotech,98,69,55.0,86.47,29.05,173.28,79.65,65.01,0.0,10.9,239039425.78,1.23,6.16,-0.34,6.08,1.89,False,,False,True,True,True,Biotechnology: Pharmaceutical Preparations
+REPL,Replimune Group Inc.,Biotech,98,1,70.0,51.38,26.62,18.36,28.66,76.99,0.0,6.15,57927965.62,0.7,7.05,-1.41,5.08,0.95,False,,True,True,True,True,Biotechnology: Biological Products (No Diagnostic Substances)
+S,SentinelOne Inc.,Cybersecurity,98,30,50.0,46.73,31.89,26.1,35.76,60.41,0.0,6.08,327267869.34,3.76,4.44,-1.27,5.04,1.24,False,,True,True,True,True,Computer Software: Prepackaged Software
+IRWD,Ironwood Pharmaceuticals Inc.,Biotech,98,1,80.0,44.84,6.07,14.31,61.01,42.49,-1.3,5.69,20827192.14,1.27,6.3,-5.75,5.36,1.68,False,,True,True,True,True,Biotechnology: Pharmaceutical Preparations
+VCEL,Vericel Corporation,Biotech,98,0,55.0,42.44,63.04,2.72,38.61,56.85,0.0,3.61,48197041.13,0.75,6.81,-0.63,2.69,0.86,False,,True,True,True,True,Biotechnology: Biological Products (No Diagnostic Substances)
+ATEN,A10 Networks Inc.,Cybersecurity,98,17,75.0,40.02,35.21,8.74,48.19,43.49,-7.21,5.96,46696712.05,2.9,4.11,-3.53,3.31,1.2,False,,False,True,True,True,Computer Communications Equipment
+RDWR,Radware Ltd.,Cybersecurity,98,15,60.0,37.91,42.65,14.53,29.24,50.81,0.0,5.05,16313697.02,1.67,5.22,-0.21,5.04,1.02,False,,True,True,True,True,Business Services
+PANW,Palo Alto Networks Inc.,Cybersecurity,98,51,60.0,36.11,466.61,27.22,34.07,40.01,0.0,5.66,3293320103.54,1.36,3.81,-1.62,5.19,1.37,False,,True,True,False,True,Computer peripheral equipment
+BOX,Box Inc.,Software & Cloud,98,2,65.0,27.23,50.13,7.16,13.8,42.46,0.0,3.71,130047284.26,1.53,4.81,-1.88,4.35,1.37,False,,True,True,True,True,Computer Software: Prepackaged Software
+ROIV,Roivant Sciences Ltd. Common Shares,Biotech,98,2,75.0,27.21,47.19,9.11,23.44,35.1,0.0,3.67,334041122.91,0.82,5.97,-0.94,5.3,1.04,False,,True,True,True,True,Biotechnology: Pharmaceutical Preparations
+CHKP,Check Point Software Technologies Ltd.,Cybersecurity,98,6,70.0,25.73,181.75,7.82,23.3,32.62,-8.43,3.56,214798504.38,1.82,5.55,-0.86,4.6,1.15,False,,False,True,True,True,Computer Software: Prepackaged Software
+SAIC,Science Applications International Corporation,Cybersecurity,98,14,50.0,23.52,169.67,12.2,12.78,34.24,0.0,3.87,80370128.89,3.04,4.3,-3.91,5.45,1.41,False,,True,True,True,True,EDP Services
+STN,Stantec Inc,Water,98,1,55.0,19.71,92.19,5.47,16.98,25.71,-9.47,2.65,37802631.94,0.64,6.76,-0.73,4.14,1.22,False,,False,True,True,False,Military/Government/Technical
+KOD,Kodiak Sciences Inc,Biotech,97,3,70.0,126.71,119.03,6.74,20.83,236.62,-1.72,6.53,84767091.77,0.32,3.15,-3.23,3.41,0.37,False,,True,True,False,True,Biotechnology: Biological Products (No Diagnostic Substances)
+SLS,SELLAS Life Sciences Group Inc.,Biotech,97,16,35.0,54.4,18.08,32.36,97.81,30.45,-5.59,14.05,271263366.91,0.8,3.22,-27.36,2.64,0.98,False,,True,True,False,True,Biotechnology: Pharmaceutical Preparations
+TENB,Tenable Holdings Inc.,Cybersecurity,97,24,60.0,41.32,56.11,18.85,18.53,63.82,0.0,7.09,143423415.91,0.68,4.0,-2.33,3.92,0.88,False,,True,True,True,True,Computer Software: Prepackaged Software
+SAIL,SailPoint Inc.,Cybersecurity,97,23,60.0,33.27,26.27,11.69,33.22,39.59,-4.33,6.54,122662368.32,1.65,3.41,-5.71,4.09,1.26,False,08 Dec,True,True,False,True,Computer Software: Prepackaged Software
+AMPL,Amplitude Inc.,Software & Cloud,97,21,50.0,31.47,19.53,10.71,13.61,50.0,-0.31,5.27,34207266.43,0.49,3.34,-2.2,3.79,0.94,False,,True,True,False,True,Computer Software: Prepackaged Software
+BHC,Bausch Health Companies Inc.,Biotech,97,5,55.0,25.55,9.26,6.81,11.03,41.16,0.0,4.09,29469261.32,1.34,5.07,-2.22,3.56,1.0,False,,True,True,True,False,Biotechnology: Pharmaceutical Preparations
+KNSA,Kiniksa Pharmaceuticals International plc Class A,Biotech,97,6,65.0,25.47,108.9,5.5,13.3,39.78,0.0,3.82,55477153.87,1.43,4.83,-2.22,4.49,0.84,False,,True,True,True,False,Biotechnology: Pharmaceutical Preparations
+ACM,AECOM,Water,97,0,60.0,24.68,86.14,2.32,26.3,30.06,-16.73,3.58,138955521.17,0.89,6.82,-0.1,2.71,0.97,False,,False,False,True,False,Military/Government/Technical
+AVPT,AvePoint Inc.,Software & Cloud,97,13,60.0,24.46,18.73,5.64,10.83,39.46,0.0,3.76,40650045.2,0.62,4.31,-2.9,4.12,0.76,False,,True,True,True,True,Computer Software: Prepackaged Software
+AMRX,Amneal Pharmaceuticals Inc.,Pharma,97,20,70.0,22.16,22.99,5.46,15.24,31.82,-2.0,3.6,48222332.92,0.71,2.77,-3.73,3.5,0.63,False,,True,True,False,True,Biotechnology: Pharmaceutical Preparations
+RPD,Rapid7 Inc.,Cybersecurity,96,22,60.0,44.35,18.61,9.02,23.74,69.18,0.0,7.55,23707363.3,0.58,3.31,-2.62,3.51,0.81,False,,True,True,False,True,Computer Software: Prepackaged Software
+KRSA,Korsana Biosciences Inc.,Biotech,96,3,65.0,44.27,45.09,11.69,47.55,51.56,0.0,9.45,11351424.65,1.68,3.16,-6.26,3.29,1.84,False,,True,True,False,True,Biotechnology: Pharmaceutical Preparations
+NET,Cloudflare Inc.,Cybersecurity,96,53,60.0,38.76,384.01,29.39,44.05,37.68,0.0,6.64,1426796672.49,1.67,2.85,-1.28,4.84,1.14,False,,True,True,False,True,Computer Software: Prepackaged Software
+OSPN,OneSpan Inc.,Cybersecurity,96,-1,60.0,31.06,25.58,5.83,8.75,54.07,0.0,4.38,13241794.03,0.67,4.29,-0.27,3.41,0.71,False,,True,True,True,True,EDP Services
+BB,BlackBerry Limited,Cybersecurity,96,30,55.0,30.3,10.72,18.45,22.37,39.22,-16.32,6.25,115132659.14,0.8,2.99,-6.54,5.61,0.9,False,17 Dec,True,False,False,True,Computer Software: Prepackaged Software
+PCOR,Procore Technologies Inc.,Software & Cloud,96,5,60.0,23.43,80.95,7.25,7.08,39.54,-0.44,3.73,191010069.42,0.79,5.12,-2.41,3.79,0.75,False,,False,True,True,True,Computer Software: Prepackaged Software
+PSN,Parsons Corporation,Software & Cloud,96,18,65.0,17.11,58.59,8.78,11.79,23.14,-30.63,3.81,50633394.13,0.95,4.96,-2.97,4.67,0.85,False,,False,False,True,True,EDP Services
+TAC,TransAlta Corporation,Utilities,96,33,45.0,16.74,14.61,12.46,9.93,22.61,-1.88,3.49,20477567.21,1.89,3.04,-6.76,6.94,1.26,False,,False,True,False,True,Electric Utilities: Central
+REGN,Regeneron Pharmaceuticals Inc.,Biotech,96,-2,60.0,15.46,1018.84,2.69,9.59,23.22,0.0,2.92,861450357.58,1.14,5.49,-0.38,3.57,1.01,False,,True,True,True,False,Biotechnology: Pharmaceutical Preparations
+VRDN,Viridian Therapeutics Inc.,Biotech,95,-4,70.0,45.52,38.55,-0.7,32.68,68.19,-0.7,5.51,87613551.18,0.61,6.93,-3.63,4.77,1.02,False,,False,True,True,True,Biotechnology: Pharmaceutical Preparations
+INSM,Insmed Incorporated,Biotech,95,-4,55.0,36.85,170.5,0.04,55.0,35.01,-16.85,3.76,1686806658.72,1.22,10.35,-0.47,4.73,2.72,False,,False,False,True,True,Biotechnology: Pharmaceutical Preparations
+XNCR,Xencor Inc.,Biotech,95,-2,50.0,32.53,40.56,4.67,15.79,52.42,-5.41,5.54,51945499.1,0.73,4.65,-6.31,4.53,0.97,False,,True,True,True,True,Biotechnology: Pharmaceutical Preparations
+EPAM,EPAM Systems Inc.,Software & Cloud,95,-2,55.0,28.13,165.52,1.03,20.5,41.42,-25.24,3.74,187908305.38,0.99,4.08,-4.14,3.41,0.86,False,,False,False,True,True,EDP Services
+CYRX,CryoPort Inc.,Biotech,95,29,45.0,21.94,20.15,5.94,20.66,27.45,-2.84,5.4,20012603.59,0.6,1.89,-7.48,2.59,0.79,False,,True,True,False,True,Biotechnology: Pharmaceutical Preparations
+CVLT,Commvault Systems Inc.,Cybersecurity,95,19,65.0,21.41,180.26,9.39,10.97,32.15,0.0,5.07,103482813.72,1.19,2.67,-0.27,3.92,0.95,False,26 Jan,True,True,False,True,Computer Software: Prepackaged Software
+ARGX,argenx SE,Biotech,95,28,65.0,20.12,1187.72,19.42,27.52,14.96,-0.63,2.88,411244589.92,1.19,6.35,-2.27,8.48,1.05,False,,True,True,True,True,Biotechnology: Biological Products (No Diagnostic Substances)
+DOCU,DocuSign Inc.,Software & Cloud,95,17,55.0,19.41,88.28,9.38,9.66,29.05,0.0,4.17,229972829.77,3.98,2.66,-5.42,5.21,1.31,False,,True,True,False,True,Computer Software: Prepackaged Software
+CRL,Charles River Laboratories International Inc.,Biotech,95,34,60.0,18.24,363.49,7.74,11.4,25.99,-3.35,4.19,268512613.3,0.54,2.29,-1.45,3.83,0.78,False,,True,True,False,True,Biotechnology: Commercial Physical & Biological Resarch
+PCTY,Paylocity Holding Corporation,Software & Cloud,95,8,55.0,15.04,186.6,3.08,9.15,22.56,0.0,3.63,122456459.05,0.69,3.17,-1.42,2.6,0.77,False,,True,True,False,True,Computer Software: Prepackaged Software
+IBM,International Business Machines Corporation,Cybersecurity,95,22,55.0,11.96,270.61,9.08,7.14,16.0,-16.64,2.86,1238237070.42,1.51,3.78,-3.45,7.36,1.19,False,27 Jan,False,False,False,True,Computer Manufacturing
+GDYN,Grid Dynamics Holdings Inc.,Software & Cloud,94,-5,60.0,44.97,14.8,2.64,7.64,83.62,0.0,4.85,23507442.34,0.84,6.0,-3.01,3.83,1.07,False,,True,True,True,True,Computer Software: Prepackaged Software
+QLYS,Qualys Inc.,Cybersecurity,94,38,55.0,29.3,243.81,18.17,15.61,42.04,0.0,7.48,178625848.43,1.09,3.08,-1.58,3.5,0.88,False,,True,True,False,True,Computer Software: Prepackaged Software
+FTNT,Fortinet Inc.,Cybersecurity,94,68,80.0,24.5,178.25,27.8,37.76,14.05,-8.47,4.94,765890356.57,1.93,2.49,-0.57,6.29,1.14,False,,True,True,False,True,Computer peripheral equipment
+LLYVA,Liberty Live Holdings Inc. Series A Liberty Live Group,Leisure & Travel,94,8,55.0,11.22,111.93,5.17,5.23,17.05,0.0,2.59,15366675.59,0.4,4.3,-0.42,4.51,0.94,False,,True,True,True,True,Services-Misc. Amusement & Recreation
+LNG,Cheniere Energy Inc.,Utilities,94,15,60.0,10.76,324.61,6.42,11.41,11.42,-1.51,2.67,570515526.29,1.22,3.64,-1.62,4.49,1.02,False,,True,True,False,True,Oil/Gas Transmission
+BNAI,Brand Engagement Network Inc.,Software & Cloud,93,18,50.0,76.74,12.46,32.84,179.37,17.88,-80.22,32.5,46971840.52,1.14,2.95,-29.84,3.74,4.72,False,,False,False,False,True,EDP Services
+CBIO,Crescent Biopharma Inc.,Biotech,93,55,55.0,45.18,23.88,82.85,72.79,14.37,-11.49,11.3,13447280.14,3.23,4.53,-11.65,5.62,2.51,False,,False,True,True,True,Biotechnology: Pharmaceutical Preparations
+ETON,Eton Pharmaceuticals Inc.,Pharma,93,9,75.0,27.8,72.16,7.89,42.27,23.46,0.0,7.25,50263027.08,2.39,3.61,-0.69,2.58,1.12,False,,True,True,False,True,Biotechnology: Pharmaceutical Preparations
+OKTA,Okta Inc.,Cybersecurity,93,31,60.0,25.4,228.41,10.1,19.56,33.89,-1.62,7.24,779638178.72,0.77,1.53,-6.77,3.65,1.04,False,,True,True,False,True,Computer Software: Prepackaged Software
+ADPT,Adaptive Biotechnologies Corporation,Biotech,93,25,55.0,20.7,31.01,7.45,16.1,27.72,-1.16,5.67,62029153.02,0.48,2.0,-3.73,2.78,0.88,False,,True,True,False,True,Biotechnology: Biological Products (No Diagnostic Substances)
