@@ -1,4 +1,2 @@
-###Pre-market 04 Dec: earnings or RS 70+
-CHPT,PD,S,SWBI,TTD,DOCU,BNAI
-###Pre-market 04 Dec: other gappers
-ALVO
+###Pre-market 07 Dec: other gappers
+MOD
