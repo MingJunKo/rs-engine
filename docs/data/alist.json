@@ -1,25 +1,15 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "rows": [
   {
-   "t": "SONO",
+   "t": "PRCH",
    "src": "RS setups",
    "mkt": "SPY",
    "go": false,
-   "rs": 95,
-   "price": 19.02,
-   "pivot": 19.54,
+   "rs": 93,
+   "price": 22.81,
+   "pivot": 22.95,
    "adr": 5.1
-  },
-  {
-   "t": "ELAN",
-   "src": "RS setups",
-   "mkt": "SPY",
-   "go": false,
-   "rs": 95,
-   "price": 28.02,
-   "pivot": 28.11,
-   "adr": 3.5
   }
  ],
  "mkt_wmacd": {
@@ -28,7 +18,7 @@
  },
  "exposure": {
   "pct": 0,
-  "why": "0/2 index W-MACD green, 2/7 gauges risk-on, breadth 45%",
+  "why": "0/2 index W-MACD green, 2/7 gauges risk-on, breadth 44%",
   "note": "cash \u2014 no new longs"
  }
 }

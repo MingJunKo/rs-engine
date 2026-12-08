@@ -387,3 +387,25 @@ date,symbol,source,price,rs,theme,lead_theme,cs,regime
 2026-12-07,AXON,Weekly scan,380.47,38.0,Aerospace & Defense,False,1000010,Mixed
 2026-12-07,AFRM,Weekly scan,62.98,39.0,Fintech,False,0000010,Mixed
 2026-12-07,WDC,Weekly scan,298.83,33.0,Semiconductors,False,1000010,Mixed
+2026-12-08,LFTO,RS setup,26.21,96.0,Software & Cloud,True,-0111-0,Mixed
+2026-12-08,PRCH,RS setup,22.81,93.0,Software & Cloud,True,1011110,Mixed
+2026-12-08,PLTR,Weekly scan,184.42,81.0,Software & Cloud,True,1010100,Mixed
+2026-12-08,AMPH,Weekly scan,29.69,87.0,Pharma,True,0010100,Mixed
+2026-12-08,GCT,Weekly scan,70.51,90.0,Consumer Discretionary,False,01111-0,Mixed
+2026-12-08,FWRD,Weekly scan,22.0,89.0,Transports,False,1000110,Mixed
+2026-12-08,BLKB,Weekly scan,52.77,74.0,Software & Cloud,True,0001000,Mixed
+2026-12-08,GLOB,Weekly scan,47.04,73.0,Software & Cloud,True,00010-0,Mixed
+2026-12-08,RKT,Weekly scan,15.26,77.0,Banks,False,1000000,Mixed
+2026-12-08,ARXS,Weekly scan,53.65,65.0,Aerospace & Defense,False,-0110-0,Mixed
+2026-12-08,EE,Weekly scan,38.73,68.0,Utilities,False,0111010,Mixed
+2026-12-08,ATRO,Weekly scan,64.18,59.0,Aerospace & Defense,False,1000010,Mixed
+2026-12-08,FRVO,Weekly scan,11.42,59.0,Infrastructure,True,--000-0,Mixed
+2026-12-08,MASS,Weekly scan,10.28,65.0,Industrials,False,0001010,Mixed
+2026-12-08,FTAI,Weekly scan,175.03,54.0,Aerospace & Defense,False,10000-0,Mixed
+2026-12-08,SEI,Weekly scan,64.92,58.0,Oil Services,False,1000010,Mixed
+2026-12-08,TDW,Weekly scan,80.3,57.0,Oil Services,False,0001010,Mixed
+2026-12-08,BROS,Weekly scan,36.82,55.0,Consumer Discretionary,False,1000010,Mixed
+2026-12-08,VIAV,Weekly scan,31.68,55.0,Semiconductors,False,1000010,Mixed
+2026-12-08,BLLN,Weekly scan,103.91,54.0,Health Services,False,0000010,Mixed
+2026-12-08,DELL,Weekly scan,341.99,37.0,Software & Cloud,True,1100010,Mixed
+2026-12-08,RDDT,Weekly scan,96.7,34.0,Communication Services,False,0000010,Mixed
