@@ -1,35 +1,35 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "regime": "Mixed",
  "setups": [
-  "LFTO",
-  "LLY",
-  "PRCH",
+  "ARQT",
+  "RARE",
+  "RGR",
+  "TSN",
   "WMG"
  ],
  "turners": [
-  "BOAT",
-  "SHLD",
-  "AMLP",
-  "IDGT",
-  "XLV"
+  "XHB",
+  "DRAM",
+  "OIH",
+  "XLB",
+  "IDGT"
  ],
  "prev": {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "regime": "Mixed",
   "setups": [
-   "ELAN",
+   "LFTO",
    "LLY",
-   "SONO",
-   "VTRS",
+   "PRCH",
    "WMG"
   ],
   "turners": [
+   "BOAT",
    "SHLD",
-   "QTUM",
-   "SKYY",
+   "AMLP",
    "IDGT",
-   "SCHH"
+   "XLV"
   ]
  }
 }

@@ -409,3 +409,24 @@ date,symbol,source,price,rs,theme,lead_theme,cs,regime
 2026-12-08,BLLN,Weekly scan,103.91,54.0,Health Services,False,0000010,Mixed
 2026-12-08,DELL,Weekly scan,341.99,37.0,Software & Cloud,True,1100010,Mixed
 2026-12-08,RDDT,Weekly scan,96.7,34.0,Communication Services,False,0000010,Mixed
+2026-12-09,RARE,RS setup,19.63,96.0,Biotech,True,0000110,Mixed
+2026-12-09,ARQT,RS setup,31.31,96.0,Biotech,True,0-11110,Mixed
+2026-12-09,RGR,RS setup,53.04,96.0,Aerospace & Defense,True,1-10100,Mixed
+2026-12-09,ZS,Weekly scan,275.07,98.0,Cybersecurity,True,1011100,Mixed
+2026-12-09,VVX,Weekly scan,82.05,79.0,Aerospace & Defense,True,0010010,Mixed
+2026-12-09,PI,Weekly scan,188.89,74.0,Semiconductors,False,0011010,Mixed
+2026-12-09,HNGE,Weekly scan,120.35,81.0,Health Services,False,1011110,Mixed
+2026-12-09,MTW,Weekly scan,24.58,80.0,Infrastructure,False,1-10100,Mixed
+2026-12-09,CSTL,Weekly scan,36.62,77.0,Health Services,False,0011000,Mixed
+2026-12-09,BTSG,Weekly scan,67.92,76.0,Health Services,False,1010010,Mixed
+2026-12-09,MPWR,Weekly scan,1357.8,68.0,Semiconductors,False,1000010,Mixed
+2026-12-09,VCTR,Weekly scan,125.41,69.0,Capital Markets,False,0-10010,Mixed
+2026-12-09,LIFE,Weekly scan,36.24,66.0,Insurance,False,-100010,Mixed
+2026-12-09,CSQR,Weekly scan,16.32,63.0,Technology,False,---00-0,Mixed
+2026-12-09,MRVL,Weekly scan,153.88,46.0,Semiconductors,False,1000010,Mixed
+2026-12-09,LITE,Weekly scan,582.62,42.0,AI Infrastructure,False,1000010,Mixed
+2026-12-09,WGS,Weekly scan,63.38,50.0,Health Services,False,0000000,Mixed
+2026-12-09,WIX,Weekly scan,64.69,40.0,Software & Cloud,True,00000-0,Mixed
+2026-12-09,BE,Weekly scan,193.59,39.0,Industrials,False,1000010,Mixed
+2026-12-09,COHU,Weekly scan,41.55,39.0,Industrials,False,1000010,Mixed
+2026-12-09,NPCE,Weekly scan,9.16,8.0,Medical Devices,False,0000010,Mixed

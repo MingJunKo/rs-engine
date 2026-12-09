@@ -1,15 +1,15 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "rows": [
   {
-   "t": "PRCH",
+   "t": "RGR",
    "src": "RS setups",
    "mkt": "SPY",
    "go": false,
-   "rs": 93,
-   "price": 22.81,
-   "pivot": 22.95,
-   "adr": 5.1
+   "rs": 96,
+   "price": 53.04,
+   "pivot": 54.52,
+   "adr": 3.9
   }
  ],
  "mkt_wmacd": {
@@ -18,7 +18,7 @@
  },
  "exposure": {
   "pct": 0,
-  "why": "0/2 index W-MACD green, 2/7 gauges risk-on, breadth 44%",
+  "why": "0/2 index W-MACD green, 2/7 gauges risk-on, breadth 46%",
   "note": "cash \u2014 no new longs"
  }
 }
