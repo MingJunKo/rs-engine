@@ -1,4 +1,4 @@
-###Pre-market 09 Dec: earnings or RS 70+
-MOD,CHWY,AVAV,NAVN,CBIO
-###Pre-market 09 Dec: other gappers
-MBX,SMX,DNTH,NRIX
+###Pre-market 10 Dec: earnings or RS 70+
+FEIM,LAES
+###Pre-market 10 Dec: other gappers
+VNDA,MATW,CUE
