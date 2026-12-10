@@ -1,122 +1,122 @@
 symbol,category,theme,name,rs_rating,rs_chg_1w,rank,rank_chg,rs_win_1m,rs_1m,chg_1d,chg_1w,chg_1m,chg_3m,off_high,breadth_50,quadrant,style
-RSPC,EW Sector,Communication Services,Equal Weight Communication,93,5,1.0,2.0,55.0,5.45,-0.13,2.29,4.17,4.34,-4.44,,Leading,growth
-RSPS,EW Sector,Consumer Staples,Equal Weight Staples,89,0,2.0,0.0,55.0,1.11,-0.92,-0.71,-0.12,8.05,-1.77,,Weakening,defensive
-RSPH,EW Sector,Health Care,Equal Weight Health Care,84,-3,3.0,2.0,40.0,-1.41,-0.52,0.2,-2.61,12.41,-2.98,,Weakening,defensive
-RSPR,EW Sector,Real Estate,Equal Weight Real Estate,80,8,4.0,3.0,55.0,-0.15,0.24,0.31,-1.37,3.28,-5.03,,Leading,defensive
-RSPU,EW Sector,Utilities,Equal Weight Utilities,79,-17,5.0,-4.0,50.0,1.57,0.04,-1.41,0.33,4.24,-5.87,,Weakening,defensive
-RSPN,EW Sector,Industrials,Equal Weight Industrials,77,-11,6.0,-2.0,60.0,1.53,0.77,-0.96,0.29,4.45,-4.82,,Leading,cyclical
-RSPD,EW Sector,Consumer Discretionary,Equal Weight Discretionary,71,-6,7.0,-1.0,45.0,-2.29,0.91,-0.56,-3.48,6.3,-5.02,,Leading,growth
-RSPG,EW Sector,Energy,Equal Weight Energy,57,10,8.0,1.0,75.0,2.94,0.38,-1.75,1.69,-5.82,-10.19,,Lagging,cyclical
-RSPM,EW Sector,Materials,Equal Weight Materials,54,25,9.0,2.0,40.0,-1.43,1.24,0.18,-2.63,1.01,-4.49,,Leading,cyclical
-RSPT,EW Sector,Technology,Equal Weight Technology,53,12,10.0,0.0,55.0,0.5,0.58,-0.19,-0.72,-6.19,-14.5,,Lagging,growth
-RSPF,EW Sector,Financials,Equal Weight Financials,36,-27,11.0,-3.0,45.0,-2.21,-0.5,-2.13,-3.4,-0.7,-4.89,,Lagging,cyclical
-BUG,Group,Cybersecurity,Cybersecurity (Global X),99,1,1.0,1.0,55.0,23.92,-4.59,9.57,22.41,37.2,-4.59,91.0,Leading,growth
-HACK,Group,Cybersecurity,Cybersecurity (ETFMG),98,-1,2.0,-1.0,60.0,22.14,-3.51,8.61,20.65,26.52,-3.51,86.0,Leading,growth
-CIBR,Group,Cybersecurity,Cybersecurity (First Trust),97,0,3.0,0.0,55.0,17.17,-2.62,7.21,15.75,16.39,-2.62,70.0,Leading,growth
-PEJ,Group,Leisure & Travel,Leisure & Travel,97,4,4.0,2.0,60.0,3.74,0.78,1.5,2.48,12.09,0.0,73.0,Leading,cyclical
-PBE,Group,Biotech,Dynamic Biotech,96,20,5.0,14.0,50.0,2.39,1.39,0.4,1.14,9.65,-2.56,73.0,Leading,defensive
-IBB,Group,Biotech,Biotech Megacap,94,3,6.0,2.0,50.0,3.89,0.39,-0.45,2.62,11.2,-1.31,63.0,Leading,defensive
-PHO,Group,Water,Water Purification & Infrastructure,93,-2,7.0,-2.0,60.0,1.74,0.09,-0.55,0.5,14.38,-1.18,75.0,Weakening,defensive
-WCLD,Group,Software & Cloud,Cloud Computing (WisdomTree),92,26,8.0,19.0,65.0,3.97,-3.16,0.83,2.7,9.54,-8.92,58.0,Lagging,growth
-SHLD,Group,Aerospace & Defense,Global Defense Tech,91,41,9.0,32.0,65.0,6.73,1.52,3.82,5.44,3.93,-17.44,100.0,Leading,cyclical
-PPH,Group,Pharma,Large-Cap Pharmaceutical,90,8,10.0,3.0,50.0,0.89,-0.65,0.36,-0.34,10.62,-1.48,80.0,Weakening,defensive
-XHB,Group,Homebuilders,Homebuilders (Equal),88,27,11.0,20.0,50.0,-0.93,2.64,1.37,-2.13,7.6,-13.75,53.0,Leading,cyclical
-BOAT,Group,Shipping,Global Shipping,88,21,12.0,13.0,70.0,9.33,0.67,2.9,8.0,1.01,-8.01,0.0,Lagging,cyclical
-PPA,Group,Aerospace & Defense,Aerospace & Defense (Invesco),87,18,13.0,11.0,60.0,4.4,1.59,1.7,3.13,2.55,-11.12,83.0,Leading,cyclical
-ITA,Group,Aerospace & Defense,Aerospace & Defense,86,16,14.0,9.0,60.0,4.52,2.07,1.77,3.25,1.8,-12.23,68.0,Leading,cyclical
-CGW,Group,Water,Water (Invesco),85,-7,15.0,-8.0,55.0,1.02,0.2,-0.24,-0.21,3.78,-4.37,82.0,Leading,defensive
-CLOU,Group,Software & Cloud,Cloud Computing (Global X),83,25,16.0,18.0,55.0,4.29,-1.97,0.79,3.02,-0.85,-12.08,38.0,Lagging,growth
-XSW,Group,Software & Cloud,Software (Equal),81,3,17.0,0.0,60.0,1.31,-1.93,-0.27,0.07,7.17,-4.08,52.0,Weakening,growth
-IGF,Group,Infrastructure,Global Infrastructure Assets,80,-17,18.0,-14.0,60.0,1.34,-0.16,-0.86,0.11,3.98,-2.63,100.0,Leading,defensive
-SKYY,Group,Software & Cloud,Cloud Computing (First Trust),78,26,19.0,20.0,45.0,3.55,-1.66,2.34,2.29,-1.56,-11.85,40.0,Lagging,growth
-ITB,Group,Homebuilders,Homebuilders,76,11,20.0,8.0,40.0,-3.76,2.46,-0.03,-4.93,8.08,-15.75,73.0,Leading,cyclical
-XHS,Group,Health Services,Healthcare Facilities & Services,76,-9,21.0,-11.0,35.0,-2.13,-0.2,0.67,-3.32,5.0,-5.1,62.0,Weakening,defensive
-IYR,Group,REITs,Real Estate (iShares),74,14,22.0,10.0,60.0,0.03,0.27,0.81,-1.19,2.74,-4.25,70.0,Leading,defensive
-XBI,Group,Biotech,Biotech (Equal),71,-8,23.0,-7.0,45.0,3.57,1.87,-2.29,2.31,2.36,-5.33,55.0,Leading,growth
-IGV,Group,Software & Cloud,Software (Expanded Tech),70,14,24.0,11.0,55.0,1.0,-1.38,0.83,-0.23,0.03,-10.15,46.0,Lagging,growth
-IHI,Group,Medical Devices,Medical Devices,69,-17,25.0,-16.0,50.0,-2.85,-1.39,-1.3,-4.03,10.6,-12.38,53.0,Weakening,defensive
-XHE,Group,Medical Devices,Health Equipment (Equal),67,-13,26.0,-11.0,50.0,-1.97,-0.94,-1.24,-3.16,4.56,-5.92,57.0,Leading,defensive
-IDGT,Group,AI Infrastructure,Digital Infra & Data Centers,66,15,27.0,13.0,50.0,2.93,0.94,1.78,1.68,-6.87,-20.64,48.0,Improving,growth
-IFRA,Group,Infrastructure,Infrastructure (iShares),64,-16,28.0,-14.0,60.0,2.34,0.76,-1.3,1.09,0.76,-8.67,80.0,Leading,cyclical
-XAR,Group,Aerospace & Defense,Aerospace & Defense (Equal),63,9,29.0,8.0,60.0,0.82,2.85,2.41,-0.41,-3.72,-20.62,64.0,Leading,cyclical
-PAVE,Group,Infrastructure,U.S. Infrastructure,62,7,30.0,6.0,55.0,1.61,1.79,-0.59,0.38,0.32,-10.61,48.0,Leading,cyclical
-ARKG,Group,Biotech,ARK Genomics,61,-14,31.0,-11.0,45.0,-6.13,0.36,-3.2,-7.27,-1.41,-21.19,40.0,Lagging,growth
-KIE,Group,Insurance,Insurance,59,-17,32.0,-14.0,50.0,-0.39,-0.64,-1.92,-1.6,2.81,-3.74,57.0,Weakening,cyclical
-XPH,Group,Pharma,Pharmaceuticals (Equal),59,-12,33.0,-11.0,50.0,2.58,2.08,-1.97,1.34,0.45,-7.76,63.0,Leading,defensive
-XRT,Group,Retail,Retail,58,-4,34.0,-4.0,30.0,-5.04,1.12,-1.12,-6.2,4.29,-7.14,44.0,Lagging,cyclical
-SCHH,Group,REITs,U.S. REITs,56,-11,35.0,-9.0,55.0,-1.02,-0.81,-0.38,-2.22,1.94,-5.44,72.0,Leading,defensive
-PBJ,Group,Food & Beverage,Food & Beverage,52,28,36.0,23.0,45.0,-2.25,-0.94,0.04,-3.44,-0.24,-7.63,58.0,Lagging,defensive
-IBUY,Group,Internet & E-commerce,Global E-commerce,51,21,37.0,19.0,40.0,-4.92,1.14,0.01,-6.08,1.04,-11.4,33.0,Lagging,growth
-IHF,Group,Health Services,Health Care Providers,49,4,38.0,6.0,45.0,-3.8,0.14,0.67,-4.97,0.34,-7.13,40.0,Lagging,defensive
-OIH,Group,Oil Services,Oil Services,48,27,39.0,23.0,50.0,2.5,2.24,-0.82,1.26,-13.11,-19.57,29.0,Improving,cyclical
-XES,Group,Oil Services,Oil & Gas Equip & Services,46,24,40.0,21.0,55.0,4.03,2.2,-1.33,2.77,-16.88,-24.3,29.0,Improving,cyclical
-DRAM,Group,Semiconductors,Memory,45,26,41.0,23.0,50.0,1.96,5.68,0.29,0.72,-28.14,-47.87,0.0,Improving,growth
-QTUM,Group,Quantum,Quantum Computing,44,11,42.0,11.0,45.0,-1.04,1.53,0.34,-2.25,-11.98,-23.93,28.0,Improving,growth
-FCG,Group,Oil & Gas E&P,Natural Gas E&P,43,6,43.0,6.0,60.0,1.7,0.0,-3.47,0.47,-11.53,-14.08,20.0,Lagging,cyclical
-GDX,Group,Gold & Silver,Gold Miners,42,-12,44.0,-6.0,45.0,-6.73,3.41,5.89,-7.86,-12.25,-27.25,44.0,Improving,defensive
-UFO,Group,Space,Space Industry,41,-18,45.0,-12.0,50.0,-2.81,0.88,-1.26,-3.99,-6.72,-41.06,64.0,Improving,growth
-JETS,Group,Airlines,Airlines,41,-33,46.0,-25.0,30.0,-5.77,2.7,-1.99,-6.92,0.97,-16.16,50.0,Leading,cyclical
-XTN,Group,Transports,Trucking,40,-44,47.0,-35.0,55.0,-1.23,1.31,-2.85,-2.43,-0.89,-14.23,45.0,Leading,cyclical
-IYT,Group,Transports,Transportation,38,-46,48.0,-37.0,40.0,-1.78,0.2,-3.41,-2.97,-0.76,-9.56,45.0,Improving,cyclical
-XOP,Group,Oil & Gas E&P,Oil & Gas E&P,37,6,49.0,6.0,55.0,-1.19,0.19,-3.32,-2.39,-12.69,-17.03,10.0,Lagging,cyclical
-AMLP,Group,Midstream,Energy MLPs,37,0,50.0,0.0,60.0,2.06,-0.24,-1.38,0.82,-8.37,-9.09,27.0,Improving,cyclical
-XSD,Group,Semiconductors,Semiconductors (Equal),34,-10,51.0,-6.0,40.0,-6.86,3.25,-3.04,-7.99,-16.55,-36.98,13.0,Improving,growth
-USO,Group,Crude Oil,Crude Oil,33,-30,52.0,-23.0,50.0,-2.63,0.04,-5.66,-3.81,-13.36,-19.06,,Lagging,cyclical
-GRID,Group,Infrastructure,Smart Grid Infrastructure,32,-11,53.0,-7.0,50.0,-0.54,0.95,-2.26,-1.75,-10.61,-20.39,29.0,Improving,cyclical
-SIL,Group,Gold & Silver,Silver Miners,31,-8,54.0,-7.0,50.0,-7.88,3.59,7.32,-9.0,-21.07,-35.58,28.0,Improving,defensive
-BETZ,Group,Leisure & Travel,Sports Betting,29,27,55.0,25.0,40.0,-1.47,0.27,3.58,-2.67,-15.87,-23.92,33.0,Improving,cyclical
-AIQ,Group,AI & Robotics,Artificial Intelligence,28,5,56.0,4.0,50.0,-2.63,0.71,-1.31,-3.81,-10.38,-19.4,29.0,Improving,growth
-CHAT,Group,AI & Robotics,Generative AI,27,-5,57.0,-3.0,50.0,-2.15,1.29,-2.48,-3.34,-21.63,-33.76,26.0,Improving,growth
-ARKX,Group,Space,Space Exploration,25,5,58.0,5.0,45.0,-4.77,3.48,-0.04,-5.93,-10.78,-25.15,48.0,Improving,growth
-SOXX,Group,Semiconductors,Semiconductors (iShares),24,-2,59.0,-1.0,50.0,-6.5,3.51,-3.97,-7.64,-21.36,-37.88,7.0,Improving,growth
-IPAY,Group,Fintech,Digital Payments & Fintech,24,-22,60.0,-17.0,40.0,-4.68,-0.42,-2.19,-5.84,-2.11,-10.45,38.0,Lagging,growth
-LYTE,Group,AI Infrastructure,Photonics / Optics,23,-26,61.0,-19.0,55.0,-1.34,2.82,-9.22,-2.54,-39.02,,0.0,Improving,growth
-KWEB,Group,China,China Internet,20,11,62.0,10.0,20.0,-9.14,-0.09,0.32,-10.24,-10.72,-42.06,40.0,Improving,growth
-MOO,Group,Agriculture,Agricultural Producers,18,-10,63.0,-6.0,50.0,-3.02,0.6,-0.46,-4.2,-7.17,-9.32,38.0,Lagging,cyclical
-NCLD,Group,AI Infrastructure,Neocloud / GPU-as-a-Service,17,-17,64.0,-12.0,50.0,-14.51,7.01,-7.73,-15.55,-49.41,,6.0,Improving,growth
-KCE,Group,Capital Markets,Capital Markets,16,-22,65.0,-17.0,25.0,-4.31,0.01,-1.69,-5.48,-6.87,-11.14,48.0,Improving,cyclical
-SMH,Group,Semiconductors,Semiconductors (VanEck),15,4,66.0,4.0,45.0,-9.49,3.04,-4.32,-10.6,-22.22,-34.86,12.0,Lagging,growth
-GLD,Group,Gold & Silver,Gold,14,11,67.0,12.0,50.0,-5.92,2.35,5.16,-7.07,-11.01,-28.87,,Improving,defensive
-ROBO,Group,AI & Robotics,Robotics & Automation,13,3,68.0,3.0,50.0,-5.1,0.76,-1.76,-6.26,-11.82,-24.04,20.0,Improving,growth
-SLX,Group,Metals & Mining,Steel,12,5,69.0,4.0,55.0,-2.99,0.74,1.05,-4.18,-12.11,-15.94,33.0,Improving,cyclical
-XME,Group,Metals & Mining,Metals & Mining,11,-3,70.0,-4.0,45.0,-7.64,2.6,-0.77,-8.76,-21.58,-32.2,16.0,Improving,cyclical
-TAN,Group,Solar,Solar,9,-26,71.0,-20.0,40.0,-15.39,0.88,-2.33,-16.42,-19.73,-48.92,31.0,Improving,growth
-COPX,Group,Metals & Mining,Copper Miners,8,1,72.0,2.0,55.0,-13.3,1.7,1.18,-14.35,-27.27,-33.18,11.0,Improving,cyclical
-BOTZ,Group,AI & Robotics,Robotics & AI,7,-6,73.0,-6.0,45.0,-3.69,0.5,-2.69,-4.86,-12.74,-27.11,11.0,Improving,growth
-FXI,Group,China,China Large-Caps,7,1,74.0,1.0,30.0,-8.58,-0.22,-1.45,-9.69,-8.88,-22.67,,Lagging,growth
-URNM,Group,Uranium,Uranium Miners,6,-12,75.0,-10.0,50.0,-12.93,0.56,-2.33,-13.99,-30.88,-55.04,14.0,Improving,cyclical
-KRE,Group,Banks,Regional Banks,5,-7,76.0,-7.0,20.0,-10.21,-0.73,-4.82,-11.3,-11.23,-15.92,1.0,Lagging,cyclical
-KBE,Group,Banks,Large-cap Banking,4,-8,77.0,-9.0,20.0,-9.26,-0.84,-4.72,-10.37,-10.96,-15.57,5.0,Lagging,cyclical
-CARZ,Group,Autos & EV,Automobiles,3,-2,78.0,-2.0,45.0,-7.67,1.16,-3.42,-8.79,-19.6,-30.86,16.0,Improving,growth
-ETH,Group,Crypto,Ethereum,3,0,79.0,-1.0,30.0,-28.38,4.9,-10.26,-29.26,-38.85,-55.03,,Lagging,growth
-IBIT,Group,Crypto,Bitcoin,2,-2,80.0,-3.0,30.0,-32.14,5.66,-15.87,-32.96,-35.05,-48.83,,Lagging,growth
-TLT,Index,Long Bonds,20+ Year Treasury Bonds,72,47,1.0,6.0,50.0,0.13,0.86,1.59,-1.09,1.19,-7.59,,Lagging,defensive
-RSP,Index,Benchmark,S&P 500 Equal Weight,63,-1,2.0,-1.0,0.0,0.0,0.22,-0.62,-1.22,2.77,-2.27,,,neutral
-QQQE,Index,Nasdaq-100 EW,Nasdaq-100 Equal Weight,47,7,3.0,0.0,50.0,-0.15,0.73,-0.67,-1.37,-2.93,-8.48,,Improving,growth
-SPMO,Index,Momentum,S&P 500 Momentum,30,14,4.0,4.0,50.0,-0.58,1.52,-0.48,-1.79,-13.4,-20.96,,Improving,growth
-DIA,Index,Dow 30,Dow 30,29,-13,5.0,-3.0,45.0,-1.7,0.02,-0.98,-2.9,-2.17,-6.07,,Improving,neutral
-QQQ,Index,Nasdaq-100,Nasdaq-100,26,-3,6.0,-1.0,55.0,-2.59,0.61,-1.89,-3.78,-7.66,-13.95,,Lagging,growth
-IWM,Index,Small Caps,Russell 2000,22,-14,7.0,-3.0,45.0,-2.38,0.72,-1.64,-3.56,-5.06,-10.47,,Improving,cyclical
-SPY,Index,S&P 500,S&P 500,19,-8,8.0,-2.0,40.0,-2.53,0.05,-1.91,-3.71,-4.13,-6.97,,Lagging,neutral
-IEF,Macro,Treasuries,7-10 Year Treasuries,73,53,1.0,0.0,50.0,0.64,0.43,0.94,-0.59,0.77,-4.03,,Lagging,neutral
-HYG,Macro,Credit,High Yield Corporate Bonds,12,4,2.0,0.0,50.0,-0.3,0.17,0.01,-1.51,-1.96,-3.03,,Lagging,neutral
-XLP,SPDR Sector,Consumer Staples,Consumer Staples,95,5,1.0,2.0,50.0,1.79,-0.64,-0.31,0.55,10.71,-1.39,76.0,Weakening,defensive
-XLV,SPDR Sector,Health Care,Health Care,84,3,2.0,3.0,45.0,-1.2,-0.7,-0.02,-2.4,11.38,-3.08,66.0,Weakening,defensive
-XLRE,SPDR Sector,Real Estate,Real Estate,82,11,3.0,3.0,60.0,0.23,0.29,0.94,-0.99,3.54,-3.13,77.0,Leading,defensive
-XLC,SPDR Sector,Communication Services,Communication Services,75,-8,4.0,0.0,50.0,4.99,-0.38,0.7,3.71,0.19,-6.43,59.0,Leading,growth
-XLU,SPDR Sector,Utilities,Utilities,68,-26,5.0,-4.0,50.0,1.07,0.0,-1.75,-0.16,3.58,-6.49,87.0,Weakening,defensive
-XLB,SPDR Sector,Materials,Materials,67,26,6.0,4.0,40.0,-0.99,1.27,0.43,-2.19,2.48,-3.93,62.0,Leading,cyclical
-XLE,SPDR Sector,Energy,Energy,65,13,7.0,2.0,75.0,2.67,0.26,-1.29,1.42,-2.67,-10.28,19.0,Lagging,cyclical
-XLY,SPDR Sector,Consumer Discretionary,Consumer Discretionary,54,-39,8.0,-6.0,40.0,-2.36,-0.41,-3.83,-3.55,4.47,-5.69,62.0,Weakening,growth
-XLI,SPDR Sector,Industrials,Industrials,50,-18,9.0,-2.0,50.0,1.05,1.09,-1.35,-0.18,-0.89,-9.37,70.0,Improving,cyclical
-XLF,SPDR Sector,Financials,Financials,39,-20,10.0,-2.0,45.0,-1.89,-0.3,-1.77,-3.09,-0.83,-5.07,47.0,Lagging,cyclical
-XLK,SPDR Sector,Technology,Technology,20,5,11.0,0.0,55.0,-4.7,0.83,-1.95,-5.86,-13.05,-20.36,33.0,Lagging,growth
-IVE,Segment,Large Value,Large-Cap 500 Value,60,-13,1.0,0.0,45.0,0.19,-0.05,-0.79,-1.03,2.37,-2.24,,Lagging,cyclical
-IJK,Segment,Mid Growth,MidCap 400 Growth,55,-2,2.0,0.0,60.0,0.53,0.8,0.0,-0.69,-1.26,-8.35,,Improving,growth
-IJT,Segment,Small Growth,Small-Cap 600 Growth,50,2,3.0,1.0,55.0,-0.24,0.93,-0.35,-1.45,-0.79,-8.22,,Improving,growth
-IJH,Segment,Mid Cap,MidCap 400,46,-4,4.0,-1.0,50.0,-0.66,0.55,-0.65,-1.87,-0.86,-6.92,,Improving,cyclical
-IJR,Segment,Small Cap,Small-Cap 600,35,2,5.0,1.0,30.0,-1.8,0.72,-0.93,-2.99,-2.45,-8.28,,Improving,cyclical
-IJJ,Segment,Mid Value,MidCap 400 Value,33,-13,6.0,-1.0,35.0,-1.83,0.31,-1.27,-3.03,-0.46,-5.45,,Lagging,cyclical
-IJS,Segment,Small Value,Small-Cap 600 Value,21,4,7.0,1.0,25.0,-3.29,0.47,-1.51,-4.47,-4.06,-8.68,,Lagging,cyclical
-IVV,Segment,Large Cap,S&P 500,16,-8,8.0,-1.0,40.0,-2.55,0.03,-1.94,-3.74,-4.16,-7.0,,Lagging,neutral
-IVW,Segment,Large Growth,Large-Cap 500 Growth,10,-6,9.0,0.0,45.0,-5.04,0.12,-3.01,-6.19,-9.58,-14.57,,Lagging,growth
+RSPC,EW Sector,Communication Services,Equal Weight Communication,92,21,1.0,5.0,60.0,6.91,-1.0,2.62,2.73,2.21,-5.39,,Leading,growth
+RSPS,EW Sector,Consumer Staples,Equal Weight Staples,91,0,2.0,0.0,60.0,2.46,-1.24,-1.79,-1.55,6.6,-2.99,,Weakening,defensive
+RSPH,EW Sector,Health Care,Equal Weight Health Care,84,-2,3.0,1.0,45.0,-0.57,-2.21,-1.67,-4.46,9.44,-5.13,,Weakening,defensive
+RSPU,EW Sector,Utilities,Equal Weight Utilities,74,-22,4.0,-3.0,55.0,2.59,-1.64,-3.33,-1.42,2.83,-7.41,,Leading,defensive
+RSPR,EW Sector,Real Estate,Equal Weight Real Estate,71,7,5.0,2.0,60.0,1.11,-1.9,-1.33,-2.84,0.07,-6.83,,Leading,defensive
+RSPD,EW Sector,Consumer Discretionary,Equal Weight Discretionary,68,-13,6.0,-1.0,50.0,-1.29,-2.38,-2.67,-5.14,3.0,-7.28,,Leading,growth
+RSPG,EW Sector,Energy,Equal Weight Energy,64,32,7.0,4.0,75.0,2.78,-1.96,-2.2,-1.23,-7.82,-11.96,,Lagging,cyclical
+RSPN,EW Sector,Industrials,Equal Weight Industrials,56,-32,8.0,-5.0,55.0,0.86,-3.35,-4.99,-3.08,-0.02,-8.01,,Leading,cyclical
+RSPT,EW Sector,Technology,Equal Weight Technology,48,2,9.0,0.0,50.0,-0.69,-4.1,-6.87,-4.57,-12.24,-18.01,,Lagging,growth
+RSPM,EW Sector,Materials,Equal Weight Materials,33,-17,10.0,-2.0,40.0,-2.51,-3.81,-4.66,-6.31,-3.04,-8.13,,Lagging,cyclical
+RSPF,EW Sector,Financials,Equal Weight Financials,24,-17,11.0,-1.0,45.0,-3.15,-3.13,-4.06,-6.94,-4.25,-7.87,,Lagging,cyclical
+PEJ,Group,Leisure & Travel,Leisure & Travel,99,6,1.0,5.0,65.0,6.43,-0.77,0.67,2.27,10.02,-0.77,64.0,Leading,cyclical
+BUG,Group,Cybersecurity,Cybersecurity (Global X),98,-1,2.0,-1.0,50.0,25.05,-3.3,-4.94,20.16,34.69,-7.73,83.0,Leading,growth
+HACK,Group,Cybersecurity,Cybersecurity (ETFMG),97,-1,3.0,-1.0,55.0,22.7,-2.77,-3.85,17.9,23.69,-6.18,77.0,Leading,growth
+CIBR,Group,Cybersecurity,Cybersecurity (First Trust),95,-2,4.0,-1.0,50.0,16.8,-3.08,-4.09,12.24,12.51,-5.62,62.0,Leading,growth
+SHLD,Group,Aerospace & Defense,Global Defense Tech,94,28,5.0,24.0,70.0,7.96,-0.62,0.69,3.74,3.34,-17.95,83.0,Leading,cyclical
+IBB,Group,Biotech,Biotech Megacap,93,0,6.0,1.0,50.0,4.96,-2.79,-3.43,0.86,7.95,-4.06,51.0,Leading,defensive
+PBE,Group,Biotech,Dynamic Biotech,90,10,7.0,10.0,50.0,3.39,-2.96,-3.07,-0.65,6.55,-5.44,64.0,Leading,defensive
+PPH,Group,Pharma,Large-Cap Pharmaceutical,89,4,8.0,3.0,55.0,1.3,-2.05,-1.47,-2.66,8.51,-3.5,56.0,Weakening,defensive
+WCLD,Group,Software & Cloud,Cloud Computing (WisdomTree),88,5,9.0,5.0,60.0,4.06,-3.72,-4.94,-0.0,5.72,-12.3,38.0,Lagging,growth
+BOAT,Group,Shipping,Global Shipping,88,36,10.0,31.0,65.0,11.17,-2.89,1.09,6.82,-3.74,-10.67,50.0,Lagging,cyclical
+ITA,Group,Aerospace & Defense,Aerospace & Defense,87,14,11.0,12.0,60.0,4.17,-2.14,-1.79,0.1,-0.68,-14.1,64.0,Leading,cyclical
+PHO,Group,Water,Water Purification & Infrastructure,86,-8,12.0,-7.0,60.0,1.62,-3.2,-3.92,-2.35,10.04,-4.34,57.0,Weakening,defensive
+XHB,Group,Homebuilders,Homebuilders (Equal),85,9,13.0,7.0,50.0,0.65,-3.78,-3.16,-3.29,1.91,-17.01,38.0,Leading,cyclical
+PPA,Group,Aerospace & Defense,Aerospace & Defense (Invesco),84,12,14.0,10.0,60.0,4.21,-1.94,-1.97,0.14,-0.13,-12.84,74.0,Leading,cyclical
+XSW,Group,Software & Cloud,Software (Equal),82,8,15.0,7.0,55.0,2.01,-2.93,-3.86,-1.97,3.03,-6.89,42.0,Weakening,growth
+IHI,Group,Medical Devices,Medical Devices,81,2,16.0,2.0,55.0,-1.96,-2.67,-2.15,-5.79,7.7,-14.72,42.0,Weakening,defensive
+XBI,Group,Biotech,Biotech (Equal),80,0,17.0,-1.0,45.0,5.02,-2.52,-4.94,0.92,0.18,-7.71,48.0,Leading,growth
+ITB,Group,Homebuilders,Homebuilders,79,2,18.0,1.0,40.0,-1.67,-3.87,-3.95,-5.51,2.36,-19.01,64.0,Leading,cyclical
+XHE,Group,Medical Devices,Health Equipment (Equal),76,5,19.0,6.0,45.0,-1.26,-2.96,-2.02,-5.12,0.93,-8.7,46.0,Leading,defensive
+SCHH,Group,REITs,U.S. REITs,76,7,20.0,7.0,60.0,1.23,-1.46,-1.19,-2.72,0.85,-5.89,66.0,Leading,defensive
+CLOU,Group,Software & Cloud,Cloud Computing (Global X),75,14,21.0,11.0,50.0,3.74,-4.16,-4.69,-0.31,-4.83,-15.73,33.0,Lagging,growth
+ARKG,Group,Biotech,ARK Genomics,73,3,22.0,4.0,45.0,-5.54,-6.12,-8.6,-9.23,-7.81,-26.02,30.0,Lagging,growth
+SKYY,Group,Software & Cloud,Cloud Computing (First Trust),72,13,23.0,10.0,40.0,2.98,-3.74,-4.15,-1.04,-6.36,-15.15,26.0,Lagging,growth
+IYR,Group,REITs,Real Estate (iShares),71,12,24.0,10.0,65.0,1.22,-1.76,-1.23,-2.74,0.15,-5.93,66.0,Leading,defensive
+XHS,Group,Health Services,Healthcare Facilities & Services,70,-18,25.0,-16.0,40.0,-1.79,-1.85,-1.88,-5.63,2.47,-6.86,54.0,Weakening,defensive
+IGV,Group,Software & Cloud,Software (Expanded Tech),69,4,26.0,4.0,50.0,1.37,-3.46,-4.42,-2.59,-3.73,-13.26,34.0,Lagging,growth
+XAR,Group,Aerospace & Defense,Aerospace & Defense (Equal),67,13,27.0,12.0,60.0,1.14,-2.32,-2.26,-2.81,-6.45,-22.46,60.0,Leading,cyclical
+USO,Group,Crude Oil,Crude Oil,67,23,28.0,17.0,55.0,0.3,-0.65,-2.75,-3.62,-11.99,-19.58,,Lagging,cyclical
+XPH,Group,Pharma,Pharmaceuticals (Equal),65,-11,29.0,-8.0,45.0,1.45,-3.0,-4.71,-2.52,-1.85,-10.53,53.0,Leading,defensive
+XRT,Group,Retail,Retail,63,-5,30.0,-2.0,35.0,-4.16,-2.18,-2.25,-7.91,0.61,-9.17,38.0,Lagging,cyclical
+CGW,Group,Water,Water (Invesco),63,-27,31.0,-23.0,60.0,1.97,-2.44,-3.18,-2.01,1.18,-6.71,59.0,Leading,defensive
+IGF,Group,Infrastructure,Global Infrastructure Assets,62,-33,32.0,-28.0,65.0,1.85,-2.13,-2.64,-2.13,1.78,-4.7,100.0,Leading,defensive
+AMLP,Group,Midstream,Energy MLPs,61,49,33.0,35.0,65.0,4.59,0.24,0.48,0.51,-8.41,-8.87,18.0,Improving,cyclical
+UFO,Group,Space,Space Industry,59,3,34.0,2.0,50.0,-1.74,-1.28,-3.36,-5.58,-8.96,-41.81,36.0,Improving,growth
+FCG,Group,Oil & Gas E&P,Natural Gas E&P,59,44,35.0,30.0,60.0,0.84,-1.99,-2.69,-3.1,-12.97,-15.79,10.0,Lagging,cyclical
+PBJ,Group,Food & Beverage,Food & Beverage,58,3,36.0,1.0,50.0,-1.2,-1.32,-1.63,-5.06,-1.83,-8.85,33.0,Lagging,defensive
+IHF,Group,Health Services,Health Care Providers,57,17,37.0,10.0,50.0,-4.61,-2.19,-1.91,-8.34,-1.75,-9.16,40.0,Lagging,defensive
+IDGT,Group,AI Infrastructure,Digital Infra & Data Centers,55,5,38.0,4.0,45.0,1.44,-4.05,-3.7,-2.53,-13.31,-23.85,32.0,Improving,growth
+IBUY,Group,Internet & E-commerce,Global E-commerce,54,25,39.0,16.0,40.0,-3.97,-2.81,-1.68,-7.72,-2.93,-13.89,33.0,Lagging,growth
+XOP,Group,Oil & Gas E&P,Oil & Gas E&P,54,34,40.0,19.0,55.0,-1.08,-1.85,-3.06,-4.95,-14.42,-18.56,6.0,Lagging,cyclical
+OIH,Group,Oil Services,Oil Services,53,37,41.0,22.0,45.0,1.21,-4.29,-4.07,-2.75,-16.93,-23.01,4.0,Improving,cyclical
+IFRA,Group,Infrastructure,Infrastructure (iShares),52,-32,42.0,-30.0,55.0,1.72,-3.42,-5.32,-2.26,-3.19,-11.79,36.0,Leading,cyclical
+KIE,Group,Insurance,Insurance,51,-12,43.0,-12.0,50.0,-2.27,-3.12,-3.69,-6.09,-0.55,-6.74,41.0,Weakening,cyclical
+GDX,Group,Gold & Silver,Gold Miners,50,1,44.0,-1.0,45.0,-5.56,-6.86,-3.18,-9.25,-19.17,-32.24,19.0,Improving,defensive
+DRAM,Group,Semiconductors,Memory,49,16,45.0,7.0,45.0,1.45,-5.85,-11.11,-2.51,-32.96,-50.92,0.0,Improving,growth
+JETS,Group,Airlines,Airlines,47,-35,46.0,-31.0,30.0,-6.03,-3.02,-5.81,-9.71,-3.23,-18.7,42.0,Leading,cyclical
+PAVE,Group,Infrastructure,U.S. Infrastructure,46,-12,47.0,-12.0,50.0,-0.47,-4.8,-6.56,-4.35,-5.77,-14.9,25.0,Improving,cyclical
+XES,Group,Oil Services,Oil & Gas Equip & Services,45,29,48.0,16.0,50.0,2.59,-4.41,-4.39,-1.41,-20.9,-27.64,6.0,Improving,cyclical
+ARKX,Group,Space,Space Exploration,42,19,49.0,9.0,45.0,-3.86,-2.12,-3.36,-7.62,-13.16,-26.74,29.0,Improving,growth
+XSD,Group,Semiconductors,Semiconductors (Equal),41,-12,50.0,-10.0,35.0,-7.4,-4.2,-11.43,-11.02,-22.44,-39.62,9.0,Improving,growth
+LYTE,Group,AI Infrastructure,Photonics / Optics,37,-17,51.0,-13.0,50.0,-1.19,-4.48,-15.18,-5.05,-43.32,,0.0,Improving,growth
+SIL,Group,Gold & Silver,Silver Miners,37,0,52.0,-2.0,50.0,-6.93,-7.06,-2.5,-10.57,-26.76,-40.13,17.0,Improving,defensive
+IYT,Group,Transports,Transportation,36,-48,53.0,-40.0,40.0,-2.44,-3.25,-6.91,-6.25,-4.12,-12.5,30.0,Improving,cyclical
+XTN,Group,Transports,Trucking,35,-52,54.0,-44.0,50.0,-1.95,-3.72,-7.4,-5.78,-5.09,-17.42,30.0,Improving,cyclical
+KWEB,Group,China,China Internet,33,28,55.0,21.0,25.0,-6.23,-0.64,1.45,-9.89,-11.87,-42.43,50.0,Improving,growth
+QTUM,Group,Quantum,Quantum Computing,32,-16,56.0,-12.0,40.0,-2.25,-4.38,-8.33,-6.07,-16.86,-27.26,21.0,Improving,growth
+CHAT,Group,AI & Robotics,Generative AI,31,-8,57.0,-9.0,45.0,-2.28,-3.95,-9.39,-6.1,-25.7,-36.37,11.0,Improving,growth
+SOXX,Group,Semiconductors,Semiconductors (iShares),30,-8,58.0,-9.0,45.0,-8.61,-5.02,-12.6,-12.18,-26.68,-41.0,3.0,Lagging,growth
+NCLD,Group,AI Infrastructure,Neocloud / GPU-as-a-Service,29,0,59.0,-5.0,45.0,-16.46,-7.21,-17.66,-19.73,-53.51,,6.0,Improving,growth
+BETZ,Group,Leisure & Travel,Sports Betting,28,25,60.0,19.0,40.0,-0.96,-2.61,-0.9,-4.83,-18.81,-25.91,33.0,Improving,cyclical
+AIQ,Group,AI & Robotics,Artificial Intelligence,26,-2,61.0,-5.0,45.0,-2.51,-3.22,-5.51,-6.32,-14.49,-22.0,10.0,Lagging,growth
+IPAY,Group,Fintech,Digital Payments & Fintech,25,-1,62.0,-5.0,40.0,-5.28,-3.76,-4.71,-8.98,-6.76,-13.82,31.0,Lagging,growth
+GRID,Group,Infrastructure,Smart Grid Infrastructure,23,-18,63.0,-17.0,45.0,-0.6,-3.72,-7.55,-4.49,-15.62,-23.35,19.0,Improving,cyclical
+MOO,Group,Agriculture,Agricultural Producers,20,-15,64.0,-13.0,55.0,-1.89,-2.0,-2.7,-5.72,-8.7,-11.13,25.0,Lagging,cyclical
+SMH,Group,Semiconductors,Semiconductors (VanEck),17,-1,65.0,-4.0,40.0,-11.03,-5.11,-11.87,-14.5,-27.27,-38.18,4.0,Lagging,growth
+FXI,Group,China,China Large-Caps,16,12,66.0,11.0,35.0,-6.55,-1.28,-1.06,-10.2,-10.41,-23.66,,Improving,growth
+URNM,Group,Uranium,Uranium Miners,15,-5,67.0,-7.0,45.0,-10.31,-4.63,-7.45,-13.81,-31.25,-57.13,0.0,Improving,cyclical
+TAN,Group,Solar,Solar,14,-16,68.0,-15.0,35.0,-13.47,-4.18,-8.06,-16.85,-23.27,-51.06,8.0,Improving,growth
+KCE,Group,Capital Markets,Capital Markets,12,-5,69.0,-7.0,25.0,-5.65,-3.98,-5.07,-9.33,-10.21,-14.68,27.0,Lagging,cyclical
+GLD,Group,Gold & Silver,Gold,12,2,70.0,0.0,50.0,-4.73,-4.13,-1.37,-8.45,-15.2,-31.81,,Improving,defensive
+ROBO,Group,AI & Robotics,Robotics & Automation,10,-4,71.0,-5.0,45.0,-5.32,-3.76,-6.88,-9.02,-16.52,-26.9,10.0,Improving,growth
+XME,Group,Metals & Mining,Metals & Mining,8,-4,72.0,-3.0,45.0,-8.94,-6.02,-7.34,-12.49,-25.56,-36.28,3.0,Improving,cyclical
+BOTZ,Group,AI & Robotics,Robotics & AI,7,-6,73.0,-6.0,40.0,-3.85,-3.82,-7.22,-7.6,-17.32,-29.9,0.0,Improving,growth
+KRE,Group,Banks,Regional Banks,7,0,74.0,-1.0,25.0,-9.23,-2.15,-4.88,-12.78,-13.24,-17.73,0.0,Lagging,cyclical
+COPX,Group,Metals & Mining,Copper Miners,6,-3,75.0,-4.0,55.0,-13.26,-5.76,-5.67,-16.65,-31.39,-37.02,11.0,Improving,cyclical
+KBE,Group,Banks,Large-cap Banking,5,-1,76.0,-1.0,25.0,-8.6,-2.51,-5.17,-12.17,-13.3,-17.69,3.0,Lagging,cyclical
+SLX,Group,Metals & Mining,Steel,4,-3,77.0,-3.0,55.0,-4.22,-4.11,-3.42,-7.96,-15.99,-19.39,13.0,Improving,cyclical
+IBIT,Group,Crypto,Bitcoin,3,1,78.0,2.0,25.0,-33.2,-5.69,-9.82,-35.81,-38.87,-51.74,,Lagging,growth
+ETH,Group,Crypto,Ethereum,3,0,79.0,-1.0,30.0,-25.82,-2.65,-9.23,-28.72,-42.23,-56.14,,Lagging,growth
+CARZ,Group,Autos & EV,Automobiles,2,-6,80.0,-8.0,40.0,-7.46,-3.34,-8.53,-11.07,-23.31,-33.17,5.0,Improving,growth
+TLT,Index,Long Bonds,20+ Year Treasury Bonds,96,54,1.0,1.0,55.0,5.35,0.59,2.1,1.23,2.08,-6.67,,Leading,defensive
+RSP,Index,Benchmark,S&P 500 Equal Weight,46,-14,2.0,-1.0,0.0,0.0,-2.75,-3.5,-3.91,-0.85,-4.96,,,neutral
+QQQE,Index,Nasdaq-100 EW,Nasdaq-100 Equal Weight,41,4,3.0,0.0,45.0,-0.35,-3.27,-4.49,-4.25,-6.64,-11.47,,Improving,growth
+QQQ,Index,Nasdaq-100,Nasdaq-100,27,-6,4.0,1.0,50.0,-2.44,-3.23,-5.89,-6.25,-11.42,-16.73,,Lagging,growth
+SPMO,Index,Momentum,S&P 500 Momentum,20,-4,5.0,3.0,45.0,-1.66,-3.96,-6.29,-5.5,-17.26,-24.09,,Improving,growth
+DIA,Index,Dow 30,Dow 30,19,-15,6.0,-2.0,45.0,-1.84,-3.16,-3.94,-5.67,-6.17,-9.03,,Improving,neutral
+IWM,Index,Small Caps,Russell 2000,18,-9,7.0,-1.0,40.0,-2.04,-3.05,-4.55,-5.86,-8.33,-13.2,,Improving,cyclical
+SPY,Index,S&P 500,S&P 500,13,-11,8.0,-1.0,35.0,-2.38,-2.93,-4.83,-6.19,-7.73,-9.7,,Lagging,neutral
+IEF,Macro,Treasuries,7-10 Year Treasuries,97,62,1.0,0.0,55.0,5.0,0.28,1.25,0.9,1.59,-3.43,,Leading,neutral
+HYG,Macro,Credit,High Yield Corporate Bonds,34,15,2.0,0.0,55.0,2.94,-0.51,-0.5,-1.08,-1.93,-3.02,,Improving,neutral
+XLP,SPDR Sector,Consumer Staples,Consumer Staples,93,1,1.0,1.0,55.0,2.79,-1.62,-1.95,-1.23,8.54,-2.99,67.0,Weakening,defensive
+XLV,SPDR Sector,Health Care,Health Care,83,5,2.0,2.0,50.0,-1.02,-2.27,-1.58,-4.89,9.05,-5.28,42.0,Weakening,defensive
+XLC,SPDR Sector,Communication Services,Communication Services,80,13,3.0,2.0,55.0,5.78,-1.63,0.83,1.64,-2.41,-7.95,59.0,Leading,growth
+XLE,SPDR Sector,Energy,Energy,78,32,4.0,6.0,75.0,3.36,-1.64,-1.66,-0.68,-4.58,-11.75,14.0,Lagging,cyclical
+XLRE,SPDR Sector,Real Estate,Real Estate,77,10,5.0,1.0,65.0,1.24,-1.88,-1.18,-2.71,0.73,-4.94,70.0,Leading,defensive
+XLU,SPDR Sector,Utilities,Utilities,66,-31,6.0,-5.0,55.0,2.04,-1.92,-3.96,-1.94,1.9,-8.29,63.0,Leading,defensive
+XLY,SPDR Sector,Consumer Discretionary,Consumer Discretionary,60,-29,7.0,-4.0,45.0,-1.69,-2.01,-5.31,-5.53,1.46,-7.59,49.0,Leading,growth
+XLB,SPDR Sector,Materials,Materials,50,-12,8.0,0.0,40.0,-2.04,-3.92,-4.69,-5.87,-1.91,-7.7,29.0,Lagging,cyclical
+XLF,SPDR Sector,Financials,Financials,39,-8,9.0,0.0,50.0,-2.4,-2.72,-3.41,-6.21,-4.17,-7.65,32.0,Lagging,cyclical
+XLI,SPDR Sector,Industrials,Industrials,38,-25,10.0,-3.0,45.0,0.2,-3.63,-5.71,-3.72,-5.5,-12.66,48.0,Improving,cyclical
+XLK,SPDR Sector,Technology,Technology,21,-1,11.0,0.0,50.0,-5.0,-4.15,-7.71,-8.71,-17.74,-23.66,21.0,Lagging,growth
+IVE,Segment,Large Value,Large-Cap 500 Value,44,-31,1.0,0.0,45.0,0.21,-2.59,-3.31,-3.71,-1.16,-4.78,,Lagging,cyclical
+IJK,Segment,Mid Growth,MidCap 400 Growth,43,-14,2.0,0.0,55.0,0.39,-3.3,-4.6,-3.53,-5.35,-11.38,,Improving,growth
+IJT,Segment,Small Growth,Small-Cap 600 Growth,40,-3,3.0,2.0,50.0,-0.3,-3.29,-4.0,-4.2,-4.51,-11.23,,Improving,growth
+IJH,Segment,Mid Cap,MidCap 400,29,-22,4.0,-1.0,45.0,-0.75,-3.15,-4.52,-4.63,-4.73,-9.85,,Improving,cyclical
+IJR,Segment,Small Cap,Small-Cap 600,24,-7,5.0,1.0,30.0,-1.89,-3.18,-4.17,-5.72,-6.05,-11.2,,Lagging,cyclical
+IJJ,Segment,Mid Value,MidCap 400 Value,22,-23,6.0,-2.0,35.0,-1.93,-3.05,-4.54,-5.76,-4.25,-8.33,,Lagging,cyclical
+IJS,Segment,Small Value,Small-Cap 600 Value,16,-9,7.0,0.0,25.0,-3.32,-3.05,-4.35,-7.09,-7.51,-11.46,,Lagging,cyclical
+IVV,Segment,Large Cap,S&P 500,11,-11,8.0,0.0,35.0,-2.39,-2.9,-4.83,-6.2,-7.71,-9.7,,Lagging,neutral
+IVW,Segment,Large Growth,Large-Cap 500 Growth,9,-2,9.0,0.0,40.0,-4.73,-3.2,-6.22,-8.45,-13.18,-17.3,,Lagging,growth

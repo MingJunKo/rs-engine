@@ -1679,3 +1679,63 @@ BNAI,Software & Cloud,93,149.96,16.96,2026-12-09,4.08,-4.5,1.83,36.32,False,True
 BB,Cybersecurity,93,26.04,10.72,2026-12-09,2.66,-6.54,5.15,6.42,False,False,False,True,False,Mixed,218.26
 CELH,Consumer Staples,93,22.18,36.01,2026-12-09,3.16,-0.11,3.93,5.97,False,False,False,False,True,Mixed,218.26
 CSCO,Cybersecurity,93,16.07,120.57,2026-12-09,3.46,-0.36,6.55,3.79,False,False,False,False,True,Mixed,218.26
+TLS,Cybersecurity,99,82.71,9.6,2026-12-10,5.66,-7.06,3.38,6.85,False,True,False,True,False,Mixed,212.25
+S,Cybersecurity,99,48.82,31.92,2026-12-10,4.14,-6.64,5.5,5.83,False,True,False,True,False,Mixed,212.25
+ATEN,Cybersecurity,99,39.81,36.92,2026-12-10,3.67,-9.62,4.32,6.12,False,False,False,False,False,Mixed,212.25
+BAH,Cybersecurity,99,36.15,109.76,2026-12-10,6.77,-2.51,6.32,3.77,False,True,False,False,False,Mixed,212.25
+REGN,Biotech,99,23.76,1035.6,2026-12-10,5.38,-3.03,3.72,2.68,False,True,False,True,False,Mixed,212.25
+SLGL,Biotech,98,181.95,200.1,2026-12-10,5.13,-30.17,8.63,13.47,False,True,False,True,False,Mixed,212.25
+BNAI,Software & Cloud,98,164.21,17.57,2026-12-10,4.27,-2.61,1.7,36.65,False,True,False,False,False,Mixed,212.25
+XERS,Pharma,98,82.69,18.53,2026-12-10,7.3,-2.68,2.79,3.46,False,True,False,True,False,Mixed,212.25
+BRBR,Consumer Staples,98,66.22,16.73,2026-12-10,6.1,-5.59,2.13,6.54,False,True,False,False,True,Mixed,212.25
+VRDN,Biotech,98,51.73,38.54,2026-12-10,6.73,-3.65,1.95,4.99,False,True,False,True,False,Mixed,212.25
+RBLX,Software & Cloud,98,44.79,69.66,2026-12-10,5.11,-3.03,3.8,5.93,False,True,False,False,True,Mixed,212.25
+NAVN,Software & Cloud,98,37.53,31.49,2026-12-10,3.08,-9.85,4.42,5.33,False,False,False,True,True,Mixed,212.25
+OSPN,Cybersecurity,98,33.08,25.15,2026-12-10,3.29,-5.2,3.1,4.41,False,False,False,True,False,Mixed,212.25
+INSM,Biotech,98,33.06,170.4,2026-12-10,12.31,-0.53,0.22,2.88,False,True,False,False,False,Mixed,212.25
+VKTX,Biotech,98,32.36,40.39,2026-12-10,4.95,-2.27,3.51,7.53,False,True,False,False,True,Mixed,212.25
+PSN,Software & Cloud,98,24.71,60.32,2026-12-10,5.04,-0.54,3.26,3.81,False,True,False,False,False,Mixed,212.25
+TSN,Consumer Staples,98,14.74,63.29,2026-12-10,3.24,-2.94,2.28,2.64,True,False,False,False,True,Mixed,212.25
+GDYN,Software & Cloud,97,47.85,14.89,2026-12-10,5.39,-2.42,1.81,4.65,False,True,False,True,False,Mixed,212.25
+MBX,Pharma,97,44.62,82.95,2026-12-10,4.17,-3.24,4.86,9.18,False,True,False,True,True,Mixed,212.25
+LFTO,Software & Cloud,97,38.48,26.0,2026-12-10,3.78,-5.42,2.16,7.99,True,False,False,False,True,Mixed,212.25
+RDWR,Cybersecurity,97,31.85,39.87,2026-12-10,3.01,-10.69,3.89,5.31,False,False,False,True,False,Mixed,212.25
+BIIB,Biotech,97,28.04,301.41,2026-12-10,4.72,-3.03,5.14,3.59,False,True,False,True,False,Mixed,212.25
+BOX,Software & Cloud,97,25.21,46.97,2026-12-10,2.43,-8.06,4.2,3.78,False,False,False,True,False,Mixed,212.25
+CLX,Consumer Staples,97,19.21,112.37,2026-12-10,5.16,-2.85,2.52,2.5,False,True,False,False,True,Mixed,212.25
+FIZZ,Consumer Staples,97,18.0,39.61,2026-12-10,3.4,-2.46,3.95,2.81,False,False,True,True,True,Mixed,212.25
+BATRK,Leisure & Travel,97,15.33,57.1,2026-12-10,3.53,-0.47,3.49,2.94,False,False,False,True,True,Mixed,212.25
+NTSK,Cybersecurity,96,89.63,34.44,2026-12-10,4.08,-8.65,3.78,8.71,False,True,False,True,False,Mixed,212.25
+SLS,Biotech,96,59.28,16.77,2026-12-10,2.49,-32.62,2.7,13.48,False,False,False,True,False,Mixed,212.25
+TENB,Cybersecurity,96,49.65,53.33,2026-12-10,2.59,-8.73,3.5,7.06,False,False,False,True,False,Mixed,212.25
+PRCH,Software & Cloud,96,27.23,23.47,2026-12-10,3.1,-2.9,2.58,5.11,False,False,False,True,True,Mixed,212.25
+CHKP,Cybersecurity,96,23.32,171.15,2026-12-10,3.12,-7.98,4.01,3.86,False,False,False,False,False,Mixed,212.25
+DOCU,Software & Cloud,96,19.54,83.27,2026-12-10,1.12,-10.79,4.73,4.56,False,False,False,True,False,Mixed,212.25
+CASY,Consumer Staples,96,15.39,741.32,2026-12-10,2.46,-2.07,3.66,3.1,False,False,False,False,True,Mixed,212.25
+IBM,Cybersecurity,96,14.97,278.38,2026-12-10,3.47,-4.12,4.73,3.55,False,False,False,False,False,Mixed,212.25
+WMG,Leisure & Travel,96,14.0,33.42,2026-12-10,2.62,-1.71,2.29,2.92,True,False,False,True,True,Mixed,212.25
+KOD,Biotech,95,132.21,116.82,2026-12-10,2.54,-5.02,2.24,5.98,True,False,False,True,False,Mixed,212.25
+APP,Software & Cloud,95,25.17,438.37,2026-12-10,4.12,-3.61,2.81,6.23,False,True,False,False,True,Mixed,212.25
+RARE,Biotech,95,25.15,18.99,2026-12-10,2.78,-3.56,2.35,4.53,True,False,False,False,True,Mixed,212.25
+SAIC,Cybersecurity,95,18.27,164.67,2026-12-10,3.06,-6.74,4.87,3.81,False,False,False,True,False,Mixed,212.25
+BBIO,Biotech,95,18.06,88.98,2026-12-10,4.53,-3.54,2.11,3.45,False,True,False,True,True,Mixed,212.25
+CACI,Aerospace & Defense,95,15.04,723.49,2026-12-10,3.93,-2.43,5.42,3.04,False,False,False,True,True,Mixed,212.25
+RPD,Cybersecurity,94,40.16,17.03,2026-12-10,1.41,-16.21,3.17,8.28,False,False,False,True,False,Mixed,212.25
+QLYS,Cybersecurity,94,37.98,228.33,2026-12-10,1.56,-10.8,3.58,7.41,False,False,False,True,False,Mixed,212.25
+IRWD,Biotech,94,29.69,5.79,2026-12-10,5.04,-10.09,4.53,5.07,False,True,False,True,False,Mixed,212.25
+PCTY,Software & Cloud,94,17.45,182.64,2026-12-10,1.93,-4.82,2.97,3.12,False,False,False,True,False,Mixed,212.25
+ELAN,Pharma,94,14.88,28.03,2026-12-10,3.51,-3.04,3.27,3.45,False,False,False,True,True,Mixed,212.25
+LLYVK,Leisure & Travel,94,12.55,113.42,2026-12-10,3.26,-2.23,3.16,2.51,False,False,False,True,True,Mixed,212.25
+INFY,Cybersecurity,94,12.53,13.02,2026-12-10,2.0,-5.45,4.11,2.56,False,False,False,False,True,Mixed,212.25
+APPN,Software & Cloud,93,32.76,54.96,2026-12-10,1.8,-6.47,1.79,6.0,False,False,False,True,True,Mixed,212.25
+AMPL,Software & Cloud,93,28.9,18.55,2026-12-10,1.69,-9.71,3.42,5.35,False,False,False,True,False,Mixed,212.25
+BB,Cybersecurity,93,26.57,10.59,2026-12-10,2.49,-7.67,4.42,6.3,False,False,True,True,False,Mixed,212.25
+RGR,Aerospace & Defense,93,21.03,51.82,2026-12-10,1.78,-4.95,2.27,3.85,True,False,False,True,True,Mixed,212.25
+MANU,Leisure & Travel,93,14.13,23.64,2026-12-10,2.17,-8.8,4.87,4.8,False,False,False,False,True,Mixed,212.25
+ALRM,Software & Cloud,93,13.45,67.03,2026-12-10,2.12,-3.22,2.23,2.57,True,False,False,True,True,Mixed,212.25
+PAYC,Software & Cloud,93,12.62,252.79,2026-12-10,0.53,-4.77,3.66,3.37,False,False,False,True,True,Mixed,212.25
+XNCR,Biotech,92,34.25,39.94,2026-12-10,3.72,-7.74,2.92,5.35,False,False,False,True,False,Mixed,212.25
+PANW,Cybersecurity,92,30.07,439.12,2026-12-10,2.51,-8.75,5.73,5.67,False,False,False,True,False,Mixed,212.25
+FTNT,Cybersecurity,92,21.39,171.39,2026-12-10,1.52,-8.04,5.68,5.52,False,False,False,True,False,Mixed,212.25
+CELH,Consumer Staples,92,19.02,34.83,2026-12-10,2.42,-3.46,3.29,6.06,False,False,False,False,True,Mixed,212.25
+YOU,Software & Cloud,92,17.14,54.98,2026-12-10,1.5,-6.8,1.86,5.96,False,False,False,False,True,Mixed,212.25

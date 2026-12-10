@@ -430,3 +430,20 @@ date,symbol,source,price,rs,theme,lead_theme,cs,regime
 2026-12-09,BE,Weekly scan,193.59,39.0,Industrials,False,1000010,Mixed
 2026-12-09,COHU,Weekly scan,41.55,39.0,Industrials,False,1000010,Mixed
 2026-12-09,NPCE,Weekly scan,9.16,8.0,Medical Devices,False,0000010,Mixed
+2026-12-10,KOD,RS setup,116.82,95.0,Biotech,True,0010110,Mixed
+2026-12-10,ALRM,RS setup,67.03,93.0,Software & Cloud,True,0111110,Mixed
+2026-12-10,NTSK,Weekly scan,34.44,96.0,Cybersecurity,True,0011110,Mixed
+2026-12-10,SAIC,Weekly scan,164.67,95.0,Cybersecurity,True,0011110,Mixed
+2026-12-10,YOU,Weekly scan,54.98,92.0,Software & Cloud,True,1010110,Mixed
+2026-12-10,FFIV,Weekly scan,387.27,83.0,Cybersecurity,True,0000110,Mixed
+2026-12-10,MAX,Weekly scan,14.62,91.0,Consumer Discretionary,False,0010100,Mixed
+2026-12-10,LQDA,Weekly scan,63.78,81.0,Pharma,True,1001110,Mixed
+2026-12-10,NUVB,Weekly scan,5.29,77.0,Pharma,True,0000010,Mixed
+2026-12-10,ATI,Weekly scan,199.59,75.0,Aerospace & Defense,True,1011010,Mixed
+2026-12-10,WPM,Weekly scan,132.85,48.0,Gold & Silver,False,1000000,Mixed
+2026-12-10,DASH,Weekly scan,166.38,42.0,Consumer Discretionary,False,1000010,Mixed
+2026-12-10,IONQ,Weekly scan,30.02,45.0,Semiconductors,False,1000010,Mixed
+2026-12-10,MU,Weekly scan,709.77,45.0,Semiconductors,False,1000010,Mixed
+2026-12-10,CRWV,Weekly scan,43.93,28.0,Software & Cloud,True,0000010,Mixed
+2026-12-10,EQX,Weekly scan,9.45,27.0,Gold & Silver,False,0000010,Mixed
+2026-12-10,CDE,Weekly scan,12.59,15.0,Gold & Silver,False,0000010,Mixed
