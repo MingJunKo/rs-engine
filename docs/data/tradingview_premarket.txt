@@ -1,4 +1,2 @@
-###Pre-market 10 Dec: earnings or RS 70+
-FEIM,LAES
-###Pre-market 10 Dec: other gappers
-VNDA,MATW,CUE
+###Pre-market 11 Dec: other gappers
+CORT,XRN
