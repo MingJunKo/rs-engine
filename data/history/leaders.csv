@@ -1739,3 +1739,63 @@ PANW,Cybersecurity,92,30.07,439.12,2026-12-10,2.51,-8.75,5.73,5.67,False,False,F
 FTNT,Cybersecurity,92,21.39,171.39,2026-12-10,1.52,-8.04,5.68,5.52,False,False,False,True,False,Mixed,212.25
 CELH,Consumer Staples,92,19.02,34.83,2026-12-10,2.42,-3.46,3.29,6.06,False,False,False,False,True,Mixed,212.25
 YOU,Software & Cloud,92,17.14,54.98,2026-12-10,1.5,-6.8,1.86,5.96,False,False,False,False,True,Mixed,212.25
+TLS,Cybersecurity,99,80.42,10.02,2026-12-11,6.01,-2.94,2.72,7.03,False,True,False,True,False,Mixed,211.91
+ATEN,Cybersecurity,99,39.6,37.98,2026-12-11,4.02,-7.03,3.49,6.2,False,True,False,False,False,Mixed,211.91
+BAH,Cybersecurity,99,30.48,107.48,2026-12-11,6.13,-4.54,6.7,3.63,False,True,False,False,False,Mixed,211.91
+BIIB,Biotech,99,28.9,301.84,2026-12-11,4.65,-2.9,5.05,3.65,False,True,False,True,False,Mixed,211.91
+SLGL,Biotech,98,188.8,206.0,2026-12-11,5.57,-28.11,5.22,12.7,False,True,False,True,False,Mixed,211.91
+VRDN,Biotech,98,45.5,37.95,2026-12-11,6.03,-5.12,1.94,5.09,False,True,False,True,False,Mixed,211.91
+EMBC,Medical Devices,98,36.2,7.91,2026-12-11,2.31,-4.8,1.9,8.3,True,False,False,False,True,Mixed,211.91
+INSM,Biotech,98,34.9,170.09,2026-12-11,12.66,-0.71,0.26,2.78,False,True,False,False,False,Mixed,211.91
+VKTX,Biotech,98,26.83,38.15,2026-12-11,3.82,-8.39,3.7,7.8,False,False,False,False,True,Mixed,211.91
+REGN,Biotech,98,21.76,1041.1,2026-12-11,5.4,-2.52,3.8,2.61,False,True,False,True,False,Mixed,211.91
+CPA,Airlines,98,18.91,158.18,2026-12-11,3.54,-1.51,3.04,3.17,False,False,False,True,True,Mixed,211.91
+BATRK,Leisure & Travel,98,17.33,58.7,2026-12-11,4.4,-0.71,4.27,3.04,False,True,False,True,True,Mixed,211.91
+KOD,Biotech,97,134.71,118.65,2026-12-11,2.82,-3.54,2.0,5.97,True,False,False,True,False,Mixed,211.91
+MOD,Homebuilders,97,81.83,253.0,2026-12-11,6.7,-0.43,7.13,6.47,False,True,False,False,True,Mixed,211.91
+ULCC,Airlines,97,40.03,9.17,2026-12-11,3.57,-4.43,3.1,6.77,False,False,False,True,True,Mixed,211.91
+ARQT,Biotech,97,24.79,32.15,2026-12-11,2.05,-0.17,2.54,4.8,False,False,False,True,True,Mixed,211.91
+TFX,Medical Devices,97,19.27,166.98,2026-12-11,4.15,-2.24,1.71,2.81,False,True,False,True,True,Mixed,211.91
+LIVN,Medical Devices,97,16.92,98.61,2026-12-11,4.03,-1.74,2.33,3.02,False,True,False,True,True,Mixed,211.91
+GMAB,Biotech,96,39.04,55.74,2026-12-11,2.89,-8.82,4.94,3.75,False,False,False,True,True,Mixed,211.91
+OSPN,Cybersecurity,96,27.86,24.8,2026-12-11,2.87,-6.52,3.14,4.4,False,False,False,True,False,Mixed,211.91
+STN,Water,96,22.47,89.47,2026-12-11,4.8,-3.99,3.64,2.76,False,True,False,False,False,Mixed,211.91
+MMYT,Airlines,96,19.83,60.2,2026-12-11,4.94,-0.1,3.79,4.19,False,True,False,False,True,Mixed,211.91
+BBIO,Biotech,96,19.23,89.86,2026-12-11,4.7,-2.59,2.11,3.42,False,True,False,True,True,Mixed,211.91
+NTSK,Cybersecurity,95,67.37,33.51,2026-12-11,3.59,-11.11,3.81,8.69,False,False,False,True,False,Mixed,211.91
+SLS,Biotech,95,55.92,16.56,2026-12-11,2.4,-33.47,2.1,13.51,False,False,False,True,False,Mixed,211.91
+RDWR,Cybersecurity,95,30.5,40.84,2026-12-11,3.35,-8.51,3.53,5.46,False,False,False,True,False,Mixed,211.91
+IRWD,Biotech,95,29.4,5.85,2026-12-11,5.08,-9.16,4.31,5.12,False,True,False,True,False,Mixed,211.91
+RARE,Biotech,95,27.26,18.96,2026-12-11,2.69,-3.71,2.33,4.57,True,False,False,False,True,Mixed,211.91
+PRCT,Medical Devices,95,25.71,27.81,2026-12-11,3.63,-6.96,3.0,6.26,False,False,False,False,True,Mixed,211.91
+RYTM,Biotech,95,18.87,125.67,2026-12-11,4.45,-0.08,1.67,4.72,False,True,False,True,True,Mixed,211.91
+WMG,Leisure & Travel,95,13.26,33.71,2026-12-11,2.75,-2.2,2.65,2.98,False,False,False,True,True,Mixed,211.91
+TDG,Aerospace & Defense,95,12.6,1285.67,2026-12-11,3.34,-1.41,4.1,2.68,False,False,False,False,True,Mixed,211.91
+IBM,Cybersecurity,95,12.48,275.3,2026-12-11,3.05,-5.18,4.65,3.65,False,False,False,False,False,Mixed,211.91
+RCEL,Medical Devices,94,36.9,17.07,2026-12-11,1.35,-4.56,2.31,7.49,True,False,False,True,True,Mixed,211.91
+TENB,Cybersecurity,94,35.25,52.83,2026-12-11,2.31,-9.58,3.18,7.17,False,False,False,True,False,Mixed,211.91
+S,Cybersecurity,94,31.81,31.07,2026-12-11,3.58,-9.13,5.33,5.74,False,False,False,True,False,Mixed,211.91
+VCEL,Biotech,94,31.36,61.55,2026-12-11,4.8,-3.57,2.29,3.35,False,True,False,True,False,Mixed,211.91
+AXGN,Medical Devices,94,25.16,61.94,2026-12-11,5.09,-4.52,2.45,3.81,False,True,False,True,True,Mixed,211.91
+CSL,Homebuilders,94,17.58,414.63,2026-12-11,3.23,-2.79,2.03,3.19,True,False,False,True,True,Mixed,211.91
+VIK,Leisure & Travel,94,15.67,101.3,2026-12-11,3.2,-2.92,1.54,3.71,True,False,False,False,True,Mixed,211.91
+ALKS,Biotech,94,15.21,53.44,2026-12-11,3.62,-2.15,2.09,4.09,True,False,False,False,True,Mixed,211.91
+HEI,Aerospace & Defense,94,14.03,363.94,2026-12-11,3.72,-2.64,3.64,2.59,False,False,True,False,True,Mixed,211.91
+CACI,Aerospace & Defense,94,13.86,722.9,2026-12-11,3.72,-2.51,5.29,3.12,False,False,False,True,True,Mixed,211.91
+CDNA,Biotech,93,29.88,81.17,2026-12-11,1.3,-7.99,2.38,5.73,False,False,False,True,True,Mixed,211.91
+BB,Cybersecurity,93,24.87,10.55,2026-12-11,2.41,-8.02,3.72,6.26,False,False,True,True,False,Mixed,211.91
+BBNX,Medical Devices,93,24.16,20.72,2026-12-11,2.32,-0.48,2.82,10.11,False,False,False,False,True,Mixed,211.91
+CVCO,Homebuilders,93,18.8,688.25,2026-12-11,2.95,-4.35,2.52,3.33,False,False,False,True,True,Mixed,211.91
+MANU,Leisure & Travel,93,15.03,24.01,2026-12-11,2.52,-7.37,4.91,4.68,False,False,False,False,True,Mixed,211.91
+SKY,Homebuilders,93,14.66,99.49,2026-12-11,3.18,-0.83,2.27,3.37,True,False,False,True,True,Mixed,211.91
+MIRM,Biotech,93,14.05,108.63,2026-12-11,4.18,-2.85,1.63,3.76,False,True,False,False,True,Mixed,211.91
+HAE,Medical Devices,93,12.95,125.48,2026-12-11,1.55,-3.0,3.07,2.71,False,False,False,True,True,Mixed,211.91
+QLYS,Cybersecurity,92,28.81,232.44,2026-12-11,1.77,-9.2,3.17,7.33,False,False,False,True,False,Mixed,211.91
+GKOS,Medical Devices,92,28.17,255.85,2026-12-11,3.15,-7.41,2.6,4.16,False,False,False,True,True,Mixed,211.91
+ACM,Water,92,20.61,81.25,2026-12-11,4.13,-6.54,2.09,3.41,False,True,False,False,False,Mixed,211.91
+MSGE,Leisure & Travel,92,11.67,87.97,2026-12-11,2.87,-1.71,3.95,2.92,False,False,False,True,True,Mixed,211.91
+UFPT,Medical Devices,92,11.5,319.76,2026-12-11,1.41,-0.31,2.5,4.25,False,False,False,True,True,Mixed,211.91
+ABNB,Leisure & Travel,92,10.72,189.61,2026-12-11,2.35,-1.02,2.68,3.16,False,False,False,True,True,Mixed,211.91
+KRSA,Biotech,91,29.91,42.19,2026-12-11,1.75,-12.29,2.47,11.89,False,False,False,True,False,Mixed,211.91
+ENOV,Medical Devices,91,28.91,28.02,2026-12-11,2.96,-5.47,2.64,4.4,False,False,False,False,True,Mixed,211.91
+CHKP,Cybersecurity,91,18.97,170.31,2026-12-11,2.84,-8.43,4.0,3.89,False,False,False,False,False,Mixed,211.91

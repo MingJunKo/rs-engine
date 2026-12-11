@@ -447,3 +447,21 @@ date,symbol,source,price,rs,theme,lead_theme,cs,regime
 2026-12-10,CRWV,Weekly scan,43.93,28.0,Software & Cloud,True,0000010,Mixed
 2026-12-10,EQX,Weekly scan,9.45,27.0,Gold & Silver,False,0000010,Mixed
 2026-12-10,CDE,Weekly scan,12.59,15.0,Gold & Silver,False,0000010,Mixed
+2026-12-11,EMBC,RS setup,7.91,98.0,Medical Devices,True,1-00100,Mixed
+2026-12-11,RCEL,RS setup,17.07,94.0,Medical Devices,True,0-10100,Mixed
+2026-12-11,VIK,RS setup,101.3,94.0,Leisure & Travel,True,0-111-0,Mixed
+2026-12-11,ALKS,RS setup,53.44,94.0,Biotech,True,0-111-0,Mixed
+2026-12-11,RDWR,Weekly scan,40.84,95.0,Cybersecurity,True,00101-0,Mixed
+2026-12-11,SIBN,Weekly scan,24.98,90.0,Medical Devices,True,0010100,Mixed
+2026-12-11,TREE,Weekly scan,40.17,98.0,Financials,False,0001110,Mixed
+2026-12-11,TREX,Weekly scan,53.36,89.0,Materials,False,0010110,Mixed
+2026-12-11,SILC,Weekly scan,42.29,88.0,Communication Services,False,10001-0,Mixed
+2026-12-11,ATRC,Weekly scan,59.17,79.0,Medical Devices,True,1010010,Mixed
+2026-12-11,WING,Weekly scan,158.85,87.0,Consumer Discretionary,False,0-01110,Mixed
+2026-12-11,COHR,Weekly scan,255.83,76.0,AI Infrastructure,False,1000010,Mixed
+2026-12-11,QNT,Weekly scan,50.62,81.0,Quantum,False,--001-0,Mixed
+2026-12-11,PLSE,Weekly scan,49.88,63.0,Medical Devices,True,0010010,Mixed
+2026-12-11,LBRX,Weekly scan,41.87,58.0,Pharma,False,0000010,Mixed
+2026-12-11,PL,Weekly scan,11.85,40.0,Space,False,1000010,Mixed
+2026-12-11,VRT,Weekly scan,172.29,32.0,Industrials,False,1100010,Mixed
+2026-12-11,SNDK,Weekly scan,85.59,13.0,Semiconductors,False,1000010,Mixed
