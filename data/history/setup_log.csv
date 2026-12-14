@@ -465,3 +465,14 @@ date,symbol,source,price,rs,theme,lead_theme,cs,regime
 2026-12-11,PL,Weekly scan,11.85,40.0,Space,False,1000010,Mixed
 2026-12-11,VRT,Weekly scan,172.29,32.0,Industrials,False,1100010,Mixed
 2026-12-11,SNDK,Weekly scan,85.59,13.0,Semiconductors,False,1000010,Mixed
+2026-12-14,TFX,RS setup,165.15,94.0,Medical Devices,True,0-11110,Defensive Rotation
+2026-12-14,DNLI,RS setup,23.42,94.0,Biotech,True,0-10110,Defensive Rotation
+2026-12-14,ULCC,Weekly scan,8.65,95.0,Airlines,True,1-10110,Defensive Rotation
+2026-12-14,RGR,Weekly scan,52.81,97.0,Aerospace & Defense,True,1-10100,Defensive Rotation
+2026-12-14,SEPN,Weekly scan,50.02,94.0,Pharma,False,0-11110,Defensive Rotation
+2026-12-14,ETON,Weekly scan,63.33,85.0,Pharma,False,1010110,Defensive Rotation
+2026-12-14,DCTH,Weekly scan,20.4,87.0,Medical Devices,True,1-11110,Defensive Rotation
+2026-12-14,PAYS,Weekly scan,13.07,89.0,Software & Cloud,False,1-00110,Defensive Rotation
+2026-12-14,MANE,Weekly scan,128.75,80.0,Pharma,False,-001110,Defensive Rotation
+2026-12-14,ANET,Weekly scan,189.23,57.0,Cybersecurity,True,1110010,Defensive Rotation
+2026-12-14,DGII,Weekly scan,59.85,70.0,Communication Services,False,1000010,Defensive Rotation

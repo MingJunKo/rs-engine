@@ -1799,3 +1799,63 @@ ABNB,Leisure & Travel,92,10.72,189.61,2026-12-11,2.35,-1.02,2.68,3.16,False,Fals
 KRSA,Biotech,91,29.91,42.19,2026-12-11,1.75,-12.29,2.47,11.89,False,False,False,True,False,Mixed,211.91
 ENOV,Medical Devices,91,28.91,28.02,2026-12-11,2.96,-5.47,2.64,4.4,False,False,False,False,True,Mixed,211.91
 CHKP,Cybersecurity,91,18.97,170.31,2026-12-11,2.84,-8.43,4.0,3.89,False,False,False,False,False,Mixed,211.91
+SLGL,Biotech,99,214.75,212.33,2026-12-14,5.77,-25.9,3.6,12.76,False,True,False,True,True,Defensive Rotation,210.23
+TLS,Cybersecurity,99,79.98,9.87,2026-12-14,5.34,-8.19,3.06,7.17,False,True,False,True,False,Defensive Rotation,210.23
+VRDN,Biotech,99,54.93,39.77,2026-12-14,6.7,-1.12,1.6,5.19,False,True,False,True,False,Defensive Rotation,210.23
+VKTX,Biotech,99,38.09,39.69,2026-12-14,4.19,-4.82,3.61,7.7,False,True,False,False,True,Defensive Rotation,210.23
+BIIB,Biotech,99,29.57,300.32,2026-12-14,4.48,-3.38,5.08,3.65,False,True,False,True,False,Defensive Rotation,210.23
+IRLA,Biotech,98,73.17,59.01,2026-12-14,4.14,-1.65,2.76,11.66,False,True,False,False,True,Defensive Rotation,210.23
+RCEL,Medical Devices,98,48.83,18.26,2026-12-14,2.17,-3.44,2.34,7.78,True,False,False,True,True,Defensive Rotation,210.23
+INSM,Biotech,98,39.48,170.47,2026-12-14,13.24,-0.49,0.29,2.6,False,True,False,False,False,Defensive Rotation,210.23
+PRCT,Medical Devices,98,38.65,29.27,2026-12-14,4.33,-2.07,2.77,6.42,False,True,False,False,True,Defensive Rotation,210.23
+BAH,Cybersecurity,98,27.58,106.08,2026-12-14,5.68,-5.78,6.78,3.64,False,True,False,False,False,Defensive Rotation,210.23
+BBIO,Biotech,98,24.84,90.62,2026-12-14,4.77,-1.89,2.08,3.5,False,True,False,True,False,Defensive Rotation,210.23
+CASY,Consumer Staples,98,20.76,757.4,2026-12-14,3.03,-0.39,3.71,3.11,False,False,False,False,True,Defensive Rotation,210.23
+KOD,Biotech,97,137.12,119.04,2026-12-14,2.86,-3.22,1.65,5.7,True,False,False,True,True,Defensive Rotation,210.23
+BRBR,Consumer Staples,97,66.8,16.83,2026-12-14,5.83,-5.02,1.81,6.55,False,True,False,False,False,Defensive Rotation,210.23
+RPD,Cybersecurity,97,38.82,18.62,2026-12-14,2.24,-8.41,2.55,8.81,False,False,False,True,False,Defensive Rotation,210.23
+IRWD,Biotech,97,33.64,5.93,2026-12-14,5.38,-7.92,3.84,5.1,False,True,False,True,False,Defensive Rotation,210.23
+ATEN,Cybersecurity,97,32.65,37.3,2026-12-14,3.65,-8.69,3.37,6.23,False,False,False,False,False,Defensive Rotation,210.23
+ARQT,Biotech,97,27.88,32.06,2026-12-14,1.93,-2.17,2.94,4.76,False,False,False,True,True,Defensive Rotation,210.23
+RYTM,Biotech,97,25.66,127.75,2026-12-14,4.84,-0.97,2.3,4.35,False,True,False,True,True,Defensive Rotation,210.23
+REGN,Biotech,97,22.85,1034.47,2026-12-14,4.98,-3.14,3.63,2.62,False,True,False,True,False,Defensive Rotation,210.23
+CPA,Airlines,97,18.1,153.29,2026-12-14,2.52,-4.55,3.07,3.23,False,False,False,True,True,Defensive Rotation,210.23
+HEI,Aerospace & Defense,97,17.46,364.99,2026-12-14,3.78,-2.35,3.18,2.63,False,False,True,False,True,Defensive Rotation,210.23
+JLHL,Aerospace & Defense,96,67.11,9.68,2026-12-14,2.74,-15.01,3.29,23.19,False,False,False,False,True,Defensive Rotation,210.23
+NTSK,Cybersecurity,96,62.35,32.81,2026-12-14,3.21,-12.97,3.92,8.63,False,False,False,True,False,Defensive Rotation,210.23
+BRVE,Biotech,96,43.77,34.26,2026-12-14,5.07,-1.41,3.23,9.99,False,True,False,False,True,Defensive Rotation,210.23
+PEPG,Biotech,96,41.91,5.04,2026-12-14,4.01,-4.73,2.67,8.84,False,True,False,False,True,Defensive Rotation,210.23
+DMRA,Biotech,96,35.97,31.98,2026-12-14,4.46,-0.28,2.78,7.72,False,True,False,False,True,Defensive Rotation,210.23
+EMBC,Medical Devices,96,33.54,7.59,2026-12-14,1.65,-8.65,1.97,8.35,False,False,False,False,True,Defensive Rotation,210.23
+AXGN,Medical Devices,96,27.35,62.82,2026-12-14,5.35,-3.16,2.47,3.73,False,True,False,True,True,Defensive Rotation,210.23
+SWBI,Aerospace & Defense,96,20.98,16.75,2026-12-14,2.08,-6.27,3.51,5.67,False,False,False,True,True,Defensive Rotation,210.23
+SARO,Aerospace & Defense,96,18.87,29.51,2026-12-14,4.76,-1.89,2.66,2.73,False,True,False,False,True,Defensive Rotation,210.23
+BATRK,Leisure & Travel,96,14.12,57.68,2026-12-14,3.68,-2.44,4.4,3.0,False,False,False,True,True,Defensive Rotation,210.23
+ULCC,Airlines,95,35.51,8.65,2026-12-14,2.58,-9.86,3.13,7.12,False,False,False,True,True,Defensive Rotation,210.23
+VCEL,Biotech,95,31.88,61.15,2026-12-14,4.39,-4.2,2.25,3.42,False,True,False,True,False,Defensive Rotation,210.23
+RDWR,Cybersecurity,95,29.87,40.41,2026-12-14,3.09,-9.48,3.56,5.47,False,False,False,True,False,Defensive Rotation,210.23
+BB,Cybersecurity,95,27.73,10.66,2026-12-14,2.58,-7.06,3.01,6.14,False,False,True,True,False,Defensive Rotation,210.23
+MMYT,Airlines,95,18.22,57.2,2026-12-14,3.42,-5.75,3.97,4.4,False,False,False,False,True,Defensive Rotation,210.23
+LIVN,Medical Devices,95,17.7,98.19,2026-12-14,3.8,-2.16,2.28,2.93,True,False,False,True,True,Defensive Rotation,210.23
+TDG,Aerospace & Defense,95,13.19,1257.28,2026-12-14,2.46,-3.58,3.69,2.72,False,False,False,False,True,Defensive Rotation,210.23
+KRSA,Biotech,94,38.04,44.75,2026-12-14,2.26,-6.96,2.17,12.15,False,False,False,True,True,Defensive Rotation,210.23
+ACM,Water,94,23.71,82.97,2026-12-14,4.6,-4.57,2.12,3.5,False,True,False,False,False,Defensive Rotation,210.23
+TFX,Medical Devices,94,19.48,165.15,2026-12-14,3.67,-3.31,1.72,2.83,True,False,False,True,True,Defensive Rotation,210.23
+DNLI,Biotech,94,19.18,23.42,2026-12-14,3.82,-1.1,2.41,4.62,True,False,False,False,True,Defensive Rotation,210.23
+ALKS,Biotech,94,15.82,53.34,2026-12-14,3.54,-2.4,2.08,4.08,True,False,False,False,True,Defensive Rotation,210.23
+TSN,Consumer Staples,94,14.9,62.61,2026-12-14,2.61,-3.98,2.42,2.52,True,False,False,False,False,Defensive Rotation,210.23
+HEI.A,Aerospace & Defense,94,14.06,263.79,2026-12-14,2.58,-3.54,2.94,3.03,False,False,True,False,True,Defensive Rotation,210.23
+CBIO,Biotech,93,33.07,22.61,2026-12-14,3.64,-16.35,3.36,11.05,False,False,False,False,True,Defensive Rotation,210.23
+CDNA,Biotech,93,32.42,82.85,2026-12-14,1.64,-6.09,2.23,5.67,False,False,False,True,False,Defensive Rotation,210.23
+BHC,Biotech,93,31.3,8.73,2026-12-14,2.6,-7.81,2.88,4.62,False,False,False,True,False,Defensive Rotation,210.23
+TENB,Cybersecurity,93,30.37,52.21,2026-12-14,2.09,-10.65,3.29,7.01,False,False,False,True,False,Defensive Rotation,210.23
+QLYS,Cybersecurity,93,27.58,232.44,2026-12-14,1.76,-9.2,3.23,7.18,False,False,False,True,False,Defensive Rotation,210.23
+OSPN,Cybersecurity,93,23.31,24.17,2026-12-14,2.19,-8.91,3.18,4.46,False,False,False,True,False,Defensive Rotation,210.23
+SAIL,Cybersecurity,93,20.62,24.33,2026-12-14,1.58,-12.67,3.07,7.49,False,False,False,True,False,Defensive Rotation,210.23
+SAM,Consumer Staples,93,17.25,219.69,2026-12-14,2.04,-4.09,3.14,3.19,False,False,False,False,True,Defensive Rotation,210.23
+CACI,Aerospace & Defense,93,14.02,722.76,2026-12-14,3.67,-2.53,5.36,3.02,False,False,False,True,True,Defensive Rotation,210.23
+HAE,Medical Devices,93,13.78,127.0,2026-12-14,1.91,-1.82,2.95,2.61,False,False,False,True,True,Defensive Rotation,210.23
+MANU,Leisure & Travel,93,13.62,23.36,2026-12-14,1.81,-9.88,4.94,4.78,False,False,False,False,False,Defensive Rotation,210.23
+UFPT,Medical Devices,93,13.51,319.81,2026-12-14,1.44,-0.74,2.64,4.2,False,False,False,True,True,Defensive Rotation,210.23
+JJSF,Consumer Staples,93,11.69,92.25,2026-12-14,1.63,-7.49,2.33,3.51,False,False,False,True,True,Defensive Rotation,210.23
+IBM,Cybersecurity,93,11.63,270.75,2026-12-14,2.56,-6.75,4.65,3.71,False,False,False,False,False,Defensive Rotation,210.23

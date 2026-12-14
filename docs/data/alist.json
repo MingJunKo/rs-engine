@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-14",
  "rows": [],
  "mkt_wmacd": {
   "QQQ": false,
@@ -7,7 +7,7 @@
  },
  "exposure": {
   "pct": 0,
-  "why": "0/2 index W-MACD green, 2/7 gauges risk-on, breadth 34%",
+  "why": "0/2 index W-MACD green, 2/7 gauges risk-on, breadth 32%",
   "note": "cash \u2014 no new longs"
  }
 }
