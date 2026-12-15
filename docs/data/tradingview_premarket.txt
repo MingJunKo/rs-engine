@@ -1,4 +1,4 @@
-###Pre-market 14 Dec: earnings or RS 70+
-LIND,ACM
-###Pre-market 14 Dec: other gappers
-ORKA,LEGN,CRMD,KODK,VSTM
+###Pre-market 15 Dec: earnings or RS 70+
+PLAY,KOD,EZGO
+###Pre-market 15 Dec: other gappers
+CABO
