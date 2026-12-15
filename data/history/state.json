@@ -1,40 +1,41 @@
 {
- "date": "2026-12-14",
- "regime": "Defensive Rotation",
+ "date": "2026-12-15",
+ "regime": "Mixed",
  "setups": [
   "ALKS",
-  "DNLI",
-  "KOD",
+  "CBLL",
+  "DCTH",
+  "GKOS",
   "LIVN",
+  "MDLN",
+  "PRAX",
+  "RARE",
   "RCEL",
-  "TFX",
-  "TSN"
+  "SEPN",
+  "TFX"
  ],
  "turners": [
   "KWEB",
-  "LYTE",
-  "ARKX",
-  "XPH"
+  "URNM",
+  "ARKX"
  ],
  "prev": {
-  "date": "2026-12-11",
-  "regime": "Mixed",
+  "date": "2026-12-14",
+  "regime": "Defensive Rotation",
   "setups": [
    "ALKS",
-   "CSL",
-   "EMBC",
+   "DNLI",
    "KOD",
-   "RARE",
+   "LIVN",
    "RCEL",
-   "SKY",
-   "VIK"
+   "TFX",
+   "TSN"
   ],
   "turners": [
    "KWEB",
-   "DRAM",
    "LYTE",
    "ARKX",
-   "SIL"
+   "XPH"
   ]
  }
 }

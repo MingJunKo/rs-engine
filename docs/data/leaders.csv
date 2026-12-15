@@ -1,61 +1,61 @@
 ticker,name,theme,rs_rating,rs_chg_1w,rs_win_1m,rs_score,price,chg_1w,chg_1m,chg_3m,off_high,adr,dollar_vol,rvol,atr_ext,pivot_dist,tightness,vol_dryup,setup,earnings,trend_template,near_high,extended,new,industry
-SLGL,Sol-Gel Technologies Ltd.,Biotech,99,0,60.0,214.75,212.33,-0.58,277.48,229.7,-19.88,12.76,46843880.47,1.2,5.77,-25.9,3.6,1.46,False,,True,False,True,True,Biotechnology: Pharmaceutical Preparations
-TLS,Telos Corporation,Cybersecurity,99,0,60.0,79.98,9.87,4.67,27.85,133.33,-1.5,7.17,11405394.41,1.47,5.34,-8.19,3.06,1.21,False,,True,True,True,False,EDP Services
-VRDN,Viridian Therapeutics Inc.,Biotech,99,1,60.0,54.93,39.77,2.0,30.48,82.18,0.0,5.19,89915639.32,1.21,6.7,-1.12,1.6,0.89,False,,True,True,True,False,Biotechnology: Pharmaceutical Preparations
-VKTX,Viking Therapeutics Inc.,Biotech,99,18,55.0,38.09,39.69,23.92,43.91,32.52,-5.79,7.7,165124719.28,1.71,4.19,-4.82,3.61,1.3,False,,False,True,True,True,Biotechnology: Pharmaceutical Preparations
-BIIB,Biogen Inc.,Biotech,99,0,70.0,29.57,300.32,1.81,19.9,38.93,-2.57,3.65,410913300.89,0.83,4.48,-3.38,5.08,1.32,False,05 Feb,True,True,True,False,Biotechnology: Biological Products (No Diagnostic Substances)
-IRLA,IRulya Therapeutics Inc.,Biotech,98,1,70.0,73.17,59.01,7.31,48.34,104.58,-93.01,11.66,10172664.17,2.39,4.14,-1.65,2.76,1.92,False,,False,False,True,True,Biotechnology: Biological Products (No Diagnostic Substances)
-RCEL,Avita Medical Inc.,Medical Devices,98,17,65.0,48.83,18.26,13.91,12.72,78.84,0.0,7.78,11205824.45,1.35,2.17,-3.44,2.34,1.54,True,,True,True,False,True,Medical/Dental Instruments
-INSM,Insmed Incorporated,Biotech,98,2,55.0,39.48,170.47,-0.02,44.38,42.15,-15.05,2.6,1851322698.0,0.61,13.24,-0.49,0.29,0.98,False,,False,False,True,False,Biotechnology: Pharmaceutical Preparations
-PRCT,PROCEPT BioRobotics Corporation,Medical Devices,98,4,60.0,38.65,29.27,9.18,24.5,51.66,-18.92,6.42,31963828.55,1.21,4.33,-2.07,2.77,0.99,False,,False,False,True,True,Medical/Dental Instruments
-BAH,Booz Allen Hamilton Holding Corporation,Cybersecurity,98,-1,60.0,27.58,106.08,0.35,22.72,33.41,-3.35,3.64,230134580.75,0.82,5.68,-5.78,6.78,1.5,False,22 Jan,False,True,True,False,Professional Services
-BBIO,BridgeBio Pharma Inc.,Biotech,98,5,70.0,24.84,90.62,0.92,15.93,32.51,-0.54,3.5,199744414.13,1.15,4.77,-1.89,2.08,0.78,False,,True,True,True,False,Biotechnology: Pharmaceutical Preparations
-CASY,Casey's General Stores Inc.,Consumer Staples,98,20,70.0,20.76,757.4,5.41,7.18,29.12,-17.2,3.11,317472024.86,1.06,3.03,-0.39,3.71,1.08,False,,False,False,False,True,Retail-Auto Dealers and Gas Stations
-KOD,Kodiak Sciences Inc,Biotech,97,3,65.0,137.12,119.04,2.3,9.97,260.84,-1.71,5.7,85407592.25,0.73,2.86,-3.22,1.65,0.74,True,,True,True,False,True,Biotechnology: Biological Products (No Diagnostic Substances)
-BRBR,BellRing Brands Inc.,Consumer Staples,97,-2,65.0,66.8,16.83,-3.72,64.36,83.93,-48.66,6.55,74687638.87,0.72,5.83,-5.02,1.81,0.76,False,02 Feb,False,False,True,False,Packaged Foods
-RPD,Rapid7 Inc.,Cybersecurity,97,8,75.0,38.82,18.62,6.52,29.31,49.44,-3.77,8.81,27801185.99,1.73,2.24,-8.41,2.55,0.99,False,,True,True,False,False,Computer Software: Prepackaged Software
-IRWD,Ironwood Pharmaceuticals Inc.,Biotech,97,-1,75.0,33.64,5.93,-0.34,22.27,46.06,-3.58,5.1,19967255.59,0.78,5.38,-7.92,3.84,1.5,False,,True,True,True,False,Biotechnology: Pharmaceutical Preparations
-ATEN,A10 Networks Inc.,Cybersecurity,97,-1,70.0,32.65,37.3,1.75,27.57,39.73,-7.26,6.23,60086291.95,1.08,3.65,-8.69,3.37,1.66,False,03 Feb,False,True,False,False,Computer Communications Equipment
-ARQT,Arcutis Biotherapeutics Inc.,Biotech,97,13,75.0,27.88,32.06,7.08,16.45,36.37,-5.84,4.76,37436019.97,0.7,1.93,-2.17,2.94,0.68,False,,True,True,False,True,Biotechnology: Pharmaceutical Preparations
-RYTM,Rhythm Pharmaceuticals Inc.,Biotech,97,11,60.0,25.66,127.75,7.23,16.28,32.01,0.0,4.35,150190959.81,2.75,4.84,-0.97,2.3,0.82,False,,True,True,True,True,Biotechnology: Pharmaceutical Preparations
-REGN,Regeneron Pharmaceuticals Inc.,Biotech,97,-1,65.0,22.85,1034.47,-0.07,8.87,33.77,-2.45,2.62,850478680.86,0.77,4.98,-3.14,3.63,1.02,False,29 Jan,True,True,True,False,Biotechnology: Pharmaceutical Preparations
-CPA,Copa Holdings S.A.,Airlines,97,20,50.0,18.1,153.29,4.05,8.54,23.26,-3.09,3.23,55977471.57,0.76,2.52,-4.55,3.07,0.83,False,,True,True,False,True,Air Freight/Delivery Services
-HEI,Heico Corporation,Aerospace & Defense,97,7,75.0,17.46,364.99,3.24,7.5,22.95,-2.58,2.63,156867225.33,1.2,3.78,-2.35,3.18,1.09,False,15 Dec,False,True,False,True,Aerospace
-JLHL,Julong Holding Limited Class A,Aerospace & Defense,96,0,50.0,67.11,9.68,2.76,78.27,72.86,-78.39,23.19,10543453.38,0.26,2.74,-15.01,3.29,3.82,False,,False,False,False,True,Military/Government/Technical
-NTSK,Netskope Inc.,Cybersecurity,96,-3,55.0,62.35,32.81,-6.15,47.13,87.81,-11.82,8.63,352981627.41,1.19,3.21,-12.97,3.92,1.8,False,,True,True,False,False,Computer Software: Prepackaged Software
-BRVE,Braveheart Bio Inc.,Biotech,96,9,70.0,43.77,34.26,21.83,67.12,28.27,,9.99,19339561.15,3.13,5.07,-1.41,3.23,1.5,False,,False,False,True,True,Biotechnology: Pharmaceutical Preparations
-PEPG,PepGen Inc.,Biotech,96,2,50.0,41.91,5.04,12.25,0.0,74.39,-29.71,8.84,11830025.6,0.54,4.01,-4.73,2.67,0.58,False,,False,False,True,True,Biotechnology: Pharmaceutical Preparations
-DMRA,Damora Therapeutics Inc.,Biotech,96,19,60.0,35.97,31.98,18.18,45.03,29.21,-6.33,7.72,17788290.83,2.89,4.46,-0.28,2.78,1.33,False,,False,True,True,True,Biotechnology: Pharmaceutical Preparations
-EMBC,Embecta Corp.,Medical Devices,96,5,45.0,33.54,7.59,-2.44,18.2,49.32,-39.69,8.35,10420793.75,0.99,1.65,-8.65,1.97,1.03,False,04 Feb,False,False,False,True,Medical/Dental Instruments
-AXGN,Axogen Inc.,Medical Devices,96,-1,85.0,27.35,62.82,-0.33,13.39,39.69,-2.23,3.73,78494905.16,0.79,5.35,-3.16,2.47,0.85,False,,True,True,True,True,Biotechnology: Electromedical & Electrotherapeutic Apparatus
-SWBI,Smith & Wesson Brands Inc.,Aerospace & Defense,96,4,65.0,20.98,16.75,5.88,7.58,29.15,0.0,5.67,15292130.99,1.69,2.08,-6.27,3.51,1.61,False,,True,True,False,True,Ordnance And Accessories
-SARO,StandardAero Inc.,Aerospace & Defense,96,1,65.0,18.87,29.51,0.75,7.08,26.82,-10.9,2.73,138420720.71,1.19,4.76,-1.89,2.66,1.48,False,,False,True,True,True,Aerospace
-BATRK,Atlanta Braves Holdings Inc. Series C,Leisure & Travel,96,7,65.0,14.12,57.68,5.33,10.18,13.77,-1.74,3.0,27288695.62,0.75,3.68,-2.44,4.4,1.06,False,,True,True,False,True,Services-Misc. Amusement & Recreation
-ULCC,Frontier Group Holdings Inc.,Airlines,95,5,45.0,35.51,8.65,4.47,12.34,55.3,-5.67,7.12,32413232.98,1.02,2.58,-9.86,3.13,1.0,False,,True,True,False,True,Air Freight/Delivery Services
-VCEL,Vericel Corporation,Biotech,95,-2,55.0,31.88,61.15,-1.59,6.5,53.95,-3.0,3.42,38977686.39,0.75,4.39,-4.2,2.25,0.81,False,,True,True,True,False,Biotechnology: Biological Products (No Diagnostic Substances)
-RDWR,Radware Ltd.,Cybersecurity,95,-3,65.0,29.87,40.41,-2.13,27.0,35.74,-6.48,5.47,17531173.11,0.88,3.09,-9.48,3.56,1.08,False,,True,True,False,False,Business Services
-BB,BlackBerry Limited,Cybersecurity,95,2,55.0,27.73,10.66,4.1,16.89,36.67,-16.78,6.14,120259728.9,0.94,2.58,-7.06,3.01,1.09,False,17 Dec,True,False,False,False,Computer Software: Prepackaged Software
-MMYT,MakeMyTrip Limited,Airlines,95,37,65.0,18.22,57.2,9.26,12.13,19.42,-33.79,4.4,34376839.7,0.8,3.42,-5.75,3.97,0.79,False,20 Jan,False,False,False,True,Transportation Services
-LIVN,LivaNova PLC,Medical Devices,95,1,65.0,17.7,98.19,-0.33,8.86,23.56,-1.76,2.93,59522870.06,0.92,3.8,-2.16,2.28,0.93,True,,True,True,False,True,Biotechnology: Electromedical & Electrotherapeutic Apparatus
-TDG,Transdigm Group Incorporated,Aerospace & Defense,95,28,60.0,13.19,1257.28,5.31,4.51,15.88,-13.29,2.72,414783034.17,1.09,2.46,-3.58,3.69,0.87,False,02 Feb,False,True,False,True,Military/Government/Technical
-KRSA,Korsana Biosciences Inc.,Biotech,94,2,65.0,38.04,44.75,2.36,43.06,39.5,-0.75,12.15,27277501.2,2.37,2.26,-6.96,2.17,2.77,False,,True,True,False,True,Biotechnology: Pharmaceutical Preparations
-ACM,AECOM,Water,94,-4,50.0,23.71,82.97,-3.85,18.34,30.0,-19.04,3.5,150911043.55,0.84,4.6,-4.57,2.12,1.09,False,,False,False,True,False,Military/Government/Technical
-TFX,Teleflex Incorporated,Medical Devices,94,-2,60.0,19.48,165.15,-2.41,8.07,28.28,-2.41,2.83,123266146.52,0.65,3.67,-3.31,1.72,0.8,True,,True,True,False,True,Medical/Dental Instruments
-DNLI,Denali Therapeutics Inc.,Biotech,94,10,70.0,19.18,23.42,3.08,23.98,14.92,-13.93,4.62,37333603.65,0.65,3.82,-1.1,2.41,1.06,True,,False,True,False,True,Biotechnology: Biological Products (No Diagnostic Substances)
-ALKS,Alkermes plc,Biotech,94,3,60.0,15.82,53.34,1.83,13.54,15.88,-3.4,4.08,84868070.35,0.91,3.54,-2.4,2.08,1.02,True,,False,True,False,True,Biotechnology: Pharmaceutical Preparations
-TSN,Tyson Foods Inc.,Consumer Staples,94,-3,55.0,14.9,62.61,-2.17,6.54,20.14,-6.53,2.52,272102570.42,0.79,2.61,-3.98,2.42,0.99,True,01 Feb,False,True,False,False,Meat/Poultry/Fish
-HEI.A,Heico Corporation,Aerospace & Defense,94,13,60.0,14.06,263.79,3.85,3.78,18.58,-4.42,3.03,83870022.53,0.87,2.58,-3.54,2.94,1.28,False,15 Dec,False,True,False,True,
-CBIO,Crescent Biopharma Inc.,Biotech,93,1,60.0,33.07,22.61,0.0,57.34,20.27,-16.2,11.05,17148652.62,1.15,3.64,-16.35,3.36,1.92,False,,False,False,False,True,Biotechnology: Pharmaceutical Preparations
-CDNA,CareDx Inc.,Biotech,93,-3,45.0,32.42,82.85,-3.17,3.81,57.39,-6.35,5.67,91034965.06,1.1,1.64,-6.09,2.23,1.1,False,,True,True,False,False,Medical Specialities
-BHC,Bausch Health Companies Inc.,Biotech,93,-4,55.0,31.3,8.73,-3.96,5.82,53.97,-5.72,4.62,31731072.08,0.93,2.6,-7.81,2.88,0.98,False,,True,True,False,False,Biotechnology: Pharmaceutical Preparations
-TENB,Tenable Holdings Inc.,Cybersecurity,93,-4,55.0,30.37,52.21,-3.67,27.19,37.07,-9.26,7.01,166186576.47,1.52,2.09,-10.65,3.29,1.0,False,03 Feb,True,True,False,False,Computer Software: Prepackaged Software
-QLYS,Qualys Inc.,Cybersecurity,93,1,60.0,27.58,232.44,0.08,34.29,25.39,-7.52,7.18,169995183.91,0.78,1.76,-9.2,3.23,0.95,False,04 Feb,True,True,False,False,Computer Software: Prepackaged Software
-OSPN,OneSpan Inc.,Cybersecurity,93,-4,55.0,23.31,24.17,-4.3,8.36,36.32,-7.59,4.46,12773695.73,0.77,2.19,-8.91,3.18,0.75,False,,True,True,False,False,EDP Services
-SAIL,SailPoint Inc.,Cybersecurity,93,1,55.0,20.62,24.33,3.22,18.22,21.77,-11.4,7.49,198008912.09,0.8,1.58,-12.67,3.07,1.88,False,,True,True,False,False,Computer Software: Prepackaged Software
-SAM,Boston Beer Company Inc. (The),Consumer Staples,93,15,50.0,17.25,219.69,1.52,0.03,28.27,-15.52,3.19,38611443.73,0.93,2.04,-4.09,3.14,0.86,False,,False,False,False,True,Beverages (Production/Distribution)
-CACI,CACI International Inc.,Aerospace & Defense,93,-2,70.0,14.02,722.76,0.52,12.25,13.57,-1.76,3.02,137012950.89,1.07,3.67,-2.53,5.36,1.12,False,20 Jan,True,True,False,True,EDP Services
-HAE,Haemonetics Corporation,Medical Devices,93,1,50.0,13.78,127.0,-0.73,3.5,19.59,-0.73,2.61,59984321.58,0.65,1.91,-1.82,2.95,0.75,False,04 Feb,True,True,False,True,Medical/Dental Instruments
-MANU,Manchester United Ltd. Class A,Leisure & Travel,93,38,55.0,13.62,23.36,9.67,2.32,16.98,-4.07,4.78,14129810.42,1.47,1.81,-9.88,4.94,2.18,False,,False,True,False,False,Services-Misc. Amusement & Recreation
-UFPT,UFP Technologies Inc.,Medical Devices,93,29,55.0,13.51,319.81,6.65,4.54,16.1,-4.49,4.2,25600894.11,1.32,1.44,-0.74,2.64,0.9,False,,True,True,False,True,Medical/Dental Instruments
-JJSF,J & J Snack Foods Corp.,Consumer Staples,93,12,55.0,11.69,92.25,-0.54,5.14,14.2,-7.03,3.51,22834225.4,0.98,1.63,-7.49,2.33,0.89,False,02 Feb,True,True,False,True,Specialty Foods
-IBM,International Business Machines Corporation,Cybersecurity,93,-2,50.0,11.63,270.75,1.0,10.66,9.76,-16.6,3.71,1618434630.14,0.9,2.56,-6.75,4.65,1.36,False,27 Jan,False,False,False,False,Computer Manufacturing
+SLGL,Sol-Gel Technologies Ltd.,Biotech,99,8,60.0,242.58,226.57,8.7,311.05,257.14,-14.5,12.96,47545186.69,0.7,6.16,-20.93,2.41,1.07,False,18 Mar,True,True,True,False,Biotechnology: Pharmaceutical Preparations
+TLS,Telos Corporation,Cybersecurity,99,0,65.0,97.38,10.44,5.88,42.04,155.88,0.0,7.36,11489130.54,1.02,5.79,-2.88,2.77,1.17,False,15 Mar,True,True,True,False,EDP Services
+XERS,Xeris Biopharma Holdings Inc.,Pharma,99,3,70.0,92.82,20.24,9.23,21.49,160.15,0.0,3.95,49312562.8,1.43,7.81,-1.27,3.35,0.9,False,04 Mar,True,True,True,False,Biotechnology: Pharmaceutical Preparations
+IRLA,IRulya Therapeutics Inc.,Biotech,99,3,75.0,92.68,63.01,16.49,58.32,131.91,-91.64,10.86,10644524.89,1.99,4.8,-1.33,3.04,1.96,False,24 Mar,False,False,True,True,Biotechnology: Biological Products (No Diagnostic Substances)
+VRDN,Viridian Therapeutics Inc.,Biotech,99,2,65.0,54.12,40.08,3.54,29.83,78.61,0.0,5.14,90101670.66,0.63,6.62,-3.24,1.74,0.84,False,25 Feb,True,True,True,False,Biotechnology: Pharmaceutical Preparations
+VKTX,Viking Therapeutics Inc.,Biotech,99,25,60.0,39.35,40.13,29.83,37.34,35.94,-4.75,7.56,169621358.94,0.94,4.34,-3.76,3.64,1.35,False,10 Feb,False,True,True,True,Biotechnology: Pharmaceutical Preparations
+KOD,Kodiak Sciences Inc,Biotech,98,8,70.0,146.61,123.09,8.1,10.7,275.62,0.0,5.9,102463650.89,3.6,3.04,-8.82,3.19,1.02,False,30 Mar,True,True,False,True,Biotechnology: Biological Products (No Diagnostic Substances)
+PRCT,PROCEPT BioRobotics Corporation,Medical Devices,98,3,65.0,39.96,29.58,10.29,24.29,52.16,-18.06,6.38,32455823.5,0.85,4.48,-2.21,2.95,1.01,False,25 Feb,False,False,True,True,Medical/Dental Instruments
+IRWD,Ironwood Pharmaceuticals Inc.,Biotech,98,1,75.0,36.09,6.05,5.12,25.36,45.2,-1.54,5.25,20254467.04,1.23,5.42,-5.98,2.64,1.31,False,24 Feb,True,True,True,True,Biotechnology: Pharmaceutical Preparations
+RGR,Sturm Ruger & Company Inc.,Aerospace & Defense,98,15,70.0,29.11,53.41,5.47,6.24,44.54,-1.35,3.68,10169501.74,0.69,2.26,-4.63,3.05,0.42,False,17 Feb,True,True,False,False,Ordnance And Accessories
+SWBI,Smith & Wesson Brands Inc.,Aerospace & Defense,98,20,65.0,27.92,17.44,17.92,11.3,34.88,0.0,6.19,16853113.58,3.15,2.54,-7.63,4.02,1.73,False,04 Mar,True,True,False,True,Ordnance And Accessories
+BBIO,BridgeBio Pharma Inc.,Biotech,98,5,75.0,26.63,91.07,2.78,16.31,33.34,-0.05,3.46,212191613.54,1.47,4.88,-1.41,1.87,0.81,False,23 Feb,True,True,True,False,Biotechnology: Pharmaceutical Preparations
+CPA,Copa Holdings S.A.,Airlines,98,20,55.0,21.39,157.27,6.78,12.9,24.05,-0.58,3.26,54614250.63,1.12,3.08,-2.31,3.04,0.84,False,10 Feb,True,True,False,True,Air Freight/Delivery Services
+JLHL,Julong Holding Limited Class A,Aerospace & Defense,97,2,55.0,70.99,9.8,6.12,78.02,77.86,-78.12,23.12,10566900.3,0.11,2.84,-13.96,3.26,3.83,False,,False,False,False,True,Military/Government/Technical
+RCEL,Avita Medical Inc.,Medical Devices,97,9,65.0,45.18,17.91,3.59,14.59,71.39,-1.92,7.69,11045093.83,0.86,1.82,-5.29,2.41,1.54,True,11 Feb,True,True,False,True,Medical/Dental Instruments
+DMRA,Damora Therapeutics Inc.,Biotech,97,24,60.0,40.83,32.39,23.25,49.95,32.04,-5.13,7.62,17910953.02,1.65,4.44,-5.15,3.5,1.4,False,18 Mar,False,True,True,True,Biotechnology: Pharmaceutical Preparations
+RDWR,Radware Ltd.,Cybersecurity,97,-1,70.0,39.1,42.8,-0.95,36.39,45.33,-0.95,5.78,18249016.22,1.82,3.93,-4.12,3.18,1.14,False,10 Feb,True,True,False,False,Business Services
+BB,BlackBerry Limited,Cybersecurity,97,1,60.0,35.82,11.16,0.36,25.39,46.07,-12.88,6.25,127365320.05,1.47,3.26,-2.87,2.3,1.12,True,17 Dec,True,True,False,False,Computer Software: Prepackaged Software
+RARE,Ultragenyx Pharmaceutical Inc.,Biotech,97,5,60.0,34.26,19.0,2.04,18.16,47.52,-47.56,4.79,50934222.98,0.49,2.5,-3.5,2.22,0.75,True,09 Feb,False,False,False,False,Biotechnology: Pharmaceutical Preparations
+MANE,Veradermics Incorporated,Pharma,97,37,55.0,32.77,147.17,15.71,13.5,43.69,-6.0,5.08,66864087.53,1.95,2.0,-1.48,3.77,0.87,False,29 Mar,False,True,False,True,Biotechnology: Pharmaceutical Preparations
+SEPN,Septerna Inc.,Pharma,97,24,75.0,29.33,51.48,8.22,20.85,33.92,-1.64,5.88,17228240.57,0.72,2.82,-2.74,2.16,0.88,True,08 Mar,True,True,False,True,Biotechnology: Pharmaceutical Preparations
+AXGN,Axogen Inc.,Medical Devices,97,0,85.0,29.16,63.95,-0.47,14.34,40.74,-0.47,3.75,78489851.84,0.61,5.68,-1.42,2.41,0.83,False,23 Feb,True,True,True,True,Biotechnology: Electromedical & Electrotherapeutic Apparatus
+BIIB,Biogen Inc.,Biotech,97,-2,65.0,27.36,294.4,-1.89,16.18,36.29,-4.49,3.74,418986656.78,0.95,3.74,-5.29,5.03,1.32,False,05 Feb,True,True,False,False,Biotechnology: Biological Products (No Diagnostic Substances)
+BATRK,Atlanta Braves Holdings Inc. Series C,Leisure & Travel,97,5,65.0,16.41,57.94,4.62,13.47,14.33,-1.29,3.0,27798971.39,0.95,3.84,-2.0,4.38,1.02,False,24 Feb,True,True,False,False,Services-Misc. Amusement & Recreation
+NTSK,Netskope Inc.,Cybersecurity,96,-3,55.0,70.83,34.05,-8.49,56.55,96.93,-8.49,8.68,363009784.17,0.91,3.56,-9.68,3.72,1.76,False,10 Mar,True,True,False,False,Computer Software: Prepackaged Software
+MBX,MBX Biosciences Inc.,Pharma,96,67,75.0,48.31,82.84,69.1,48.09,34.55,-0.13,8.95,86027042.32,1.81,4.21,-3.49,5.01,2.25,False,18 Mar,True,True,True,False,Biotechnology: Pharmaceutical Preparations
+CBIO,Crescent Biopharma Inc.,Biotech,96,11,65.0,42.34,22.75,6.81,60.78,32.42,-15.68,10.76,17627350.16,1.34,3.73,-15.83,2.55,1.87,False,,False,False,False,True,Biotechnology: Pharmaceutical Preparations
+KRSA,Korsana Biosciences Inc.,Biotech,96,15,60.0,40.67,44.0,18.22,39.02,40.89,-2.42,12.21,27352938.64,0.76,2.03,-8.52,2.04,2.66,False,,True,True,False,True,Biotechnology: Pharmaceutical Preparations
+XNCR,Xencor Inc.,Biotech,96,19,45.0,38.0,38.84,3.99,4.72,63.81,-9.42,5.3,51810531.64,0.62,2.86,-10.28,3.04,0.8,False,24 Feb,True,True,False,True,Biotechnology: Pharmaceutical Preparations
+ULCC,Frontier Group Holdings Inc.,Airlines,96,21,40.0,34.78,8.47,9.29,11.59,50.98,-7.63,6.93,31976143.08,0.62,2.24,-11.73,3.28,0.93,False,11 Feb,True,True,False,True,Air Freight/Delivery Services
+EMBC,Embecta Corp.,Medical Devices,96,3,50.0,33.0,7.56,-4.3,17.19,47.57,-39.93,8.2,10375007.93,0.63,1.59,-9.01,2.01,0.99,False,04 Feb,False,False,False,True,Medical/Dental Instruments
+DNLI,Denali Therapeutics Inc.,Biotech,96,17,75.0,24.29,23.92,7.7,27.64,19.24,-12.09,4.55,37964816.79,0.8,4.32,-1.16,2.54,1.05,False,25 Feb,False,True,True,True,Biotechnology: Biological Products (No Diagnostic Substances)
+RYTM,Rhythm Pharmaceuticals Inc.,Biotech,96,11,65.0,23.47,127.58,4.81,10.92,30.17,-0.13,4.01,286199016.77,15.97,4.96,-1.1,2.39,1.81,False,25 Feb,True,True,True,True,Biotechnology: Pharmaceutical Preparations
+MIRM,Mirum Pharmaceuticals Inc.,Biotech,96,12,65.0,18.84,112.2,3.99,19.37,15.23,-12.73,3.88,77652519.23,1.34,4.63,-0.36,1.55,1.09,False,24 Feb,False,True,True,True,Biotechnology: Pharmaceutical Preparations
+BRVE,Braveheart Bio Inc.,Biotech,95,12,65.0,36.21,31.93,15.02,62.74,16.32,,10.16,19523596.64,1.02,3.88,-10.03,3.21,1.55,False,18 Mar,False,False,False,True,Biotechnology: Pharmaceutical Preparations
+GKOS,Glaukos Corporation,Medical Devices,95,1,70.0,35.8,261.39,-1.46,6.38,59.9,-3.24,4.24,341715813.97,0.57,3.36,-5.41,2.5,1.21,True,16 Feb,True,True,False,True,Medical/Dental Instruments
+VCEL,Vericel Corporation,Biotech,95,-3,55.0,32.89,61.56,-2.15,8.08,53.1,-2.35,3.34,37606676.57,0.63,4.55,-3.56,2.3,0.79,False,25 Feb,True,True,True,False,Biotechnology: Biological Products (No Diagnostic Substances)
+RLAY,Relay Therapeutics Inc.,Biotech,95,50,70.0,27.69,22.81,27.89,26.09,21.07,0.0,5.82,71141185.24,4.7,3.57,-1.34,3.99,1.5,False,25 Feb,True,True,False,True,Biotechnology: Biological Products (No Diagnostic Substances)
+STOK,Stoke Therapeutics Inc.,Biotech,95,14,85.0,27.46,35.0,0.03,31.18,25.4,-8.74,5.89,34622142.71,0.58,3.68,-10.44,2.66,0.88,False,15 Mar,False,True,False,True,Biotechnology: Pharmaceutical Preparations
+PRAX,Praxis Precision Medicines Inc.,Biotech,95,16,65.0,23.9,388.65,4.76,18.44,25.78,-3.25,6.15,229246310.31,1.29,3.51,-4.92,2.02,1.15,True,18 Feb,False,True,False,True,Biotechnology: Pharmaceutical Preparations
+CBLL,CeriBell Inc.,Medical Devices,95,10,65.0,21.58,30.3,2.23,15.91,23.67,0.0,3.8,14821939.33,0.81,2.53,-1.43,2.08,0.83,True,23 Feb,True,True,False,True,Biotechnology: Electromedical & Electrotherapeutic Apparatus
+ARQT,Arcutis Biotherapeutics Inc.,Biotech,95,3,80.0,21.4,32.23,6.65,14.05,23.3,-5.35,4.61,36982711.16,0.57,2.03,-1.65,3.02,0.63,False,24 Feb,True,True,False,False,Biotechnology: Pharmaceutical Preparations
+DCTH,Delcath Systems Inc.,Medical Devices,95,2,55.0,19.95,20.96,5.33,2.0,29.22,-3.72,4.4,11189253.3,1.23,3.62,-1.5,2.06,1.0,True,25 Feb,True,True,False,True,Medical/Dental Instruments
+TFX,Teleflex Incorporated,Medical Devices,95,1,60.0,19.74,163.74,-1.55,5.8,28.2,-3.24,2.82,120371848.0,0.54,3.29,-4.13,1.74,0.75,True,25 Feb,True,True,False,True,Medical/Dental Instruments
+ALKS,Alkermes plc,Biotech,95,13,65.0,17.39,53.39,5.85,13.52,15.89,-3.31,4.08,91018528.62,1.78,3.49,-2.31,2.07,1.1,True,24 Feb,False,True,False,True,Biotechnology: Pharmaceutical Preparations
+HEI,Heico Corporation,Aerospace & Defense,95,4,70.0,15.33,357.5,0.07,5.09,19.39,-4.58,2.59,163840292.26,1.69,2.91,-4.36,3.07,1.15,False,15 Dec,False,True,False,True,Aerospace
+HAE,Haemonetics Corporation,Medical Devices,95,0,55.0,15.24,127.62,0.06,3.81,20.12,-0.25,2.58,60095258.91,0.56,1.98,-1.35,2.95,0.75,False,04 Feb,True,True,False,True,Medical/Dental Instruments
+REPL,Replimune Group Inc.,Biotech,94,2,70.0,48.25,23.85,-4.9,8.95,84.03,-11.34,5.8,58336408.51,0.73,3.7,-12.41,3.04,0.96,False,02 Feb,True,True,False,True,Biotechnology: Biological Products (No Diagnostic Substances)
+RPD,Rapid7 Inc.,Cybersecurity,94,-3,75.0,37.93,18.58,-3.98,28.94,49.12,-3.98,8.87,29050478.27,1.21,2.15,-8.61,2.54,1.04,False,10 Feb,True,True,False,True,Computer Software: Prepackaged Software
+ATEN,A10 Networks Inc.,Cybersecurity,94,-5,70.0,36.05,37.94,-5.67,32.66,43.25,-5.67,6.29,61612144.69,1.29,3.87,-7.12,3.28,1.69,False,03 Feb,False,True,False,False,Computer Communications Equipment
+BHC,Bausch Health Companies Inc.,Biotech,94,-1,50.0,30.05,8.6,-2.71,2.99,51.14,-7.13,4.62,31589036.05,0.9,2.21,-9.19,2.85,0.96,False,17 Feb,True,True,False,False,Biotechnology: Pharmaceutical Preparations
+BAH,Booz Allen Hamilton Holding Corporation,Cybersecurity,94,-5,55.0,27.0,103.9,-4.85,20.51,33.41,-5.34,3.72,235446901.84,0.95,4.85,-7.72,6.48,1.54,False,22 Jan,False,True,True,False,Professional Services
+SARO,StandardAero Inc.,Aerospace & Defense,94,2,70.0,18.52,29.15,-0.82,5.12,26.03,-11.99,2.7,140440670.56,1.11,4.23,-3.09,2.72,1.51,False,25 Feb,False,True,True,True,Aerospace
+MDLN,Medline Inc.,Medical Devices,94,19,65.0,18.22,41.17,3.18,4.31,24.8,-17.64,4.08,443093725.56,1.07,2.31,-0.65,2.35,0.84,True,24 Feb,False,False,False,True,Medical/Dental Instruments
+LIVN,LivaNova PLC,Medical Devices,94,0,65.0,17.68,97.09,-1.36,6.32,23.67,-2.86,2.82,58014869.79,0.68,3.31,-3.26,2.02,0.91,True,24 Feb,True,True,False,True,Biotechnology: Electromedical & Electrotherapeutic Apparatus
+MMYT,MakeMyTrip Limited,Airlines,94,26,60.0,15.43,55.4,5.58,8.22,15.75,-35.87,4.46,34559870.16,0.54,2.68,-8.72,4.05,0.8,False,20 Jan,False,False,False,True,Transportation Services
+TDG,Transdigm Group Incorporated,Aerospace & Defense,94,20,65.0,13.09,1249.15,3.41,2.62,15.65,-13.85,2.7,413525101.3,1.05,2.17,-4.21,3.74,0.91,False,02 Feb,False,True,False,True,Military/Government/Technical
+S,SentinelOne Inc.,Cybersecurity,93,-6,55.0,36.89,31.83,-5.49,43.38,37.38,-5.49,5.93,405071338.86,0.86,3.74,-6.9,5.03,1.45,False,11 Mar,True,True,False,False,Computer Software: Prepackaged Software
+CDNA,CareDx Inc.,Biotech,93,-2,45.0,31.26,81.7,-3.88,4.9,52.57,-7.65,5.64,92622824.32,1.03,1.33,-7.39,2.27,1.09,False,24 Feb,True,True,False,True,Medical Specialities
+KYMR,Kymera Therapeutics Inc.,Biotech,93,4,40.0,25.2,152.56,-7.11,19.59,31.14,-14.64,6.28,428132358.6,0.95,2.0,-16.3,3.23,1.51,False,25 Feb,True,True,False,True,Biotechnology: Biological Products (No Diagnostic Substances)

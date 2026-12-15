@@ -1,13 +1,34 @@
 {
- "date": "2026-12-14",
- "rows": [],
+ "date": "2026-12-15",
+ "rows": [
+  {
+   "t": "GKOS",
+   "src": "RS setups",
+   "mkt": "SPY",
+   "go": false,
+   "rs": 95,
+   "price": 261.39,
+   "pivot": 276.33,
+   "adr": 4.2
+  },
+  {
+   "t": "DCTH",
+   "src": "RS setups",
+   "mkt": "SPY",
+   "go": false,
+   "rs": 95,
+   "price": 20.96,
+   "pivot": 21.28,
+   "adr": 4.4
+  }
+ ],
  "mkt_wmacd": {
   "QQQ": false,
   "SPY": false
  },
  "exposure": {
   "pct": 0,
-  "why": "0/2 index W-MACD green, 2/7 gauges risk-on, breadth 32%",
+  "why": "0/2 index W-MACD green, 2/7 gauges risk-on, breadth 28%",
   "note": "cash \u2014 no new longs"
  }
 }
