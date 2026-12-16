@@ -1,4 +1,4 @@
-###Pre-market 15 Dec: earnings or RS 70+
-PLAY,KOD,EZGO
-###Pre-market 15 Dec: other gappers
-CABO
+###Pre-market 16 Dec: earnings or RS 70+
+JBL,WOR,ALKS
+###Pre-market 16 Dec: other gappers
+XENE,EXK,STM
