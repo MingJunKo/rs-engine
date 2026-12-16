@@ -491,3 +491,15 @@ date,symbol,source,price,rs,theme,lead_theme,cs,regime
 2026-12-15,QMCO,Weekly scan,15.31,71.0,Semiconductors,False,1-00010,Mixed
 2026-12-15,MITK,Weekly scan,17.98,63.0,Software & Cloud,False,0-10000,Mixed
 2026-12-15,RUN,Weekly scan,7.02,55.0,Solar,False,1000000,Mixed
+2026-12-16,CDNA,RS setup,87.45,98.0,Biotech,True,1-10110,Mixed
+2026-12-16,PANW,RS setup,455.27,94.0,Cybersecurity,True,0-10110,Mixed
+2026-12-16,OSPN,Weekly scan,24.72,96.0,Cybersecurity,True,0-11110,Mixed
+2026-12-16,MBX,Weekly scan,83.49,94.0,Pharma,True,0-11110,Mixed
+2026-12-16,CVLT,Weekly scan,173.18,93.0,Cybersecurity,True,1-11110,Mixed
+2026-12-16,NTAP,Weekly scan,177.62,69.0,Cybersecurity,True,1000010,Mixed
+2026-12-16,SMHI,Weekly scan,9.26,82.0,Consumer Discretionary,False,0-11110,Mixed
+2026-12-16,SEZL,Weekly scan,146.98,81.0,Financials,False,1-01110,Mixed
+2026-12-16,HLIT,Weekly scan,10.5,71.0,AI Infrastructure,False,1000010,Mixed
+2026-12-16,GTE,Weekly scan,9.77,76.0,Oil & Gas E&P,False,1-00000,Mixed
+2026-12-16,CEVA,Weekly scan,25.78,67.0,Semiconductors,False,0-00010,Mixed
+2026-12-16,EXK,Weekly scan,7.79,66.0,Gold & Silver,False,1000010,Mixed

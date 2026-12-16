@@ -1,15 +1,25 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "rows": [
+  {
+   "t": "CDNA",
+   "src": "RS setups",
+   "mkt": "SPY",
+   "go": false,
+   "rs": 98,
+   "price": 87.45,
+   "pivot": 88.51,
+   "adr": 5.7
+  },
   {
    "t": "GKOS",
    "src": "RS setups",
    "mkt": "SPY",
    "go": false,
-   "rs": 95,
-   "price": 261.39,
+   "rs": 98,
+   "price": 267.82,
    "pivot": 276.33,
-   "adr": 4.2
+   "adr": 4.3
   },
   {
    "t": "DCTH",
@@ -17,7 +27,7 @@
    "mkt": "SPY",
    "go": false,
    "rs": 95,
-   "price": 20.96,
+   "price": 20.98,
    "pivot": 21.28,
    "adr": 4.4
   }
