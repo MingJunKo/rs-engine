@@ -1,23 +1,13 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "rows": [
-  {
-   "t": "CDNA",
-   "src": "RS setups",
-   "mkt": "SPY",
-   "go": false,
-   "rs": 98,
-   "price": 87.45,
-   "pivot": 88.51,
-   "adr": 5.7
-  },
   {
    "t": "GKOS",
    "src": "RS setups",
    "mkt": "SPY",
    "go": false,
-   "rs": 98,
-   "price": 267.82,
+   "rs": 95,
+   "price": 262.2,
    "pivot": 276.33,
    "adr": 4.3
   },
@@ -27,9 +17,9 @@
    "mkt": "SPY",
    "go": false,
    "rs": 95,
-   "price": 20.98,
-   "pivot": 21.28,
-   "adr": 4.4
+   "price": 21.15,
+   "pivot": 21.44,
+   "adr": 4.3
   }
  ],
  "mkt_wmacd": {
@@ -38,7 +28,7 @@
  },
  "exposure": {
   "pct": 0,
-  "why": "0/2 index W-MACD green, 2/7 gauges risk-on, breadth 28%",
+  "why": "0/2 index W-MACD green, 4/7 gauges risk-on, breadth 34%",
   "note": "cash \u2014 no new longs"
  }
 }
