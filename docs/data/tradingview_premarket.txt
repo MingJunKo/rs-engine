@@ -1,4 +1,2 @@
-###Pre-market 17 Dec: earnings or RS 70+
-MRNA,TRUP,KMX,BNAI
-###Pre-market 17 Dec: other gappers
-MEI,ARRY,ASST
+###Pre-market 18 Dec: earnings or RS 70+
+ACRS
