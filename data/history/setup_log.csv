@@ -515,3 +515,12 @@ date,symbol,source,price,rs,theme,lead_theme,cs,regime
 2026-12-17,AMG,Weekly scan,385.46,66.0,Capital Markets,False,1-11011,Mixed
 2026-12-17,ASTH,Weekly scan,30.2,52.0,Health Services,False,0-00011,Mixed
 2026-12-17,MATX,Weekly scan,194.88,16.0,Transports,False,1000011,Mixed
+2026-12-18,ARDT,RS setup,17.83,98.0,Health Services,True,0-11110,Mixed
+2026-12-18,TENB,RS setup,57.18,97.0,Cybersecurity,True,1-11110,Mixed
+2026-12-18,PAYS,RS setup,14.94,95.0,Software & Cloud,True,1-10110,Mixed
+2026-12-18,SAIL,RS setup,27.39,95.0,Cybersecurity,True,0-10110,Mixed
+2026-12-18,SN,Weekly scan,253.02,97.0,Homebuilders,False,1-111-0,Mixed
+2026-12-18,WD,Weekly scan,47.52,96.0,Banks,False,0-01110,Mixed
+2026-12-18,CHA,Weekly scan,13.84,95.0,Consumer Discretionary,False,0-11110,Mixed
+2026-12-18,ALLT,Weekly scan,9.41,91.0,Communication Services,False,0-001-0,Mixed
+2026-12-18,EVER,Weekly scan,28.54,78.0,Technology,False,0-11010,Mixed

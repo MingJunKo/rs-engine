@@ -1,40 +1,39 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "regime": "Mixed",
  "setups": [
+  "ARDT",
   "BIIB",
-  "DCTH",
   "GKOS",
-  "NTSK",
-  "PANW",
-  "RARE",
-  "UI"
+  "PAYS",
+  "SAIL",
+  "TENB"
  ],
  "turners": [
   "ROBO",
-  "XSD",
+  "XES",
+  "BOAT",
   "QTUM",
-  "TAN",
   "GRID"
  ],
  "prev": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "regime": "Mixed",
   "setups": [
-   "CDNA",
+   "BIIB",
    "DCTH",
    "GKOS",
+   "NTSK",
    "PANW",
-   "RCEL",
-   "SEPN",
-   "TFX"
+   "RARE",
+   "UI"
   ],
   "turners": [
-   "SOXX",
-   "LYTE",
+   "ROBO",
+   "XSD",
+   "QTUM",
    "TAN",
-   "CHAT",
-   "KWEB"
+   "GRID"
   ]
  }
 }

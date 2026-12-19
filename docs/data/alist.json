@@ -1,25 +1,35 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "rows": [
+  {
+   "t": "TENB",
+   "src": "RS setups",
+   "mkt": "SPY",
+   "go": false,
+   "rs": 97,
+   "price": 57.18,
+   "pivot": 58.72,
+   "adr": 6.3
+  },
   {
    "t": "GKOS",
    "src": "RS setups",
    "mkt": "SPY",
    "go": false,
-   "rs": 95,
-   "price": 262.2,
+   "rs": 97,
+   "price": 267.19,
    "pivot": 276.33,
    "adr": 4.3
   },
   {
-   "t": "DCTH",
+   "t": "PAYS",
    "src": "RS setups",
    "mkt": "SPY",
    "go": false,
    "rs": 95,
-   "price": 21.15,
-   "pivot": 21.44,
-   "adr": 4.3
+   "price": 14.94,
+   "pivot": 14.96,
+   "adr": 6.3
   }
  ],
  "mkt_wmacd": {
@@ -28,7 +38,7 @@
  },
  "exposure": {
   "pct": 0,
-  "why": "0/2 index W-MACD green, 4/7 gauges risk-on, breadth 34%",
+  "why": "0/2 index W-MACD green, 3/7 gauges risk-on, breadth 39%",
   "note": "cash \u2014 no new longs"
  }
 }
