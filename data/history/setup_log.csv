@@ -524,3 +524,9 @@ date,symbol,source,price,rs,theme,lead_theme,cs,regime
 2026-12-18,CHA,Weekly scan,13.84,95.0,Consumer Discretionary,False,0-11110,Mixed
 2026-12-18,ALLT,Weekly scan,9.41,91.0,Communication Services,False,0-001-0,Mixed
 2026-12-18,EVER,Weekly scan,28.54,78.0,Technology,False,0-11010,Mixed
+2026-12-21,PSQL,Weekly scan,6.39,79.0,Software & Cloud,True,--010-0,Mixed
+2026-12-21,MMYT,Weekly scan,56.18,84.0,Airlines,False,1-011-0,Mixed
+2026-12-21,LINC,Weekly scan,26.61,80.0,Real Estate,False,0-00110,Mixed
+2026-12-21,BYND,Weekly scan,7.52,62.0,Consumer Staples,False,0-000-0,Mixed
+2026-12-21,WLY,Weekly scan,46.18,60.0,Consumer Discretionary,False,0-00010,Mixed
+2026-12-21,IMAX,Weekly scan,49.94,54.0,Consumer Discretionary,False,1-10010,Mixed
