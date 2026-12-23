@@ -530,3 +530,9 @@ date,symbol,source,price,rs,theme,lead_theme,cs,regime
 2026-12-21,BYND,Weekly scan,7.52,62.0,Consumer Staples,False,0-000-0,Mixed
 2026-12-21,WLY,Weekly scan,46.18,60.0,Consumer Discretionary,False,0-00010,Mixed
 2026-12-21,IMAX,Weekly scan,49.94,54.0,Consumer Discretionary,False,1-10010,Mixed
+2026-12-22,GVA,RS setup,134.22,90.0,Infrastructure,True,1-01110,Mixed
+2026-12-22,ATI,RS setup,215.07,88.0,Aerospace & Defense,True,1-11110,Mixed
+2026-12-22,CR,RS setup,228.35,88.0,Infrastructure,True,1-11110,Mixed
+2026-12-22,FNKO,Weekly scan,6.96,84.0,Consumer Discretionary,False,1-10110,Mixed
+2026-12-22,ANRO,Weekly scan,33.44,83.0,Pharma,False,0-11110,Mixed
+2026-12-22,SWBI,Weekly scan,16.63,75.0,Aerospace & Defense,True,1-11010,Mixed

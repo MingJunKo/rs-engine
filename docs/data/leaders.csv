@@ -1,61 +1,61 @@
 ticker,name,theme,rs_rating,rs_chg_1w,rs_win_1m,rs_score,price,chg_1w,chg_1m,chg_3m,off_high,adr,dollar_vol,rvol,atr_ext,pivot_dist,tightness,vol_dryup,setup,earnings,trend_template,near_high,extended,new,industry
-SLGL,Sol-Gel Technologies Ltd.,Biotech,99,0,60.0,271.57,242.42,14.17,348.26,297.74,-8.52,13.09,51399988.43,0.54,6.43,-15.4,1.92,0.74,False,18 Mar,True,True,True,False,Biotechnology: Pharmaceutical Preparations
-CSBR,Champions Oncology Inc.,Biotech,99,4,65.0,161.49,13.1,131.86,197.73,147.64,0.0,11.0,19008298.69,3681.06,6.47,-27.34,9.35,4.95,False,11 Mar,False,True,True,True,Biotechnology: Biological Products (No Diagnostic Substances)
-JLHL,Julong Holding Limited Class A,Aerospace & Defense,99,3,65.0,138.39,13.04,34.71,192.7,134.11,-70.89,24.97,10942733.58,0.25,4.15,-15.35,2.2,0.7,False,,False,False,True,False,Military/Government/Technical
-TLS,Telos Corporation,Cybersecurity,99,0,70.0,115.41,11.81,19.66,56.42,188.05,0.0,7.36,14925983.92,1.01,6.57,-2.19,3.28,1.36,False,15 Mar,True,True,True,False,EDP Services
-NTSK,Netskope Inc.,Cybersecurity,99,3,55.0,75.44,38.73,18.04,56.17,108.79,-1.43,8.08,449957922.78,1.25,4.59,-4.96,2.77,1.54,False,10 Mar,True,True,True,False,Computer Software: Prepackaged Software
-LFTO,Liftoff Mobile Inc.,Software & Cloud,99,0,75.0,74.58,34.66,24.18,46.49,111.99,0.0,7.07,76056148.48,1.08,7.22,-1.25,4.32,1.42,False,18 Mar,False,True,True,True,EDP Services
-ATEN,A10 Networks Inc.,Cybersecurity,99,2,75.0,51.94,45.69,22.49,40.41,71.48,0.0,6.02,82058671.72,1.3,6.66,-0.24,3.54,1.68,False,03 Feb,True,True,True,False,Computer Communications Equipment
-RDWR,Radware Ltd.,Cybersecurity,99,4,65.0,45.41,47.4,17.3,40.49,59.92,-0.21,5.85,27822959.31,1.18,5.05,-4.69,3.85,1.53,False,10 Feb,True,True,True,False,Business Services
-ALKS,Alkermes plc,Biotech,99,5,60.0,44.81,66.6,24.86,44.22,53.85,-4.28,4.56,160484620.63,1.17,6.29,-4.72,6.51,1.76,False,24 Feb,True,True,True,False,Biotechnology: Pharmaceutical Preparations
-CARS,Cars.com Inc.,Software & Cloud,99,12,50.0,44.44,16.93,29.04,37.2,56.76,0.0,4.07,18700585.53,13.92,5.75,-1.11,7.22,1.72,False,25 Feb,True,True,True,True,EDP Services
-XENE,Xenon Pharmaceuticals Inc. Common Shares,Biotech,99,53,65.0,31.24,51.53,24.17,37.19,31.82,-27.38,4.03,90632120.78,0.72,4.81,-8.8,7.9,1.61,False,01 Mar,False,False,True,True,Biotechnology: Pharmaceutical Preparations
-IRLA,IRulya Therapeutics Inc.,Biotech,98,0,65.0,87.69,69.35,17.52,73.64,121.21,-90.55,10.65,15470085.62,1.3,5.25,-4.34,3.66,2.37,False,24 Mar,False,False,True,False,Biotechnology: Biological Products (No Diagnostic Substances)
-GDYN,Grid Dynamics Holdings Inc.,Software & Cloud,98,2,75.0,60.67,15.81,7.19,26.58,103.21,0.0,4.21,21849482.86,0.83,5.28,-0.94,3.11,0.81,False,04 Mar,True,True,True,True,Computer Software: Prepackaged Software
-RBLX,Roblox Corporation,Software & Cloud,98,1,70.0,52.54,78.08,10.75,68.46,56.57,-10.54,5.67,768737242.77,1.85,5.8,-1.93,3.46,1.19,False,04 Feb,False,True,True,True,Computer Software: Prepackaged Software
-BB,BlackBerry Limited,Cybersecurity,98,3,75.0,51.52,13.39,25.61,60.94,55.34,0.0,6.55,181152826.95,1.45,5.42,-1.69,3.79,1.42,False,08 Apr,True,True,True,False,Computer Software: Prepackaged Software
-CDNA,CareDx Inc.,Biotech,98,5,55.0,42.92,92.89,12.11,29.15,64.43,0.0,5.51,147907091.91,1.14,3.25,-0.68,3.01,1.6,False,24 Feb,True,True,False,False,Medical Specialities
-PAYS,Paysign Inc.,Software & Cloud,98,9,80.0,39.36,16.55,26.63,64.51,28.2,0.0,6.17,13507321.52,2.01,3.95,-0.93,3.92,0.92,False,23 Mar,True,True,False,True,EDP Services
-APP,Applovin Corporation,Communication Services,98,4,70.0,37.2,496.16,14.87,30.91,50.93,-32.37,6.31,2447368033.01,0.89,5.32,-1.22,3.7,1.23,False,10 Feb,False,False,True,True,Computer Software: Programming Data Processing
-IRWD,Ironwood Pharmaceuticals Inc.,Biotech,98,1,75.0,35.07,6.49,9.53,37.9,43.38,0.0,5.36,23379978.72,1.34,6.09,-1.67,2.86,1.15,False,24 Feb,True,True,True,False,Biotechnology: Pharmaceutical Preparations
-OSPN,OneSpan Inc.,Cybersecurity,98,5,60.0,34.81,26.92,11.38,19.27,55.35,0.0,4.46,14641847.24,1.39,3.83,-3.41,3.56,0.92,False,25 Feb,True,True,False,True,EDP Services
-HNGE,Hinge Health Inc.,Health Services,98,14,65.0,29.4,133.05,13.18,23.08,41.32,0.0,4.2,172006841.94,0.65,3.55,-0.33,3.48,1.03,False,09 Feb,True,True,False,True,EDP Services
-TDOC,Teladoc Health Inc.,Health Services,98,32,70.0,28.49,9.04,20.05,16.05,42.36,-7.0,5.34,32982164.9,1.3,2.97,-0.66,3.58,0.97,False,24 Feb,True,True,False,True,Medical/Nursing Services
-AVPT,AvePoint Inc.,Software & Cloud,98,6,60.0,27.44,19.11,8.89,12.81,45.88,-0.93,3.86,43558737.71,0.57,3.14,-2.5,3.45,0.84,False,25 Feb,True,True,False,True,Computer Software: Prepackaged Software
-HAE,Haemonetics Corporation,Medical Devices,98,5,55.0,15.53,134.36,5.8,11.62,23.81,0.0,2.6,68432667.35,0.76,3.37,-0.47,3.61,0.95,False,04 Feb,True,True,False,False,Medical/Dental Instruments
-BRVE,Braveheart Bio Inc.,Biotech,97,1,70.0,61.23,37.18,8.52,92.94,57.48,,11.16,23500081.34,1.04,4.35,-8.15,3.61,1.87,False,09 Feb,False,False,True,False,Biotechnology: Pharmaceutical Preparations
-RLAY,Relay Therapeutics Inc.,Biotech,97,16,80.0,39.49,25.37,29.57,59.46,31.11,0.0,5.64,88756213.84,0.89,5.19,-0.59,5.38,1.75,False,25 Feb,True,True,True,False,Biotechnology: Biological Products (No Diagnostic Substances)
-TRUP,Trupanion Inc.,Health Services,97,0,60.0,39.29,40.36,5.49,12.52,70.8,0.0,3.77,16324461.02,0.8,4.31,-0.91,2.82,1.18,False,11 Feb,True,True,True,True,Medical Specialities
-S,SentinelOne Inc.,Cybersecurity,97,7,55.0,36.54,34.05,12.27,41.82,42.77,0.0,5.51,442072586.23,0.73,4.62,-2.57,2.8,0.93,False,11 Mar,True,True,True,False,Computer Software: Prepackaged Software
-HAWK,HawkEye 360 Inc.,Software & Cloud,97,5,70.0,33.18,23.0,19.73,27.21,44.02,-33.64,6.34,34384377.75,2.51,5.36,-1.14,3.77,1.06,False,18 Mar,False,False,True,True,EDP Services
-ZS,Zscaler Inc.,Cybersecurity,97,6,60.0,32.38,286.19,12.8,39.12,36.16,-5.47,6.28,993577712.07,0.46,3.01,-7.56,2.58,0.67,False,25 Feb,True,True,False,True,EDP Services
-HLF,Herbalife Ltd. Common Shares,Health Services,97,5,60.0,30.08,18.27,4.22,17.34,49.39,-8.47,4.05,35856482.23,1.04,3.58,-4.35,2.57,1.15,False,17 Feb,False,True,False,True,Other Pharmaceuticals
-PANW,Palo Alto Networks Inc.,Cybersecurity,97,11,70.0,29.46,493.26,14.68,36.36,31.69,0.0,5.51,3796426718.18,0.96,4.39,-2.03,3.06,1.05,False,16 Feb,True,True,True,True,Computer peripheral equipment
-KD,Kyndryl Holdings Inc.,Software & Cloud,97,30,65.0,29.06,17.65,12.71,15.13,46.35,-35.82,5.0,47780444.5,0.72,2.54,-3.5,3.09,0.83,False,08 Feb,False,False,False,True,EDP Services
-CSCO,Cisco Systems Inc.,Cybersecurity,97,6,80.0,25.87,131.5,10.49,38.86,24.02,0.0,3.96,3509618447.69,1.38,5.09,-0.65,3.96,1.54,False,10 Feb,False,True,True,True,Computer Communications Equipment
-PGNY,Progyny Inc.,Health Services,97,21,55.0,25.78,38.32,8.31,8.1,46.04,0.0,2.92,43656389.5,1.06,4.29,-0.21,3.61,1.19,False,25 Feb,True,True,True,True,Misc Health and Biotechnology Services
-CBLL,CeriBell Inc.,Medical Devices,97,5,65.0,23.58,31.81,7.14,23.53,31.18,0.0,3.59,15764013.57,0.31,3.38,-1.55,3.47,0.85,False,23 Feb,True,True,False,False,Biotechnology: Electromedical & Electrotherapeutic Apparatus
-PACS,PACS Group Inc.,Health Services,97,19,60.0,19.55,51.76,9.64,20.29,24.63,0.0,4.08,32876180.19,1.1,2.18,-0.21,2.98,0.83,False,25 Feb,True,True,False,True,Hospital/Nursing Management
-IBM,International Business Machines Corporation,Cybersecurity,97,4,60.0,19.51,281.44,3.95,25.71,22.48,-13.31,3.56,1942125719.14,0.89,3.21,-3.07,2.8,1.45,False,27 Jan,True,True,False,True,Computer Manufacturing
-CHKP,Check Point Software Technologies Ltd.,Cybersecurity,97,5,60.0,19.23,177.69,5.09,14.27,29.58,-7.77,3.85,261311712.62,0.81,3.38,-4.46,3.21,1.01,False,18 Feb,True,True,False,True,Computer Software: Prepackaged Software
-LBTYA,Liberty Global Ltd. Class A Common Shares,Communication Services,97,10,55.0,19.05,12.3,7.89,21.42,23.37,-5.6,3.37,46780818.98,0.99,6.65,-0.49,3.67,0.97,False,18 Feb,False,True,True,True,Cable & Other Pay Television Services
-RPD,Rapid7 Inc.,Cybersecurity,96,-1,80.0,42.68,20.63,10.79,34.57,60.54,0.0,8.06,40745180.7,1.31,3.29,-1.53,2.89,1.47,False,09 Feb,True,True,False,False,Computer Software: Prepackaged Software
-GKOS,Glaukos Corporation,Medical Devices,96,4,70.0,40.9,275.0,5.18,15.5,72.03,0.0,4.19,355602384.74,0.65,3.89,-0.48,2.35,1.28,True,16 Feb,True,True,False,False,Medical/Dental Instruments
-TENB,Tenable Holdings Inc.,Cybersecurity,96,3,50.0,36.31,55.64,6.57,26.2,54.94,-3.3,6.21,182585318.52,0.55,2.64,-5.25,2.4,1.06,True,03 Feb,True,True,False,True,Computer Software: Prepackaged Software
-NAVN,Navan Inc.,Software & Cloud,96,-2,65.0,35.57,31.79,2.22,30.66,51.63,-6.61,5.85,152289226.5,3.03,2.22,-8.99,3.65,2.06,False,24 Mar,True,True,False,True,Computer Software: Prepackaged Software
-BAH,Booz Allen Hamilton Holding Corporation,Cybersecurity,96,-2,50.0,30.13,107.32,1.17,29.85,41.65,-2.22,3.85,279899482.88,0.89,4.97,-4.68,3.09,1.36,False,22 Jan,True,True,True,False,Professional Services
-SAIL,SailPoint Inc.,Cybersecurity,96,3,60.0,29.24,28.73,18.08,30.35,34.44,0.0,7.21,215439352.6,1.24,3.83,-0.59,2.83,1.75,False,17 Mar,True,True,False,True,Computer Software: Prepackaged Software
-LOAR,Loar Holdings Inc.,Aerospace & Defense,96,5,80.0,20.2,80.8,5.79,21.96,25.92,-0.6,3.79,65426575.19,1.41,4.08,-1.03,4.04,1.01,False,25 Feb,True,True,True,True,Military/Government/Technical
-LBTYK,Liberty Global Ltd. Class C Common Shares,Communication Services,96,6,65.0,20.11,12.15,7.48,22.55,24.82,-4.14,3.51,20630088.49,0.93,6.37,-0.41,3.63,0.76,False,18 Feb,False,True,True,True,Cable & Other Pay Television Services
-ICLR,ICON plc,Biotech,96,20,55.0,18.67,214.85,7.96,12.87,28.57,-0.29,3.73,170386571.78,0.96,2.44,-1.44,2.77,0.76,False,17 Feb,True,True,False,True,Biotechnology: Commercial Physical & Biological Resarch
-LILAK,Liberty Latin America Ltd.,Communication Services,96,19,65.0,18.46,10.9,10.89,15.71,25.29,0.0,4.18,15314474.59,0.76,4.01,-0.18,3.11,0.98,False,17 Feb,True,True,True,True,Cable & Other Pay Television Services
-CON,Concentra Group Holdings Parent Inc.,Health Services,96,11,55.0,15.77,44.54,3.58,7.45,27.89,-0.22,2.69,44593875.18,0.72,2.29,-2.1,3.35,1.02,False,25 Feb,True,True,False,True,Medical Specialities
-KOD,Kodiak Sciences Inc,Biotech,95,-2,60.0,128.92,117.3,-1.46,19.82,247.04,-12.72,6.89,151466155.94,1.52,1.44,-19.87,4.28,1.62,False,30 Mar,True,True,False,False,Biotechnology: Biological Products (No Diagnostic Substances)
-VRDN,Viridian Therapeutics Inc.,Biotech,95,-4,50.0,47.03,39.55,-0.55,25.8,78.8,-2.59,4.95,92274866.47,0.49,5.51,-4.51,1.78,0.85,False,25 Feb,True,True,True,False,Biotechnology: Pharmaceutical Preparations
-ARDT,Ardent Health Inc.,Health Services,95,3,60.0,38.26,17.82,1.25,22.9,62.74,-2.03,3.9,17140211.32,0.82,3.82,-1.76,2.62,1.03,False,03 Mar,True,True,False,True,Hospital/Nursing Management
-DMRA,Damora Therapeutics Inc.,Biotech,95,-1,55.0,37.52,33.53,4.85,37.98,49.62,-1.79,7.77,24193504.68,1.08,4.43,-3.62,3.5,1.46,False,18 Mar,False,True,True,False,Biotechnology: Pharmaceutical Preparations
-CHTR,Charter Communications Inc.,Communication Services,95,-2,55.0,34.27,174.92,0.21,31.34,49.17,-29.52,5.59,569193428.52,1.02,4.47,-6.27,2.04,1.07,False,29 Jan,False,False,True,True,Cable & Other Pay Television Services
-EMBC,Embecta Corp.,Medical Devices,95,-1,55.0,29.95,7.91,4.22,27.96,41.7,-37.15,8.41,11087072.84,0.74,1.99,-4.8,1.95,0.99,True,04 Feb,False,False,False,False,Medical/Dental Instruments
-AMPL,Amplitude Inc.,Software & Cloud,95,5,60.0,29.25,19.39,5.04,17.23,47.56,-4.58,5.49,40606557.7,0.79,1.99,-5.62,2.54,1.22,False,17 Feb,True,True,False,True,Computer Software: Prepackaged Software
-AXGN,Axogen Inc.,Medical Devices,95,-1,70.0,27.15,64.8,3.15,15.0,45.49,-1.67,3.63,85019847.67,0.95,5.14,-3.02,3.29,0.95,False,23 Feb,True,True,True,False,Biotechnology: Electromedical & Electrotherapeutic Apparatus
-CVLT,Commvault Systems Inc.,Cybersecurity,95,20,70.0,18.59,180.92,10.45,18.74,23.57,0.0,4.44,121443104.45,0.68,2.22,-1.67,2.86,1.05,False,26 Jan,True,True,False,True,Computer Software: Prepackaged Software
+JLHL,Julong Holding Limited Class A,Aerospace & Defense,99,2,60.0,135.11,12.86,31.22,197.34,128.42,-71.29,25.06,10954463.61,0.04,4.05,-16.52,2.12,0.3,False,,False,False,True,True,Military/Government/Technical
+TLS,Telos Corporation,Cybersecurity,99,0,65.0,111.36,11.59,11.02,59.64,183.37,-1.86,7.29,14829270.06,0.54,6.26,-4.01,3.38,1.33,False,15 Mar,True,True,True,False,EDP Services
+NTSK,Netskope Inc.,Cybersecurity,99,3,55.0,75.87,38.89,14.21,62.52,109.42,-1.02,7.97,456267198.95,0.91,4.68,-4.56,2.8,1.48,False,10 Mar,True,True,True,False,Computer Software: Prepackaged Software
+ATEN,A10 Networks Inc.,Cybersecurity,99,5,70.0,52.17,45.31,19.43,49.24,69.74,-0.83,5.96,84224415.11,1.06,6.54,-1.29,3.64,1.57,False,03 Feb,True,True,True,False,Computer Communications Equipment
+BB,BlackBerry Limited,Cybersecurity,99,2,70.0,51.81,13.09,17.29,68.47,56.21,-2.24,6.5,188041808.75,1.12,5.01,-3.89,3.9,1.39,False,08 Apr,True,True,True,False,Computer Software: Prepackaged Software
+APP,Applovin Corporation,Communication Services,98,6,70.0,43.33,497.6,15.04,42.87,57.84,-32.17,6.21,2487663362.13,0.88,5.39,-1.2,2.51,1.12,False,10 Feb,False,False,True,True,Computer Software: Programming Data Processing
+RDWR,Radware Ltd.,Cybersecurity,98,1,60.0,41.23,46.79,9.32,45.22,53.71,-1.49,6.1,28562681.92,0.83,4.49,-5.91,3.74,1.49,False,10 Feb,True,True,True,False,Business Services
+BAH,Booz Allen Hamilton Holding Corporation,Cybersecurity,98,4,50.0,30.97,107.76,3.72,33.0,43.42,-1.82,3.85,283221297.71,0.73,5.05,-4.29,3.0,1.19,False,22 Jan,True,True,True,False,Professional Services
+OSPN,OneSpan Inc.,Cybersecurity,98,6,50.0,30.64,26.66,9.85,21.62,48.89,-0.97,4.42,14708893.38,0.6,3.54,-4.34,3.63,0.91,False,25 Feb,True,True,False,False,EDP Services
+TLN,Talen Energy Corporation,Infrastructure,98,8,70.0,28.61,421.49,13.2,26.6,40.34,-3.8,3.81,359758757.09,0.88,3.45,-0.63,4.45,0.98,False,25 Feb,True,True,False,True,Electric Utilities: Central
+LBTYK,Liberty Global Ltd. Class C Common Shares,Communication Services,98,8,70.0,22.36,12.16,7.14,23.83,31.6,-4.03,3.42,19611276.46,0.45,6.38,-0.53,3.33,0.74,False,18 Feb,False,True,True,True,Cable & Other Pay Television Services
+BEPC,Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares,Infrastructure,98,0,70.0,19.6,36.48,4.65,24.61,26.27,-14.18,3.04,77878770.74,0.9,5.03,-1.96,3.41,1.01,False,29 Jan,False,True,True,True,Electric Utilities: Central
+CSCO,Cisco Systems Inc.,Cybersecurity,97,5,75.0,25.73,130.62,10.28,44.11,23.2,-0.67,3.91,3563922124.9,1.15,5.05,-1.31,3.47,1.5,False,10 Feb,False,True,True,True,Computer Communications Equipment
+LBTYA,Liberty Global Ltd. Class A Common Shares,Communication Services,97,7,60.0,21.16,12.32,6.39,23.08,29.96,-5.45,3.28,47308709.66,0.76,6.65,-0.56,3.61,0.97,False,18 Feb,False,True,True,True,Cable & Other Pay Television Services
+LILAK,Liberty Latin America Ltd.,Communication Services,97,22,70.0,20.61,10.92,13.63,19.21,29.38,0.0,4.01,15033380.05,0.64,3.94,-1.27,3.56,0.95,False,17 Feb,True,True,False,True,Cable & Other Pay Television Services
+IBM,International Business Machines Corporation,Cybersecurity,97,9,55.0,17.51,280.76,5.69,25.09,21.46,-13.52,3.51,1963461069.59,0.9,3.13,-3.3,2.85,1.36,False,27 Jan,True,True,False,True,Computer Manufacturing
+CHKP,Check Point Software Technologies Ltd.,Cybersecurity,97,6,60.0,16.83,178.88,6.0,15.5,26.72,-7.16,3.73,258528080.56,0.57,3.6,-3.82,2.77,0.91,False,18 Feb,True,True,False,True,Computer Software: Prepackaged Software
+AMRZ,Amrize Ltd,Infrastructure,97,6,60.0,13.54,45.22,6.98,15.8,19.62,-30.31,2.73,200481409.18,1.97,2.82,-1.0,3.23,1.25,False,17 Feb,False,False,False,True,Building Materials
+S,SentinelOne Inc.,Cybersecurity,96,3,50.0,35.73,34.02,6.88,48.49,41.16,-0.09,5.43,437555187.56,0.58,4.65,-2.65,2.84,0.84,False,11 Mar,True,True,True,False,Computer Software: Prepackaged Software
+UTI,Universal Technical Institute Inc,Real Estate,96,6,65.0,35.01,26.93,13.53,56.84,31.88,-47.4,6.31,31511385.78,0.66,3.37,-2.39,4.25,1.17,False,03 Feb,False,False,False,True,Other Consumer Services
+TAC,TransAlta Corporation,Infrastructure,96,-2,75.0,21.76,15.42,3.01,26.86,29.52,0.0,2.95,27782775.69,1.92,4.31,-1.6,3.71,1.18,False,25 Feb,True,True,True,True,Electric Utilities: Central
+LOAR,Loar Holdings Inc.,Aerospace & Defense,96,4,85.0,21.11,80.95,5.68,27.2,27.18,-0.42,3.64,65872014.24,0.9,4.09,-0.85,3.44,1.05,False,25 Feb,True,True,True,True,Military/Government/Technical
+HII,Huntington Ingalls Industries Inc.,Aerospace & Defense,96,16,55.0,12.07,317.49,6.56,13.79,18.23,-29.06,2.5,115611458.11,0.69,2.46,-1.43,4.15,0.89,False,04 Feb,False,False,False,True,Marine Transportation
+RPD,Rapid7 Inc.,Cybersecurity,95,1,75.0,39.98,20.19,8.67,41.19,54.24,-2.13,8.0,41423789.07,0.86,2.96,-3.63,2.97,1.43,False,09 Feb,True,True,False,False,Computer Software: Prepackaged Software
+CHTR,Charter Communications Inc.,Communication Services,95,0,60.0,35.44,175.69,1.28,36.48,50.66,-29.21,5.62,563639453.45,0.49,4.46,-5.86,1.93,0.93,False,29 Jan,False,False,True,True,Cable & Other Pay Television Services
+ZS,Zscaler Inc.,Cybersecurity,95,3,55.0,30.27,282.74,9.39,45.13,31.84,-6.61,5.74,789798319.02,0.39,2.85,-8.67,2.82,0.64,False,25 Feb,True,True,False,False,EDP Services
+PANW,Palo Alto Networks Inc.,Cybersecurity,95,7,70.0,26.87,492.88,12.11,43.56,25.32,-0.08,5.4,3764046284.21,0.75,4.45,-2.11,3.12,0.99,False,16 Feb,True,True,True,False,Computer peripheral equipment
+TENB,Tenable Holdings Inc.,Cybersecurity,94,2,45.0,33.69,54.62,4.26,30.08,50.76,-5.07,6.04,180601833.33,0.53,2.33,-6.98,2.51,1.02,False,03 Feb,True,True,False,False,Computer Software: Prepackaged Software
+SAIL,SailPoint Inc.,Cybersecurity,94,5,55.0,24.19,27.64,14.12,29.64,29.1,-3.79,7.16,214537222.16,0.77,3.16,-4.36,2.97,1.4,False,17 Mar,True,True,False,True,Computer Software: Prepackaged Software
+GEN,Gen Digital Inc.,Cybersecurity,94,22,45.0,14.2,32.49,6.04,11.31,24.38,-0.98,3.42,309178858.19,0.49,3.24,-1.75,2.55,0.96,False,04 Feb,True,True,False,True,Computer Software: Prepackaged Software
+FOX,Fox Corporation,Communication Services,94,14,55.0,11.12,65.37,5.55,16.44,14.76,-2.53,2.71,78345558.85,0.69,3.06,-0.27,2.81,1.28,False,03 Feb,True,True,False,True,Broadcasting
+FOXA,Fox Corporation,Communication Services,94,13,55.0,10.8,73.11,5.47,16.21,14.31,-3.04,2.86,384879315.25,0.59,2.95,-0.33,2.64,0.82,False,03 Feb,True,True,False,True,Broadcasting
+AVEX,AEVEX Corp.,Aerospace & Defense,93,10,65.0,47.02,21.1,25.37,91.12,28.35,-47.88,7.88,24080734.63,0.98,5.5,-0.09,3.24,0.9,False,03 Mar,False,False,True,True,Aerospace
+CTRI,Centuri Holdings Inc.,Infrastructure,93,5,65.0,21.84,25.29,14.12,28.25,25.38,-39.5,5.99,86710031.95,0.45,3.04,-1.77,4.11,1.2,False,24 Feb,False,False,False,True,Oil & Gas Production
+VST,Vistra Corp.,Infrastructure,93,21,55.0,13.05,148.22,14.53,28.61,7.43,-17.38,3.87,636776379.35,0.64,2.12,-1.19,4.31,0.95,False,25 Feb,False,False,False,True,Electric Utilities: Central
+BN,Brookfield Corporation Class A Limited Voting Shares,Real Estate,93,12,50.0,7.72,41.69,3.68,10.63,12.6,-14.62,2.52,157605168.26,1.18,1.45,-5.3,2.55,0.75,False,11 Feb,False,True,False,True,Building operators
+CVLT,Commvault Systems Inc.,Cybersecurity,92,6,65.0,16.71,180.0,7.67,23.37,20.46,-0.51,4.37,119516473.93,0.64,2.13,-2.17,2.85,0.98,False,26 Jan,True,True,False,True,Computer Software: Prepackaged Software
+TKO,TKO Group Holdings Inc.,Communication Services,92,-4,75.0,16.09,224.13,1.46,26.38,18.97,0.0,3.13,258845093.36,0.95,4.64,0.0,3.59,1.21,False,24 Feb,False,True,True,True,Services-Misc. Amusement & Recreation
+CACI,CACI International Inc.,Aerospace & Defense,92,3,70.0,14.36,724.48,2.22,23.25,17.48,-1.52,2.99,161790649.27,0.88,3.27,-2.3,3.0,1.05,False,20 Jan,True,True,False,True,EDP Services
+FRO,Frontline Plc,Shipping,92,51,65.0,11.99,50.45,21.98,16.99,11.21,-10.64,3.69,131308652.92,0.59,1.65,-0.09,5.09,0.77,False,26 Feb,True,True,False,True,Marine Transportation
+CMCSA,Comcast Corporation,Communication Services,92,8,45.0,11.3,26.93,4.42,8.15,21.28,-13.66,3.15,841895990.53,0.78,2.92,-2.74,3.24,1.06,False,04 Feb,False,True,False,True,Cable & Other Pay Television Services
+KBR,KBR Inc.,Aerospace & Defense,92,23,60.0,9.32,37.88,6.46,21.03,7.68,-14.24,3.2,94014347.34,1.79,1.13,-2.58,3.15,1.75,False,24 Feb,False,True,False,True,Military/Government/Technical
+FRVO,Fervo Energy Company Class A common stock,Infrastructure,91,7,60.0,25.59,16.74,24.0,67.57,2.39,-60.61,9.64,125603372.82,0.72,4.3,-9.9,4.47,1.2,False,08 Feb,False,False,True,True,Electric Utilities: Central
+FTNT,Fortinet Inc.,Cybersecurity,91,10,85.0,24.66,196.73,14.64,57.94,10.06,0.0,5.49,1147438700.52,0.73,4.39,-0.34,2.95,1.11,False,04 Feb,False,True,True,True,Computer peripheral equipment
+RBRK,Rubrik Inc.,Cybersecurity,91,17,60.0,23.63,140.37,31.46,31.52,21.46,0.0,7.3,571145363.67,1.09,2.77,-0.11,4.1,1.06,False,11 Mar,True,True,False,True,Computer Software: Prepackaged Software
+PLTR,Palantir Technologies Inc.,Aerospace & Defense,90,10,65.0,18.32,205.75,15.62,43.39,7.28,-1.58,4.43,3642647697.27,0.79,2.94,-2.47,4.16,0.9,False,01 Feb,True,True,False,True,Computer Software: Prepackaged Software
+TPC,Tutor Perini Corporation,Infrastructure,90,19,55.0,13.64,100.84,7.39,15.88,19.65,-1.14,4.02,57001981.2,0.6,2.58,-3.33,2.92,1.18,False,24 Feb,True,True,False,True,General Bldg Contractors - Nonresidential Bldgs
+GVA,Granite Construction Incorporated,Infrastructure,90,0,50.0,13.56,134.22,2.44,18.29,19.28,-16.15,3.09,65155427.92,0.43,2.74,-1.68,2.34,0.92,True,11 Feb,False,False,False,True,Military/Government/Technical
+INSW,International Seaways Inc.,Shipping,90,59,65.0,10.62,107.22,19.04,15.74,10.22,-10.12,3.75,75772192.12,0.96,1.6,-0.36,4.49,1.25,False,25 Feb,True,True,False,True,Marine Transportation
+NUE,Nucor Corporation,Infrastructure,90,41,50.0,7.95,269.43,11.84,12.44,9.35,-2.96,3.51,404313039.07,1.05,1.24,-1.78,3.31,1.18,False,25 Jan,True,True,False,True,Steel/Iron Ore
+LADR,Ladder Capital Corp,Real Estate,90,24,60.0,4.49,9.2,7.23,12.06,4.08,-11.94,2.68,14605553.79,0.69,1.61,-0.65,3.21,0.96,False,04 Feb,False,True,False,True,Real Estate Investment Trusts
+VAC,Marriott Vacations Worldwide Corporation,REITs,89,-4,45.0,14.18,123.51,2.47,15.51,22.47,-3.02,3.67,62164191.36,1.05,1.97,-3.86,3.09,1.56,False,24 Feb,True,True,False,True,Real Estate
+LDOS,Leidos Holdings Inc.,Cybersecurity,89,8,40.0,8.99,139.66,3.56,14.65,12.37,-28.7,3.31,183680084.04,0.97,1.42,-4.03,3.17,1.31,False,09 Feb,False,False,False,True,EDP Services
+ATI,ATI Inc.,Aerospace & Defense,88,5,70.0,16.9,215.07,6.09,29.87,16.77,-7.21,3.93,365510642.25,0.54,3.57,-0.67,2.08,1.07,True,02 Feb,False,True,False,True,Steel/Iron Ore
+AD,Array Digital Infrastructure Inc. Common Shares,Communication Services,88,21,75.0,15.72,37.58,9.92,38.01,7.56,-14.69,3.98,11934382.25,0.5,4.01,-1.85,3.27,1.02,False,19 Feb,False,True,True,True,Telecommunications Equipment
+CEG,Constellation Energy Corporation,Infrastructure,88,32,55.0,8.82,279.81,15.49,17.86,6.2,-23.15,3.86,1036311787.8,0.7,1.93,-1.24,5.36,1.27,False,24 Feb,False,False,False,True,Electric Utilities: Central
+CR,Crane Company,Infrastructure,88,7,65.0,8.64,228.35,6.42,13.1,11.89,-0.51,2.89,83090692.55,1.08,2.74,-0.81,2.21,0.92,True,25 Jan,True,True,False,True,Metal Fabrications
+SBAC,SBA Communications Corporation,Real Estate,88,14,65.0,6.84,189.2,4.29,9.16,11.68,-13.78,2.62,172586755.9,0.8,1.47,-0.83,2.67,1.01,False,01 Mar,False,True,False,True,Real Estate Investment Trusts
+GE,GE Aerospace,Aerospace & Defense,88,10,50.0,6.81,347.91,5.7,12.37,8.96,-8.6,2.61,1546738852.56,0.56,2.57,-0.56,3.29,1.13,False,28 Jan,False,True,False,True,Consumer Electronics/Appliances
+TSAT,Telesat Corporation Class A Common Shares and Class B Variable Voting Shares,Infrastructure,87,1,60.0,26.45,56.38,8.34,52.05,19.68,-8.18,7.96,11039060.39,0.61,2.82,-1.17,2.83,1.24,False,16 Mar,False,True,False,True,Metal Fabrications
