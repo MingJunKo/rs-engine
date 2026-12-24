@@ -1,15 +1,25 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "rows": [
   {
-   "t": "CR",
+   "t": "TENB",
    "src": "RS setups",
    "mkt": "SPY",
    "go": false,
-   "rs": 88,
-   "price": 228.35,
-   "pivot": 230.22,
-   "adr": 2.9
+   "rs": 94,
+   "price": 55.27,
+   "pivot": 58.72,
+   "adr": 6.2
+  },
+  {
+   "t": "VAC",
+   "src": "RS setups",
+   "mkt": "SPY",
+   "go": false,
+   "rs": 90,
+   "price": 123.33,
+   "pivot": 128.47,
+   "adr": 3.6
   }
  ],
  "mkt_wmacd": {
@@ -18,7 +28,7 @@
  },
  "exposure": {
   "pct": 0,
-  "why": "0/2 index W-MACD green, 2/7 gauges risk-on, breadth 39%",
+  "why": "0/2 index W-MACD green, 3/7 gauges risk-on, breadth 41%",
   "note": "cash \u2014 no new longs"
  }
 }

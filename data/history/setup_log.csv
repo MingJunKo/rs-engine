@@ -536,3 +536,24 @@ date,symbol,source,price,rs,theme,lead_theme,cs,regime
 2026-12-22,FNKO,Weekly scan,6.96,84.0,Consumer Discretionary,False,1-10110,Mixed
 2026-12-22,ANRO,Weekly scan,33.44,83.0,Pharma,False,0-11110,Mixed
 2026-12-22,SWBI,Weekly scan,16.63,75.0,Aerospace & Defense,True,1-11010,Mixed
+2026-12-23,MLM,RS setup,563.74,94.0,Infrastructure,True,0000110,Mixed
+2026-12-23,BN,RS setup,41.97,93.0,Real Estate,True,0010110,Mixed
+2026-12-23,VAC,RS setup,123.33,90.0,REITs,True,1010110,Mixed
+2026-12-23,LOAR,Weekly scan,80.66,94.0,Aerospace & Defense,True,0011110,Mixed
+2026-12-23,SBGI,Weekly scan,17.81,97.0,Industrials,False,1011110,Mixed
+2026-12-23,QNST,Weekly scan,20.75,91.0,Consumer Discretionary,False,1011100,Mixed
+2026-12-23,AVLN,Weekly scan,36.81,86.0,Pharma,False,--101-0,Mixed
+2026-12-23,LMRI,Weekly scan,15.56,84.0,Health Services,False,-001110,Mixed
+2026-12-23,RSKD,Weekly scan,10.61,81.0,Consumer Discretionary,False,10111-0,Mixed
+2026-12-23,SLDE,Weekly scan,26.42,77.0,Financials,False,1-11010,Mixed
+2026-12-23,NP,Weekly scan,29.38,73.0,Financials,False,1000010,Mixed
+2026-12-23,LFST,Weekly scan,14.96,71.0,Health Services,False,1010010,Mixed
+2026-12-23,GH,Weekly scan,175.72,63.0,Health Services,False,0010010,Mixed
+2026-12-23,XNDU,Weekly scan,3.14,59.0,Quantum,False,--01010,Mixed
+2026-12-23,ORCL,Weekly scan,117.82,46.0,Infrastructure,True,0000010,Mixed
+2026-12-23,CLOV,Weekly scan,4.03,52.0,Health Services,False,1000010,Mixed
+2026-12-23,SNX,Weekly scan,242.6,52.0,Technology,False,1000010,Mixed
+2026-12-23,MTSI,Weekly scan,250.41,46.0,Semiconductors,False,1000010,Mixed
+2026-12-23,SITM,Weekly scan,161.54,37.0,Semiconductors,False,1000010,Mixed
+2026-12-23,ALAB,Weekly scan,211.97,17.0,AI & Robotics,False,1000010,Mixed
+2026-12-23,ICHR,Weekly scan,28.78,11.0,Semiconductors,False,1-000-0,Mixed
