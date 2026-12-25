@@ -557,3 +557,23 @@ date,symbol,source,price,rs,theme,lead_theme,cs,regime
 2026-12-23,SITM,Weekly scan,161.54,37.0,Semiconductors,False,1000010,Mixed
 2026-12-23,ALAB,Weekly scan,211.97,17.0,AI & Robotics,False,1000010,Mixed
 2026-12-23,ICHR,Weekly scan,28.78,11.0,Semiconductors,False,1-000-0,Mixed
+2026-12-24,CDRE,RS setup,32.49,86.0,Aerospace & Defense,True,0001100,Mixed
+2026-12-24,CRCT,Weekly scan,10.6,96.0,Technology,False,1011110,Mixed
+2026-12-24,CEG,Weekly scan,280.65,83.0,Infrastructure,True,1000100,Mixed
+2026-12-24,EVC,Weekly scan,10.09,91.0,Industrials,False,0001110,Mixed
+2026-12-24,AVGO,Weekly scan,398.38,80.0,Cybersecurity,True,1001110,Mixed
+2026-12-24,LSCC,Weekly scan,185.4,88.0,Semiconductors,False,1011110,Mixed
+2026-12-24,FROG,Weekly scan,117.46,72.0,Cybersecurity,True,10100-0,Mixed
+2026-12-24,ZETA,Weekly scan,37.25,80.0,Software & Cloud,False,1010110,Mixed
+2026-12-24,TXN,Weekly scan,293.69,71.0,Infrastructure,True,1010010,Mixed
+2026-12-24,SENS,Weekly scan,11.32,72.0,Medical Devices,False,0011010,Mixed
+2026-12-24,MTZ,Weekly scan,190.04,60.0,Infrastructure,True,0000010,Mixed
+2026-12-24,BLZE,Weekly scan,10.45,61.0,Software & Cloud,False,1000010,Mixed
+2026-12-24,CHRW,Weekly scan,147.33,58.0,Industrials,False,1000010,Mixed
+2026-12-24,APPS,Weekly scan,8.31,57.0,Software & Cloud,False,0000010,Mixed
+2026-12-24,GEV,Weekly scan,813.74,49.0,Infrastructure,True,1000010,Mixed
+2026-12-24,LPTH,Weekly scan,7.13,50.0,Semiconductors,False,0000010,Mixed
+2026-12-24,SHAZ,Weekly scan,31.73,50.0,AI Infrastructure,False,--01010,Mixed
+2026-12-24,NVT,Weekly scan,121.56,39.0,Infrastructure,True,10000-0,Mixed
+2026-12-24,STX,Weekly scan,601.03,34.0,Semiconductors,False,10000-0,Mixed
+2026-12-24,AMD,Weekly scan,481.1,29.0,Space,False,1000010,Mixed
