@@ -577,3 +577,4 @@ date,symbol,source,price,rs,theme,lead_theme,cs,regime
 2026-12-24,NVT,Weekly scan,121.56,39.0,Infrastructure,True,10000-0,Mixed
 2026-12-24,STX,Weekly scan,601.03,34.0,Semiconductors,False,10000-0,Mixed
 2026-12-24,AMD,Weekly scan,481.1,29.0,Space,False,1000010,Mixed
+2026-12-24,SPCX,Weekly scan,155.15,76.0,Space,False,-001010,Mixed
