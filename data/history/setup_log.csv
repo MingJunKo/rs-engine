@@ -578,3 +578,34 @@ date,symbol,source,price,rs,theme,lead_theme,cs,regime
 2026-12-24,STX,Weekly scan,601.03,34.0,Semiconductors,False,10000-0,Mixed
 2026-12-24,AMD,Weekly scan,481.1,29.0,Space,False,1000010,Mixed
 2026-12-24,SPCX,Weekly scan,155.15,76.0,Space,False,-001010,Mixed
+2026-12-28,QLYS,RS setup,242.76,91.0,Cybersecurity,True,0111110,Mixed
+2026-12-28,APP,Weekly scan,499.06,96.0,Communication Services,True,1001110,Mixed
+2026-12-28,TPC,Weekly scan,103.71,93.0,Infrastructure,True,1011110,Mixed
+2026-12-28,PANW,Weekly scan,500.11,92.0,Cybersecurity,True,0011110,Mixed
+2026-12-28,LFTO,Weekly scan,33.97,97.0,Software & Cloud,False,-0111-0,Mixed
+2026-12-28,NNBR,Weekly scan,4.05,84.0,Industrials,False,10101-0,Mixed
+2026-12-28,PWR,Weekly scan,669.14,76.0,Infrastructure,True,1110010,Mixed
+2026-12-28,AMC,Weekly scan,3.78,81.0,Leisure & Travel,True,1010110,Mixed
+2026-12-28,PUBM,Weekly scan,24.38,89.0,Technology,False,1011110,Mixed
+2026-12-28,KRMN,Weekly scan,37.32,77.0,Aerospace & Defense,True,1001010,Mixed
+2026-12-28,GENI,Weekly scan,6.69,76.0,Leisure & Travel,True,10010-0,Mixed
+2026-12-28,DUOL,Weekly scan,172.68,81.0,Software & Cloud,False,0011110,Mixed
+2026-12-28,P,Weekly scan,137.76,81.0,Software & Cloud,False,1011110,Mixed
+2026-12-28,LMND,Weekly scan,43.75,66.0,Insurance,False,0001000,Mixed
+2026-12-28,JBL,Weekly scan,297.9,59.0,Technology,False,1001010,Mixed
+2026-12-28,AMPX,Weekly scan,8.28,57.0,,False,0000010,Mixed
+2026-12-28,HPE,Weekly scan,49.92,57.0,Software & Cloud,False,1000010,Mixed
+2026-12-28,EROC,Weekly scan,8.41,56.0,Energy,False,--000-0,Mixed
+2026-12-28,ALGM,Weekly scan,33.37,55.0,Semiconductors,False,1000010,Mixed
+2026-12-28,RIVN,Weekly scan,12.71,46.0,Industrials,False,0000010,Mixed
+2026-12-28,GRPN,Weekly scan,13.7,53.0,Retail,False,0-00010,Mixed
+2026-12-28,BAND,Weekly scan,42.96,50.0,Software & Cloud,False,1-01010,Mixed
+2026-12-28,CCOI,Weekly scan,4.18,50.0,Consumer Discretionary,False,00000-0,Mixed
+2026-12-28,NUAI,Weekly scan,5.35,44.0,Oil & Gas E&P,False,--01010,Mixed
+2026-12-28,CORT,Weekly scan,79.39,39.0,Pharma,False,1000010,Mixed
+2026-12-28,SMCI,Weekly scan,26.73,39.0,AI Infrastructure,False,1000010,Mixed
+2026-12-28,AMBQ,Weekly scan,48.53,37.0,Semiconductors,False,0-00010,Mixed
+2026-12-28,JMIA,Weekly scan,4.58,35.0,Consumer Discretionary,False,0000000,Mixed
+2026-12-28,OFRM,Weekly scan,13.53,35.0,Consumer Staples,False,--00010,Mixed
+2026-12-28,BVS,Weekly scan,10.98,33.0,Medical Devices,False,0000010,Mixed
+2026-12-28,ARM,Weekly scan,187.12,31.0,AI & Robotics,False,1000010,Mixed

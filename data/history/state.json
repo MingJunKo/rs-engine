@@ -1,32 +1,30 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-28",
  "regime": "Mixed",
  "setups": [
-  "CDRE"
+  "GVA",
+  "QLYS",
+  "TENB"
  ],
  "turners": [
   "AMLP",
-  "SLX",
-  "XLE",
+  "XME",
   "CGW",
-  "XES"
+  "KIE",
+  "XLI"
  ],
  "prev": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "regime": "Mixed",
   "setups": [
-   "BN",
-   "GVA",
-   "MLM",
-   "TENB",
-   "VAC"
+   "CDRE"
   ],
   "turners": [
-   "SLX",
    "AMLP",
+   "SLX",
    "XLE",
-   "OIH",
-   "XLI"
+   "CGW",
+   "XES"
   ]
  }
 }
