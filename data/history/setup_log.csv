@@ -609,3 +609,19 @@ date,symbol,source,price,rs,theme,lead_theme,cs,regime
 2026-12-28,OFRM,Weekly scan,13.53,35.0,Consumer Staples,False,--00010,Mixed
 2026-12-28,BVS,Weekly scan,10.98,33.0,Medical Devices,False,0000010,Mixed
 2026-12-28,ARM,Weekly scan,187.12,31.0,AI & Robotics,False,1000010,Mixed
+2026-12-29,LINC,RS setup,27.95,93.0,Real Estate,True,0000110,Mixed
+2026-12-29,APEI,RS setup,48.21,86.0,Real Estate,True,1001110,Mixed
+2026-12-29,TSAT,RS setup,56.46,83.0,Infrastructure,True,0010110,Mixed
+2026-12-29,SHOP,Weekly scan,177.28,89.0,Software & Cloud,False,1011100,Mixed
+2026-12-29,VST,Weekly scan,146.81,79.0,Infrastructure,True,1000010,Mixed
+2026-12-29,AVAH,Weekly scan,13.51,85.0,Health Services,False,1010110,Mixed
+2026-12-29,NET,Weekly scan,397.54,77.0,Cybersecurity,True,1011010,Mixed
+2026-12-29,ANGX,Weekly scan,5.42,81.0,Consumer Discretionary,False,0011110,Mixed
+2026-12-29,U,Weekly scan,53.56,81.0,Software & Cloud,False,1010110,Mixed
+2026-12-29,MAIR,Weekly scan,26.98,76.0,Industrials,False,-1010-0,Mixed
+2026-12-29,FLGT,Weekly scan,25.06,75.0,Health Services,False,0010000,Mixed
+2026-12-29,HSAI,Weekly scan,16.71,73.0,Industrials,False,0001000,Mixed
+2026-12-29,MCHP,Weekly scan,67.37,61.0,Technology,False,1000010,Mixed
+2026-12-29,RSI,Weekly scan,13.0,35.0,Leisure & Travel,True,1000010,Mixed
+2026-12-29,ASTS,Weekly scan,26.47,16.0,Space,False,0000010,Mixed
+2026-12-29,BMNR,Weekly scan,12.75,15.0,Software & Cloud,False,0000010,Mixed
