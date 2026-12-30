@@ -1,2 +1,4 @@
-###Pre-market 29 Dec: earnings or RS 70+
-SGLY
+###Pre-market 30 Dec: earnings or RS 70+
+SGLY,JLHL,JUNS
+###Pre-market 30 Dec: other gappers
+CYPH,SHAZ,SPRY
