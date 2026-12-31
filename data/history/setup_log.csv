@@ -625,3 +625,21 @@ date,symbol,source,price,rs,theme,lead_theme,cs,regime
 2026-12-29,RSI,Weekly scan,13.0,35.0,Leisure & Travel,True,1000010,Mixed
 2026-12-29,ASTS,Weekly scan,26.47,16.0,Space,False,0000010,Mixed
 2026-12-29,BMNR,Weekly scan,12.75,15.0,Software & Cloud,False,0000010,Mixed
+2026-12-30,AMPL,RS setup,19.54,94.0,Software & Cloud,True,1010100,Mixed
+2026-12-30,RCEL,Weekly scan,19.92,97.0,Medical Devices,True,0011100,Mixed
+2026-12-30,TLN,Weekly scan,437.03,97.0,Infrastructure,True,1011110,Mixed
+2026-12-30,HAWK,Weekly scan,22.35,94.0,Software & Cloud,True,--001-0,Mixed
+2026-12-30,GTN,Weekly scan,8.2,98.0,Industrials,False,1011100,Mixed
+2026-12-30,ELMT,Weekly scan,22.99,85.0,Infrastructure,True,--101-0,Mixed
+2026-12-30,DIN,Weekly scan,37.5,89.0,Consumer Discretionary,False,0011110,Mixed
+2026-12-30,WOLF,Weekly scan,27.55,84.0,Semiconductors,False,0-01110,Mixed
+2026-12-30,LPG,Weekly scan,50.41,70.0,Consumer Discretionary,False,10110-0,Mixed
+2026-12-30,MP,Weekly scan,42.05,66.0,Metals & Mining,False,1001010,Mixed
+2026-12-30,INIO,Weekly scan,15.15,57.0,Infrastructure,True,-1010-0,Mixed
+2026-12-30,CXW,Weekly scan,31.42,52.0,Real Estate,True,1011010,Mixed
+2026-12-30,PARR,Weekly scan,65.69,59.0,Oil & Gas E&P,False,1000010,Mixed
+2026-12-30,ONDS,Weekly scan,4.89,56.0,AI Infrastructure,False,0000010,Mixed
+2026-12-30,TH,Weekly scan,13.31,40.0,Consumer Discretionary,False,0000010,Mixed
+2026-12-30,FPS,Weekly scan,21.98,27.0,Energy,False,-000010,Mixed
+2026-12-30,UPST,Weekly scan,17.06,27.0,Financials,False,1000010,Mixed
+2026-12-30,MXL,Weekly scan,44.65,22.0,Semiconductors,False,1000010,Mixed

@@ -1,13 +1,34 @@
 {
- "date": "2026-12-29",
- "rows": [],
+ "date": "2026-12-30",
+ "rows": [
+  {
+   "t": "AMPL",
+   "src": "RS setups",
+   "mkt": "SPY",
+   "go": false,
+   "rs": 94,
+   "price": 19.54,
+   "pivot": 20.55,
+   "adr": 4.4
+  },
+  {
+   "t": "GKOS",
+   "src": "RS setups",
+   "mkt": "SPY",
+   "go": false,
+   "rs": 92,
+   "price": 274.43,
+   "pivot": 281.6,
+   "adr": 3.6
+  }
+ ],
  "mkt_wmacd": {
   "QQQ": false,
   "SPY": false
  },
  "exposure": {
   "pct": 0,
-  "why": "0/2 index W-MACD green, 3/7 gauges risk-on, breadth 42%",
+  "why": "0/2 index W-MACD green, 3/7 gauges risk-on, breadth 36%",
   "note": "cash \u2014 no new longs"
  }
 }

@@ -2459,3 +2459,63 @@ ANET,Cybersecurity,80,16.88,232.72,2026-12-29,4.19,-1.99,4.92,4.36,False,True,Fa
 CTRI,Infrastructure,80,13.71,25.18,2026-12-29,3.07,-2.19,2.85,5.27,False,False,False,False,True,Mixed,217.38
 RYZ,Infrastructure,80,8.67,28.71,2026-12-29,0.28,-3.45,2.98,4.22,False,False,False,True,True,Mixed,217.38
 SGHC,Leisure & Travel,80,2.4,11.72,2026-12-29,1.95,-1.92,3.62,3.18,False,False,False,False,True,Mixed,217.38
+JLHL,Aerospace & Defense,99,302.6,19.12,2026-12-30,5.36,-10.44,2.13,28.66,False,True,False,False,False,Mixed,215.38
+TLS,Cybersecurity,99,120.54,12.65,2026-12-30,6.74,-3.58,3.52,6.95,False,True,False,True,False,Mixed,215.38
+NTSK,Cybersecurity,99,99.04,44.88,2026-12-30,6.52,-1.06,3.9,7.14,False,True,False,True,False,Mixed,215.38
+RPD,Cybersecurity,99,62.15,23.9,2026-12-30,4.57,-5.12,3.66,8.25,False,True,False,True,False,Mixed,215.38
+ATEN,Cybersecurity,99,56.94,49.16,2026-12-30,7.72,-1.88,4.35,5.65,False,True,False,True,False,Mixed,215.38
+RBLX,Software & Cloud,99,56.03,79.05,2026-12-30,6.19,-0.82,3.05,4.72,False,True,False,False,True,Mixed,215.38
+S,Cybersecurity,99,51.81,39.41,2026-12-30,6.72,-4.41,4.9,5.38,False,True,False,True,False,Mixed,215.38
+RDWR,Cybersecurity,99,51.77,52.54,2026-12-30,6.25,-2.49,3.72,5.68,False,True,False,True,False,Mixed,215.38
+BAH,Cybersecurity,99,38.95,111.23,2026-12-30,5.7,-1.21,3.12,3.49,False,True,False,True,False,Mixed,215.38
+OSPN,Cybersecurity,99,38.42,29.04,2026-12-30,4.67,-2.65,4.54,4.44,False,True,False,True,False,Mixed,215.38
+AVPT,Software & Cloud,99,37.4,22.04,2026-12-30,5.71,-3.08,5.75,3.88,False,True,False,True,True,Mixed,215.38
+GEN,Cybersecurity,99,34.46,34.86,2026-12-30,4.77,-0.97,4.86,3.04,False,True,False,True,False,Mixed,215.38
+CHKP,Cybersecurity,99,31.54,195.93,2026-12-30,5.73,-0.76,5.04,3.48,False,True,False,True,False,Mixed,215.38
+BB,Cybersecurity,98,47.76,14.46,2026-12-30,6.0,-1.43,4.12,6.22,False,True,False,True,False,Mixed,215.38
+TENB,Cybersecurity,98,45.48,62.28,2026-12-30,4.34,-2.6,3.8,5.7,False,True,False,True,False,Mixed,215.38
+CARS,Software & Cloud,98,42.01,17.01,2026-12-30,7.05,-0.64,10.52,2.78,False,True,False,True,True,Mixed,215.38
+ZS,Cybersecurity,98,31.59,304.39,2026-12-30,4.2,-2.92,3.88,5.0,False,True,False,True,False,Mixed,215.38
+IBM,Cybersecurity,98,19.61,285.59,2026-12-30,3.66,-1.64,2.69,3.25,False,False,False,True,False,Mixed,215.38
+GDYN,Software & Cloud,97,51.54,15.77,2026-12-30,4.39,-1.44,3.68,3.63,False,True,False,True,True,Mixed,215.38
+RCEL,Medical Devices,97,40.69,19.92,2026-12-30,2.85,-3.07,2.26,6.23,True,False,False,True,True,Mixed,215.38
+RBRK,Cybersecurity,97,37.07,164.62,2026-12-30,5.28,-1.51,5.21,7.04,False,True,False,True,False,Mixed,215.38
+AXGN,Medical Devices,97,32.46,67.38,2026-12-30,5.02,-2.6,2.58,3.41,False,True,False,True,True,Mixed,215.38
+CSCO,Cybersecurity,97,27.06,137.38,2026-12-30,6.62,-1.87,4.38,3.74,False,True,False,False,False,Mixed,215.38
+TLN,Infrastructure,97,24.73,437.03,2026-12-30,4.18,-2.88,5.45,3.59,False,True,False,True,False,Mixed,215.38
+CVLT,Cybersecurity,97,23.05,198.36,2026-12-30,4.35,-1.43,4.17,4.11,False,True,False,True,False,Mixed,215.38
+BOX,Software & Cloud,97,19.81,46.54,2026-12-30,1.19,-8.91,1.55,3.38,False,False,False,True,True,Mixed,215.38
+LFTO,Software & Cloud,96,67.78,33.81,2026-12-30,6.54,-3.68,3.86,5.51,False,True,False,False,True,Mixed,215.38
+UTI,Real Estate,96,40.04,27.76,2026-12-30,3.62,-5.13,3.42,5.84,False,False,False,False,False,Mixed,215.38
+SAIL,Cybersecurity,96,29.77,29.48,2026-12-30,4.1,-3.79,3.73,6.54,False,True,False,True,False,Mixed,215.38
+PANW,Cybersecurity,96,25.25,522.92,2026-12-30,5.75,-2.41,4.12,4.46,False,True,False,True,False,Mixed,215.38
+VAC,REITs,96,16.98,126.62,2026-12-30,2.7,-1.46,2.81,3.32,False,False,False,True,False,Mixed,215.38
+APP,Software & Cloud,95,40.77,495.14,2026-12-30,5.22,-2.85,3.03,5.24,False,True,False,False,False,Mixed,215.38
+APPN,Software & Cloud,95,34.03,58.58,2026-12-30,1.87,-2.02,2.57,4.74,False,False,False,True,True,Mixed,215.38
+QLYS,Cybersecurity,95,26.04,256.69,2026-12-30,3.16,-2.62,3.16,5.87,False,False,False,True,False,Mixed,215.38
+SAIC,Cybersecurity,95,9.58,152.47,2026-12-30,0.37,-13.65,1.95,3.72,False,False,False,True,True,Mixed,215.38
+PRCT,Medical Devices,94,35.67,29.72,2026-12-30,3.84,-6.25,2.09,5.46,False,False,False,False,True,Mixed,215.38
+HAWK,Software & Cloud,94,28.95,22.35,2026-12-30,4.24,-4.04,3.79,6.08,False,True,False,False,True,Mixed,215.38
+FTNT,Cybersecurity,94,26.75,214.82,2026-12-30,6.62,-1.91,4.52,5.07,False,True,False,False,False,Mixed,215.38
+PRCH,Software & Cloud,94,23.64,23.82,2026-12-30,2.58,-1.98,2.57,4.2,False,False,False,True,True,Mixed,215.38
+AMPL,Software & Cloud,94,22.94,19.54,2026-12-30,2.03,-4.89,2.12,4.42,True,False,False,True,True,Mixed,215.38
+AKAM,Cybersecurity,94,19.6,125.32,2026-12-30,5.29,-3.76,4.11,4.26,False,True,False,False,False,Mixed,215.38
+PCTY,Software & Cloud,94,13.51,182.67,2026-12-30,1.18,-4.8,3.25,2.79,False,False,False,True,True,Mixed,215.38
+KD,Software & Cloud,93,28.55,17.45,2026-12-30,1.93,-4.59,3.66,4.28,False,False,False,False,True,Mixed,215.38
+NAVN,Software & Cloud,93,28.08,32.0,2026-12-30,2.29,-8.39,2.85,4.93,False,False,False,True,True,Mixed,215.38
+YOU,Software & Cloud,93,19.34,58.24,2026-12-30,1.48,-7.26,3.13,6.42,False,False,False,False,True,Mixed,215.38
+DOCU,Software & Cloud,93,12.3,82.49,2026-12-30,0.6,-11.62,1.65,3.91,False,False,False,True,True,Mixed,215.38
+NUE,Infrastructure,93,10.81,278.15,2026-12-30,2.2,-2.14,5.21,3.16,False,False,False,True,False,Mixed,215.38
+LDOS,Cybersecurity,93,10.18,142.15,2026-12-30,1.77,-2.32,2.88,3.04,False,False,False,False,False,Mixed,215.38
+PAYC,Software & Cloud,93,9.1,253.87,2026-12-30,0.46,-4.37,2.63,3.04,False,False,False,True,True,Mixed,215.38
+GKOS,Medical Devices,92,33.39,274.43,2026-12-30,3.36,-2.54,2.3,3.6,True,False,False,True,True,Mixed,215.38
+CLF,Infrastructure,92,15.95,13.66,2026-12-30,2.02,-2.91,4.94,5.31,False,False,False,True,False,Mixed,215.38
+CACI,Aerospace & Defense,92,12.87,722.74,2026-12-30,2.93,-2.53,2.81,2.88,False,False,False,True,False,Mixed,215.38
+BBNX,Medical Devices,91,36.21,25.6,2026-12-30,4.97,-3.27,1.65,7.6,False,True,False,True,True,Mixed,215.38
+OOMA,Software & Cloud,91,26.86,25.68,2026-12-30,4.92,-2.95,3.0,5.67,False,True,False,False,True,Mixed,215.38
+VERX,Software & Cloud,91,24.85,18.06,2026-12-30,1.43,-6.84,2.71,3.57,False,False,False,True,True,Mixed,215.38
+PLTR,Aerospace & Defense,91,14.91,212.92,2026-12-30,4.22,-1.51,5.06,3.61,False,True,False,True,False,Mixed,215.38
+PD,Software & Cloud,91,14.33,17.48,2026-12-30,1.69,-1.24,3.23,4.69,False,False,False,True,True,Mixed,215.38
+OKTA,Cybersecurity,90,16.96,254.05,2026-12-30,3.57,-3.77,3.85,6.37,False,False,False,True,True,Mixed,215.38
+ATI,Aerospace & Defense,90,14.42,222.72,2026-12-30,4.69,-1.67,3.47,3.04,False,True,False,False,False,Mixed,215.38
+TPC,Infrastructure,90,13.26,102.27,2026-12-30,2.68,-2.6,3.45,3.55,False,False,False,True,False,Mixed,215.38
