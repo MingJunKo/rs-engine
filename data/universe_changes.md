@@ -1,28 +1,41 @@
 # Universe refresh
 
-- XLK (SPDR): +1 −0 | added OKTA
-- XLP (SPDR): +0 −1 | removed KVUE
-- ROBO (Yahoo top-10): +2 −0 | added EMR, PTC
-- LYTE (Yahoo top-10): +1 −0 | added FGXXX
-- IBUY (Yahoo top-10): +2 −0 | added EXPE, FIGS
-- IPAY (Yahoo top-10): +3 −0 | added FIS, FISV, GPN
-- UFO (Yahoo top-10): +1 −0 | added GSAT
+- XLY (SPDR): +1 −0 | added SN
+- XLF (SPDR): +1 −0 | added RKT
+- XLB (SPDR): +0 −1 | removed MOS
+- XLE (SPDR): +1 −0 | added LNG
+- XLV (SPDR): +1 −1 | added ROIV | removed TECH
+- XLU (SPDR): +0 −1 | removed AES
+- XLRE (SPDR): +0 −1 | removed ARE
+- XSD (SPDR): +0 −2 | removed MRAM, TE
+- XSW (SPDR): +5 −3 | added FIG, IOND, OCTV, QNT, TLS | removed BTBT, CRCL, VRNS
+- CLOU (Yahoo top-10): +1 −0 | added ANT
+- BUG (Yahoo top-10): +1 −0 | added NET
+- AIQ (Yahoo top-10): +1 −0 | added ANT
+- CHAT (Yahoo top-10): +1 −0 | added ANT
+- ROBO (Yahoo top-10): +1 −0 | added JBTM
+- IBUY (Yahoo top-10): +4 −0 | added AMZN, CPRT, PTON, RVLV
+- IPAY (Yahoo top-10): +1 −0 | added TOST
 - FXI: no data, kept 0 holdings
-- KBE (SPDR): +1 −1 | added TXCP | removed TCBI
-- KRE (SPDR): +1 −1 | added TXCP | removed TCBI
-- ITB (Yahoo top-10): +1 −0 | added IBP
-- PEJ (Yahoo top-10): +1 −0 | added CBRL
-- BETZ (Yahoo top-10): +1 −0 | added ENT.L
-- XRT (SPDR): +0 −1 | removed HZO
-- XES (SPDR): +0 −1 | removed VAL
-- AMLP (Yahoo top-10): +1 −0 | added WBI
-- MOO (Yahoo top-10): +1 −0 | added VYLR
-- XBI (SPDR): +1 −1 | added QUIT | removed ACHV
-- PBE (Yahoo top-10): +1 −0 | added EXEL
-- ARKG (Yahoo top-10): +1 −0 | added LLY
-- PPH (Yahoo top-10): +1 −0 | added AZN.L
-- XPH (SPDR): +0 −2 | removed INDV, PCRX
-- XHE (SPDR): +0 −1 | removed ITGR
-- PBJ (Yahoo top-10): +2 −0 | added CART, COKE
+- KRE (SPDR): +5 −0 | added BWFG, FCBC, GABC, MCBS, PLBC
+- KCE (SPDR): +3 −1 | added LCLN, PURR, SECZ | removed MKTX
+- ITB (Yahoo top-10): +1 −0 | added CVCO
+- XHB (SPDR): +1 −0 | added AWI
+- XAR (SPDR): +0 −2 | removed SATL, SPCE
+- IGF (Yahoo top-10): +1 −0 | added DUK
+- XTN (SPDR): +0 −1 | removed HTZ
+- PEJ (Yahoo top-10): +1 −0 | added LION
+- BETZ (Yahoo top-10): +1 −0 | added SRAD
+- XRT (SPDR): +1 −5 | added QVCG | removed ARKO, CWH, GRPN, MNRO, SFIX
+- XOP (SPDR): +0 −1 | removed SOC
+- XME (SPDR): +1 −5 | added UROY | removed ABAT, ALOY, IDR, METC, URG
+- COPX (Yahoo top-10): +1 −0 | added AAL.L
+- XBI (SPDR): +8 −15 | added CAI, FRNM, IRD, KRSA, OBX, PBLS, RCEL, SRZN | removed ALLO, ALT, BBOT, CABA, CADL, CAPR, CMPX, EBS, EDIT, FTH, LXEO, OCGN, PURR, SPRY, VNDA
+- PBE (Yahoo top-10): +1 −0 | added VCEL
+- ARKG (Yahoo top-10): +1 −0 | added BEAM
+- XPH (SPDR): +2 −4 | added BRVE, TRLV | removed BIOA, EYPT, OGN, RLMD
+- XHS (SPDR): +1 −1 | added GMRS | removed CYH
+- XHE (SPDR): +1 −3 | added EMBC | removed CLPT, NPCE, OFIX
+- PBJ (Yahoo top-10): +1 −0 | added SAM
 
-Total: 1800 unique stocks across 86 ETFs.
+Total: 1798 unique stocks across 86 ETFs.
