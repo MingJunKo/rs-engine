@@ -643,3 +643,14 @@ date,symbol,source,price,rs,theme,lead_theme,cs,regime
 2026-12-30,FPS,Weekly scan,21.98,27.0,Energy,False,-000010,Mixed
 2026-12-30,UPST,Weekly scan,17.06,27.0,Financials,False,1000010,Mixed
 2026-12-30,MXL,Weekly scan,44.65,22.0,Semiconductors,False,1000010,Mixed
+2026-12-31,MOH,RS setup,230.55,96.0,Health Services,True,0010110,Mixed
+2026-12-31,PCTY,RS setup,183.07,96.0,Software & Cloud,True,0110110,Mixed
+2026-12-31,APPN,RS setup,58.13,95.0,Software & Cloud,True,1011110,Mixed
+2026-12-31,HQY,RS setup,103.35,94.0,Health Services,True,1011110,Mixed
+2026-12-31,DG,RS setup,140.8,93.0,Consumer Staples,True,0010100,Mixed
+2026-12-31,APPN,Weekly scan,58.13,95.0,Software & Cloud,True,1011110,Mixed
+2026-12-31,ANF,Weekly scan,185.14,85.0,Retail,False,1111110,Mixed
+2026-12-31,ALM,Weekly scan,9.65,71.0,Materials,False,1000010,Mixed
+2026-12-31,SE,Weekly scan,74.67,48.0,Consumer Discretionary,False,0000010,Mixed
+2026-12-31,UUUU,Weekly scan,6.56,45.0,Uranium,False,0000010,Mixed
+2026-12-31,OUST,Weekly scan,26.85,18.0,Industrials,False,0000010,Mixed

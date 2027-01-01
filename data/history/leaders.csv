@@ -2519,3 +2519,63 @@ PD,Software & Cloud,91,14.33,17.48,2026-12-30,1.69,-1.24,3.23,4.69,False,False,F
 OKTA,Cybersecurity,90,16.96,254.05,2026-12-30,3.57,-3.77,3.85,6.37,False,False,False,True,True,Mixed,215.38
 ATI,Aerospace & Defense,90,14.42,222.72,2026-12-30,4.69,-1.67,3.47,3.04,False,True,False,False,False,Mixed,215.38
 TPC,Infrastructure,90,13.26,102.27,2026-12-30,2.68,-2.6,3.45,3.55,False,False,False,True,False,Mixed,215.38
+JLHL,Aerospace & Defense,99,303.21,19.79,2026-12-31,3.88,-35.5,3.17,33.15,False,False,False,False,False,Mixed,213.32
+TLS,Cybersecurity,99,108.72,12.25,2026-12-31,5.92,-6.63,2.93,7.02,False,True,False,True,False,Mixed,213.32
+NTSK,Cybersecurity,99,94.21,43.72,2026-12-31,5.8,-3.64,4.03,7.09,False,True,False,True,False,Mixed,213.32
+RPD,Cybersecurity,99,61.45,23.23,2026-12-31,3.96,-7.78,3.83,8.11,False,False,False,True,False,Mixed,213.32
+ATEN,Cybersecurity,99,51.57,47.98,2026-12-31,6.98,-4.27,3.98,5.63,False,True,False,True,False,Mixed,213.32
+RDWR,Cybersecurity,99,51.08,52.15,2026-12-31,5.91,-3.21,3.29,5.75,False,True,False,True,False,Mixed,213.32
+S,Cybersecurity,99,49.43,39.29,2026-12-31,6.56,-4.71,4.66,5.32,False,True,False,True,False,Mixed,213.32
+OSPN,Cybersecurity,99,40.71,29.18,2026-12-31,4.66,-2.18,4.11,4.37,False,True,False,True,False,Mixed,213.32
+AVPT,Software & Cloud,99,38.56,22.17,2026-12-31,5.75,-2.51,4.93,3.95,False,True,False,True,True,Mixed,213.32
+BAH,Cybersecurity,99,37.9,109.92,2026-12-31,5.11,-2.37,3.12,3.53,False,True,False,True,False,Mixed,213.32
+GEN,Cybersecurity,99,33.59,34.59,2026-12-31,4.21,-1.73,4.87,3.05,False,True,False,True,False,Mixed,213.32
+CHKP,Cybersecurity,99,29.73,192.57,2026-12-31,4.93,-2.46,5.15,3.46,False,True,False,True,False,Mixed,213.32
+EGG,Health Services,98,86.84,13.74,2026-12-31,5.52,-6.47,2.43,6.55,False,True,False,False,True,Mixed,213.32
+LFTO,Software & Cloud,98,70.27,33.48,2026-12-31,6.17,-4.62,3.74,5.18,False,True,False,False,True,Mixed,213.32
+RBLX,Software & Cloud,98,54.04,78.7,2026-12-31,5.98,-1.77,2.8,4.7,False,True,False,False,True,Mixed,213.32
+GDYN,Software & Cloud,98,47.64,15.67,2026-12-31,4.03,-2.06,3.34,3.54,False,True,False,True,True,Mixed,213.32
+TENB,Cybersecurity,98,46.66,61.83,2026-12-31,4.05,-3.3,3.73,5.55,False,True,False,True,False,Mixed,213.32
+CARS,Software & Cloud,98,45.63,16.98,2026-12-31,7.22,-0.82,10.47,2.69,False,True,False,True,True,Mixed,213.32
+BB,Cybersecurity,98,44.13,14.34,2026-12-31,5.69,-3.63,4.2,6.04,False,True,False,True,False,Mixed,213.32
+RCEL,Medical Devices,98,40.86,20.02,2026-12-31,2.91,-2.58,2.13,6.03,True,False,False,True,True,Mixed,213.32
+ZS,Cybersecurity,98,32.01,301.12,2026-12-31,3.84,-3.96,3.53,4.85,False,False,False,True,False,Mixed,213.32
+PGNY,Health Services,98,30.1,38.43,2026-12-31,3.55,-1.18,3.5,2.55,False,False,False,True,True,Mixed,213.32
+CVLT,Cybersecurity,98,26.76,200.12,2026-12-31,4.4,-1.49,3.71,4.14,False,True,False,True,False,Mixed,213.32
+BIIB,Health Care,98,24.15,302.69,2026-12-31,3.87,-2.62,1.58,3.15,True,False,False,True,True,Mixed,213.32
+JBS,Consumer Staples,98,21.39,14.29,2026-12-31,3.15,-2.36,3.2,3.72,False,False,False,False,True,Mixed,213.32
+BRBR,Consumer Staples,97,72.22,17.69,2026-12-31,4.88,-3.25,1.89,4.69,False,True,False,False,True,Mixed,213.32
+RBRK,Cybersecurity,97,48.59,167.97,2026-12-31,5.62,-1.54,4.94,6.98,False,True,False,True,False,Mixed,213.32
+APP,Software & Cloud,97,42.6,493.24,2026-12-31,5.04,-3.23,2.94,5.2,False,True,False,False,False,Mixed,213.32
+ARDT,Health Services,97,40.8,17.8,2026-12-31,3.17,-3.94,2.45,3.25,True,False,False,True,True,Mixed,213.32
+UTI,Real Estate,97,36.98,27.7,2026-12-31,3.63,-5.33,3.28,5.75,False,False,False,False,False,Mixed,213.32
+AXGN,Medical Devices,97,36.77,67.34,2026-12-31,4.79,-2.66,2.57,3.27,False,True,False,True,True,Mixed,213.32
+SAIL,Cybersecurity,97,31.15,29.45,2026-12-31,4.01,-3.89,3.59,6.46,False,True,False,True,False,Mixed,213.32
+CSCO,Cybersecurity,97,23.27,134.31,2026-12-31,5.79,-4.08,3.86,3.82,False,True,False,False,False,Mixed,213.32
+NAVN,Software & Cloud,96,27.98,32.23,2026-12-31,2.41,-7.73,2.81,4.95,False,False,False,True,True,Mixed,213.32
+HNGE,Health Services,96,23.74,130.89,2026-12-31,2.77,-2.3,2.51,3.27,False,False,False,True,True,Mixed,213.32
+MOH,Health Services,96,18.51,230.55,2026-12-31,2.22,-1.4,2.12,3.82,True,False,False,True,True,Mixed,213.32
+BOX,Software & Cloud,96,17.91,46.59,2026-12-31,1.19,-8.81,1.56,3.05,False,False,False,True,True,Mixed,213.32
+IBM,Cybersecurity,96,16.58,279.22,2026-12-31,2.74,-3.83,2.67,3.26,False,False,False,True,False,Mixed,213.32
+PCTY,Software & Cloud,96,14.11,183.07,2026-12-31,1.25,-4.6,2.36,2.66,True,False,False,True,True,Mixed,213.32
+SLGL,Health Care,95,134.18,267.96,2026-12-31,7.56,-0.1,1.89,7.48,False,True,False,True,True,Mixed,213.32
+CSBR,Health Care,95,71.55,8.84,2026-12-31,2.58,-50.97,10.66,13.14,False,False,False,False,True,Mixed,213.32
+PRCT,Medical Devices,95,44.93,30.13,2026-12-31,4.07,-4.95,2.14,5.27,False,True,False,False,True,Mixed,213.32
+APPN,Software & Cloud,95,28.75,58.13,2026-12-31,1.61,-2.78,2.22,4.65,True,False,False,True,True,Mixed,213.32
+PANW,Cybersecurity,95,25.35,514.17,2026-12-31,5.15,-4.05,3.69,4.43,False,True,False,True,False,Mixed,213.32
+QLYS,Cybersecurity,95,24.94,250.96,2026-12-31,2.63,-4.8,2.85,5.84,False,False,False,True,False,Mixed,213.32
+PRCH,Software & Cloud,95,23.58,23.71,2026-12-31,2.4,-2.43,2.09,4.22,True,False,False,True,True,Mixed,213.32
+KD,Software & Cloud,95,23.37,17.3,2026-12-31,1.65,-5.41,2.61,4.14,False,False,False,False,True,Mixed,213.32
+HCSG,Health Services,95,14.56,25.97,2026-12-31,1.0,-2.92,3.41,2.77,False,False,False,True,True,Mixed,213.32
+FTNT,Cybersecurity,94,26.93,213.67,2026-12-31,6.4,-2.43,4.25,5.04,False,True,False,False,False,Mixed,213.32
+AKAM,Cybersecurity,94,17.15,122.62,2026-12-31,4.67,-5.84,3.99,4.27,False,True,False,False,False,Mixed,213.32
+PPC,Consumer Staples,94,15.31,31.18,2026-12-31,2.04,-3.41,3.34,4.13,False,False,False,False,True,Mixed,213.32
+CRL,Health Care,94,13.84,358.59,2026-12-31,1.3,-2.77,2.62,2.93,False,False,False,True,True,Mixed,213.32
+CACI,Aerospace & Defense,94,12.05,719.45,2026-12-31,2.67,-2.98,3.02,2.69,False,False,False,True,False,Mixed,213.32
+DOCU,Software & Cloud,94,11.66,82.63,2026-12-31,0.65,-11.47,1.61,3.79,False,False,False,True,True,Mixed,213.32
+HQY,Health Services,94,11.06,103.35,2026-12-31,1.0,-0.97,2.44,2.75,True,False,False,True,True,Mixed,213.32
+LDOS,Cybersecurity,94,10.22,140.02,2026-12-31,1.16,-3.78,2.89,3.07,False,False,False,False,False,Mixed,213.32
+TRUP,Health Services,93,32.08,38.65,2026-12-31,2.36,-5.71,3.24,3.15,False,False,False,True,True,Mixed,213.32
+DLTR,Consumer Staples,93,15.23,147.44,2026-12-31,1.1,-5.41,2.64,3.1,False,False,False,True,True,Mixed,213.32
+DG,Consumer Staples,93,10.84,140.8,2026-12-31,1.18,-2.95,2.18,2.79,True,False,False,False,True,Mixed,213.32
+BBNX,Medical Devices,92,36.78,25.54,2026-12-31,4.96,-3.5,1.72,7.3,False,True,False,True,True,Mixed,213.32

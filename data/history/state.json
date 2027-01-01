@@ -1,34 +1,37 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "regime": "Mixed",
  "setups": [
-  "AMPL",
-  "GKOS",
+  "APPN",
+  "ARDT",
+  "BIIB",
+  "DG",
+  "HQY",
+  "MOH",
+  "PCTY",
+  "PRCH",
   "RCEL"
  ],
  "turners": [
-  "JETS",
+  "COPX",
+  "XOP",
   "AMLP",
-  "XLE",
-  "TAN",
-  "CHAT"
+  "OIH"
  ],
  "prev": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "regime": "Mixed",
   "setups": [
-   "APEI",
-   "GVA",
-   "LINC",
-   "QLYS",
-   "TSAT"
+   "AMPL",
+   "GKOS",
+   "RCEL"
   ],
   "turners": [
-   "XOP",
-   "SLX",
-   "KIE",
-   "XLB",
-   "XLP"
+   "JETS",
+   "AMLP",
+   "XLE",
+   "TAN",
+   "CHAT"
   ]
  }
 }
